@@ -1,0 +1,95 @@
+{
+ "id": "t08",
+ "loai": "cảnh mới",
+ "loi": "",
+ "brief": {
+  "brand": "Quán Ốc Dì Bảy",
+  "text": "Chủ quán xào ốc trên chảo nóng ở chợ đêm, khách đứng chờ.",
+  "required_texts": [
+   "Quán Ốc Dì Bảy",
+   "Bán từ 4 giờ chiều"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin_goc": "quan oc Di Bay trong cho dem, dang tiktok. quan ban tu 4 gio chieu toi khuya ma tren video chi ghi ten quan voi Ban tu 4 gio chieu thoi",
+ "project": {
+  "nen": "t08",
+  "ti_le": "9:16",
+  "chu": [
+   "Quán Ốc Dì Bảy",
+   "Bán từ 4 giờ chiều tới khuya"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t08",
+    "ti_le": "9:16",
+    "chu": [
+     "Quán Ốc Dì Bảy",
+     "Bán từ 4 giờ chiều tới khuya"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "69f8a7cec072",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Người đàn ông lớn tuổi, áo trắng, mặt nhìn rõ, đang nấu ốc trong chảo. Không xác định danh tính; cần có quyền sử dụng hình ảnh và giọng nói nếu dùng trong quảng cáo.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 56472,
+     "output_tokens": 4849,
+     "usd": 0.00807
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 530.1,
+     "tile_sharpness": 0.397
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -14.7,
+     "clipped_share": 0.00057,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00807
+}

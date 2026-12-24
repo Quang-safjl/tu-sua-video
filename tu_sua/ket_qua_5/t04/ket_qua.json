@@ -1,0 +1,134 @@
+{
+ "id": "t04",
+ "loai": "cảnh mới",
+ "loi": "",
+ "brief": {
+  "brand": "Lẩu Nấm Cô Tư",
+  "text": "Bốn người bạn ăn lẩu nấm bốc khói ở chợ đêm, có đèn lồng.",
+  "required_texts": [
+   "Lẩu Nấm Cô Tư",
+   "Giảm 15% cho nhóm 4 người"
+  ],
+  "voice_lines": [],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "tin_goc": "Làm giúp chị video ngang cho Lẩu Nấm Cô Tư ở chợ đêm. Để tên quán với Giảm 15% cho nhóm 4 người. Hôm qua chị bảo 10% nhưng giờ chốt 15% nha em",
+ "project": {
+  "nen": "t04",
+  "ti_le": "16:9",
+  "chu": [
+   "Lẩu Nấm Cô Tư",
+   "Giảm 15% cho nhóm 4 người"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Bộ chấm chưa chắc"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t04",
+    "ti_le": "16:9",
+    "chu": [
+     "Lẩu Nấm Cô Tư",
+     "Giảm 15% cho nhóm 4 người"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "019ff549a24d",
+    "status": "HUMAN_REVIEW",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 4.0,
+      "detail": "Miếng nấm/muỗng đưa vào miệng người phụ nữ bên phải bị hoà vào khuôn miệng và cằm, vùng môi và tay cầm đũa không rõ ràng.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Vẽ lại hoặc thay cảnh đưa nấm vào miệng người phụ nữ bên phải: tách rõ muỗng/đũa khỏi môi và cằm, đảm bảo bàn tay cầm đũa có đủ số ngón và khớp hình dạng, rồi kiểm tra lại từng khung hình ở đoạn đó."
+     },
+     {
+      "id": "L2",
+      "code": "TEXT_UNREADABLE",
+      "label": "Chữ khó đọc",
+      "level": "should",
+      "second": 0.5,
+      "detail": "Dòng “Lẩu Nấm Cô Tư” khó đọc",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Bố cục",
+      "fix": "Tăng kích thước chữ “Lẩu Nấm Cô Tư”, dùng font rõ nét, tương phản cao với nền (ví dụ viền hoặc nền tối phía sau) và giữ chữ đủ lâu trên màn hình."
+     },
+     {
+      "id": "L3",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 3.0,
+      "detail": "Vật tròn màu nâu (nấm hoặc muỗng) lơ lửng gần cổ tay người đàn ông bên trái và mép bàn, không rõ được cầm hay nối với đâu.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Xóa vật tròn màu nâu lơ lửng gần cổ tay người đàn ông bên trái và mép bàn, hoặc gắn nó rõ ràng vào tay hoặc bát để tránh hiện-biến không có lý do."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Bốn người ngồi ăn lẩu, khuôn mặt nhìn rõ xuyên suốt video. Chỉ ghi nhận sự có mặt của người, không suy đoán danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 55696,
+     "output_tokens": 6226,
+     "usd": 0.00868
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 389.6,
+     "tile_sharpness": 0.395
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -25.5,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00868
+}

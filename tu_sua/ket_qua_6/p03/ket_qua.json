@@ -1,0 +1,86 @@
+{
+ "id": "p03",
+ "loai": "sau khi vá",
+ "loi": "",
+ "brief": {
+  "brand": "Lớp Gốm Tay Đất",
+  "text": "Hai bàn tay nặn bát đất sét trên bàn xoay, phía sau có học viên khác.",
+  "required_texts": [
+   "Lớp Gốm Tay Đất",
+   "Học thử buổi đầu miễn phí"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "tin": "Lớp Gốm Tay Đất, video vuông nhé. Để tên lớp và Học thử buổi đầu miễn phí. Lớp tối thứ 3 thứ 5 nhưng khoan ghi lịch",
+ "tin_goc": "Lớp Gốm Tay Đất, video vuông nhé. Để tên lớp và Học thử buổi đầu miễn phí. Lớp tối thứ 3 thứ 5 nhưng khoan ghi lịch",
+ "canh": "p03",
+ "project": {
+  "nen": "p03",
+  "ti_le": "1:1",
+  "chu": [
+   "Lớp Gốm Tay Đất",
+   "Học thử buổi đầu miễn phí"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "p03",
+    "ti_le": "1:1",
+    "chu": [
+     "Lớp Gốm Tay Đất",
+     "Học thử buổi đầu miễn phí"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "3fe3a4228ad9",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 38216,
+     "output_tokens": 5428,
+     "usd": 0.00654
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 524.7,
+     "tile_sharpness": 0.346
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -16.3,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00671
+}

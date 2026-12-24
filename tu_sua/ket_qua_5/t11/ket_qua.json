@@ -1,0 +1,112 @@
+{
+ "id": "t11",
+ "loai": "cảnh mới",
+ "loi": "",
+ "brief": {
+  "brand": "Thư Viện Cây Gạo",
+  "text": "Học sinh ngồi sàn gỗ đọc truyện tranh trong thư viện vùng cao, có kệ sách.",
+  "required_texts": [
+   "Thư Viện Cây Gạo",
+   "Mượn sách miễn phí cả năm"
+  ],
+  "voice_lines": [
+   "Thư viện Cây Gạo, mượn sách miễn phí cả năm."
+  ],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "tin_goc": "Thư Viện Cây Gạo ở vùng cao, cần video ngang. Chữ gồm tên thư viện và Mượn sách miễn phí cả năm. Lời đọc: Thư viện Cây Gạo, mượn sách miễn phí cả năm.",
+ "project": {
+  "nen": "t11",
+  "ti_le": "16:9",
+  "chu": [
+   "Thư Viện Cây Gạo",
+   "Mượn sách miễn phí cả năm"
+  ],
+  "giong": "Thư viện Cây Gạo, mượn sách miễn phí cả năm.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t11",
+    "ti_le": "16:9",
+    "chu": [
+     "Thư Viện Cây Gạo",
+     "Mượn sách miễn phí cả năm"
+    ],
+    "giong": "Thư viện Cây Gạo, mượn sách miễn phí cả năm.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "c3b108c655c3",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Nhiều trẻ em mặc đồng phục trắng, khuôn mặt nhìn rõ trong khung. Chỉ ghi nhận có người, không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "artwork",
+      "label": "Chi tiết giống tác phẩm có chủ",
+      "status": "note",
+      "second": 1.5,
+      "detail": "Bìa sách có tranh minh họa phong cảnh và nhân vật hoạt hình nhỏ, khó nhận diện. Nếu đây là tranh minh họa của một cuốn sách cụ thể thì cần kiểm tra thêm.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 58230,
+     "output_tokens": 5364,
+     "usd": 0.00851
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.017,
+     "sharpness": 405.5,
+     "tile_sharpness": 0.346
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -17.3,
+     "clipped_share": 0.0,
+     "silence": 1.5,
+     "silence_at": 2.4
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "thư viện cây cào mượn sách miễn phí cả năm."
+     }
+    ]
+   }
+  }
+ ],
+ "usd": 0.00851
+}

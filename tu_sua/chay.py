@@ -69,6 +69,7 @@ def one(job):
     if "tin" in job:
         maker = llm_mod.make("fix")
         job["project"] = de_bai.write(maker, job["tin"])
+        job["project"]["nen"] = job.get("canh", job["project"]["nen"])
         extra = maker.usage.dump().get("usd") or 0
     res = sua.run(job["project"], job["brief"], lambda p, k: dung.render(p, d / f"ban{k}.mp4"),
                   lambda k: inspect(d / f"ban{k}.mp4", job["brief"], f"{job['id']} bản {k}"))
@@ -118,6 +119,43 @@ def extra_round():
         print("  m20: đổi tiếng nền, bộ chấm nói", res["status"], flush=True)
 
 
+def real_errors():
+    """12 video không cài lỗi, để Haiku tự viết. Xem dây chuyền có sửa được lỗi do chính nó tạo ra không."""
+    global OUT
+    OUT = Path(__file__).parent / "ket_qua_4"
+    return [{"id": f"t{n:02d}", "loai": "lỗi thật", "loi": "", "brief": b, "tin": t} for n, (t, b) in enumerate(de_bai.LOI_THAT, 1)]
+
+
+def new_scenes():
+    """Vẫn 12 video đó, giữ nguyên chữ Haiku viết lần đầu, nhưng mỗi video dùng một cảnh mới do Vita tạo."""
+    global OUT
+    old, OUT = OUT.parent / "ket_qua_4", OUT.parent / "ket_qua_5"
+    jobs = []
+    for n, scene in enumerate(de_bai.CANH_MOI, 1):
+        i = f"t{n:02d}"
+        if not (dung.HERE / "nen" / f"{i}.mp4").exists():
+            sys.exit(f"Thiếu cảnh {i}.mp4 trong tu_sua/nen")
+        r = json.loads((old / i / "ket_qua.json").read_text(encoding="utf-8"))
+        jobs.append({"id": i, "loai": "cảnh mới", "loi": "", "brief": {**r["brief"], "text": scene}, "tin_goc": r["tin"], "project": {**r["qua_trinh"][0]["project"], "nen": i}})
+    return jobs
+
+
+def after_patch():
+    """Sau khi vá luật chữ: chạy lại hai video từng để lọt, cộng sáu tin nhắn và sáu cảnh chưa từng thấy."""
+    global OUT
+    old, OUT = OUT.parent / "ket_qua_5", OUT.parent / "ket_qua_6"
+    jobs = []
+    for i in ("t05", "t08"):
+        r = json.loads((old / i / "ket_qua.json").read_text(encoding="utf-8"))
+        jobs.append({"id": i, "loai": "từng để lọt", "loi": "", "brief": r["brief"], "tin_goc": r["tin_goc"], "project": r["qua_trinh"][0]["project"]})
+    for n, (t, b) in enumerate(de_bai.SAU_KHI_VA, 1):
+        i = f"p{n:02d}"
+        if not (dung.HERE / "nen" / f"{i}.mp4").exists():
+            sys.exit(f"Thiếu cảnh {i}.mp4 trong tu_sua/nen")
+        jobs.append({"id": i, "loai": "sau khi vá", "loi": "", "brief": b, "tin": t, "tin_goc": t, "canh": i})
+    return jobs
+
+
 def main(mode):
     sys.stdout.reconfigure(encoding="utf-8")
     if config.MOCK:
@@ -137,8 +175,9 @@ def main(mode):
         except Exception as e:  # một video hỏng không được làm dừng cả bộ
             print(f"  {job['id']}: HỎNG {type(e).__name__}: {e}", flush=True)
     with ThreadPoolExecutor(2) as pool:
-        list(pool.map(safe, tasks()))
-    swap_scene()
+        list(pool.map(safe, {"that": real_errors, "canh": new_scenes, "va": after_patch}.get(mode, tasks)()))
+    if mode not in ("that", "canh", "va"):
+        swap_scene()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,229 @@
+{
+ "id": "t05",
+ "loai": "từng để lọt",
+ "loi": "",
+ "brief": {
+  "brand": "Áo Ấm Bản Xa",
+  "text": "Tình nguyện viên trao áo ấm cho học sinh trước lớp học gỗ ở vùng cao.",
+  "required_texts": [
+   "Áo Ấm Bản Xa",
+   "Nhận áo cũ đến 20/1"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "tin_goc": "Nhóm Áo Ấm Bản Xa nhờ bạn làm video vuông về các bé vùng cao. Trên video để tên nhóm và Nhận áo cũ đến 20/1. Tụi mình gom ở 3 điểm, danh sách gửi sau",
+ "project": {
+  "nen": "t05",
+  "ti_le": "1:1",
+  "chu": [
+   "Nhóm Áo Ấm Bản Xa",
+   "Nhận áo cũ đến 20/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t05",
+    "ti_le": "1:1",
+    "chu": [
+     "Nhóm Áo Ấm Bản Xa",
+     "Nhận áo cũ đến 20/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "d647e0bdf92d",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Chữ khác brief",
+      "detail": "Dòng không có trong brief: Nhóm Áo Ấm Bản Xa",
+      "source": "code"
+     },
+     {
+      "id": "L1",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": null,
+      "detail": "Soi riêng tiếng “bản” trong “Áo Ấm Bản Xa”: thấy sắc, đúng phải là hỏi",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Mở file chữ hiển thị trong video, tìm từ \"Bản\" trong \"Áo Ấm Bản Xa\" và đổi dấu thanh từ sắc sang hỏi (bản), sau đó xem lại toàn bộ tiêu đề và phụ đề để chắc chắn không còn chỗ nào sai dấu."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Nhiều bé gái mặt nhìn rõ, cười ở tiền cảnh. Chỉ ghi nhận có người xuất hiện, không suy đoán danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Huy hiệu tròn nhỏ trên áo đồng phục học sinh. Chưa rõ là logo của trường hay bên thứ ba nào, chỉ là dấu hiệu cần kiểm tra thêm.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 38958,
+     "output_tokens": 8304,
+     "usd": 0.00804
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 704.6,
+     "tile_sharpness": 0.418
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -12.2,
+     "clipped_share": 2e-05,
+     "silence": 0.2,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "t05",
+    "ti_le": "1:1",
+    "chu": [
+     "Áo Ấm Bản Xa",
+     "Nhận áo cũ đến 20/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "63ffbfea6dc5",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 2.5,
+      "detail": "Áo xanh lá ở giây 2.0 và 2.5 thay đổi vị trí và độ phồng, như tự dịch chuyển giữa hai tay bé, không theo động tác nhìn thấy.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Ghim vị trí và độ phồng của áo xanh lá bằng keyframe ở giây 2.0 và 2.5 để áo di chuyển theo tay bé, hoặc cắt đoạn đó và ghép lại từ một cảnh quay liền mạch. Kiểm tra lại lớp mask hoặc tracking để áo không nhảy giữa hai tay."
+     },
+     {
+      "id": "L2",
+      "code": "PHYSICS",
+      "label": "Chuyển động vô lý",
+      "level": "should",
+      "second": 3.5,
+      "detail": "Áo xanh navy và áo đỏ đổi hình dạng đột ngột giữa giây 3.0 và 3.5 (từ dạng mở sang dạng cuộn), không khớp với động tác tay các bé.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Làm chuyển động áo xanh navy và áo đỏ từ dạng mở sang dạng cuộn thành hoạt ảnh mượt trong khoảng giây 3.0 đến 3.5, khớp với động tác tay các bé. Nếu không làm được, cắt bỏ đoạn đổi hình hoặc dùng cảnh quay khác để thay thế."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Nhiều trẻ em có mặt người nhìn rõ, khuôn mặt hiện rõ trong khung đầu, và xuất hiện xuyên suốt video. Chỉ ghi nhận dấu hiệu có người, không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Áo sơmi trắng của học sinh có huy hiệu tròn xanh đỏ, có thể là biểu tượng trường hoặc tổ chức bên thứ ba. Chưa đủ rõ để xác định chủ sở hữu. (giống: Huy hiệu tròn trên áo đồng phục)",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 37761,
+     "output_tokens": 6538,
+     "usd": 0.00704
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 628.2,
+     "tile_sharpness": 0.426
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -12.2,
+     "clipped_share": 2e-05,
+     "silence": 0.2,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_DIACRITIC",
+    "TEXT_EXTRA"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01508
+}

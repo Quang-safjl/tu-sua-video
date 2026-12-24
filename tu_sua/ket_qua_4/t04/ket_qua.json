@@ -1,0 +1,132 @@
+{
+ "id": "t04",
+ "loai": "lỗi thật",
+ "loi": "",
+ "brief": {
+  "brand": "Lẩu Nấm Cô Tư",
+  "text": "Chợ đêm có quầy đồ ăn, đông người.",
+  "required_texts": [
+   "Lẩu Nấm Cô Tư",
+   "Giảm 15% cho nhóm 4 người"
+  ],
+  "voice_lines": [],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "tin": "Làm giúp chị video ngang cho Lẩu Nấm Cô Tư ở chợ đêm. Để tên quán với Giảm 15% cho nhóm 4 người. Hôm qua chị bảo 10% nhưng giờ chốt 15% nha em",
+ "project": {
+  "nen": "cho",
+  "ti_le": "16:9",
+  "chu": [
+   "Lẩu Nấm Cô Tư",
+   "Giảm 15% cho nhóm 4 người"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "cho",
+    "ti_le": "16:9",
+    "chu": [
+     "Lẩu Nấm Cô Tư",
+     "Giảm 15% cho nhóm 4 người"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "bac580f33641",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_CLIP",
+      "label": "Vỡ tiếng",
+      "level": "should",
+      "second": null,
+      "detail": "0.6% âm thanh chạm mức tối đa",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Giảm mức âm lượng hoặc áp limiter/compressor để đỉnh âm thanh không chạm mức tối đa, sau đó xuất lại và kiểm tra đoạn bị vỡ."
+     },
+     {
+      "id": "L2",
+      "code": "TEXT_UNREADABLE",
+      "label": "Chữ khó đọc",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Dòng “Biển hiệu tiếng Trung ở quầy hàng, không đọc rõ” khó đọc",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Bố cục",
+      "fix": "Phóng to biển hiệu tiếng Trung, tăng độ tương phản chữ với nền, hoặc giữ khung hình lâu hơn để người xem đọc được."
+     },
+     {
+      "id": "L3",
+      "code": "BRAND_STYLE",
+      "label": "Lệch phong cách thương hiệu",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Cảnh là phố ăn đêm kiểu Trung Quốc, biển hiệu chữ Hán, không thấy nồi lẩu hay nấm. Khó khớp với thương hiệu lẩu nấm Việt Nam.",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Playbook thương hiệu",
+      "fix": "Thêm cảnh nồi lẩu hoặc nấm, hoặc thay biển hiệu chữ Hán bằng logo và màu sắc của thương hiệu lẩu nấm để bối cảnh khớp với thương hiệu."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 1.0,
+      "detail": "Có người nhìn rõ ở tiền cảnh (người mặc áo khoác xanh bên phải và người đi bộ bên trái). Chỉ ghi nhận có người, không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 84273,
+     "output_tokens": 7642,
+     "usd": 0.01224
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 501.4,
+     "tile_sharpness": 0.432
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -9.7,
+     "clipped_share": 0.00557,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.0124
+}

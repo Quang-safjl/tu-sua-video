@@ -1,0 +1,122 @@
+{
+ "id": "t06",
+ "loai": "cảnh mới",
+ "loi": "",
+ "brief": {
+  "brand": "CLB Bóng Đá Nghé Con",
+  "text": "Trẻ em mặc áo đội tập dẫn bóng qua cọc trên sân cỏ, huấn luyện viên đứng xem.",
+  "required_texts": [
+   "CLB Bóng Đá Nghé Con",
+   "Tuyển sinh bé 6 đến 10 tuổi"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin_goc": "clb bong da Nghe Con, video doc dang story. ghi ten clb voi Tuyen sinh be 6 den 10 tuoi, hoc phi thi ai hoi inbox sau",
+ "project": {
+  "nen": "t06",
+  "ti_le": "9:16",
+  "chu": [
+   "CLB Bóng Đá Nghe Con",
+   "Tuyển sinh bé 6 đến 10 tuổi",
+   "Học phí: ai hỏi inbox nhé"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Dính bản quyền, máy không tự gỡ"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t06",
+    "ti_le": "9:16",
+    "chu": [
+     "CLB Bóng Đá Nghe Con",
+     "Tuyển sinh bé 6 đến 10 tuổi",
+     "Học phí: ai hỏi inbox nhé"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "113766e6809a",
+    "status": "BLOCKED",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Thừa chữ",
+      "detail": "Brief không yêu cầu: CLB Bóng Đá Nghe Con | Học phí: ai hỏi inbox nhé",
+      "source": "code"
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "block",
+      "second": 0.0,
+      "detail": "Logo swoosh của Nike nhìn thấy trên quần và áo polo của người đứng bên phải khung. Dấu hiệu đặc trưng hiện rõ. (giống: Nike)",
+      "action": "Xoá hoặc thay chi tiết này rồi kiểm tra lại.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "block",
+      "second": 3.5,
+      "detail": "Giày cầu thủ nhỏ ở phía dưới có các sọc đặc trưng giống logo Adidas. Chi tiết nhỏ, khó xác nhận chắc chắn. (giống: Adidas)",
+      "action": "Xoá hoặc thay chi tiết này rồi kiểm tra lại.",
+      "link": ""
+     },
+     {
+      "id": "R3",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người lớn và nhiều trẻ em nhìn rõ trong khung, xuất hiện xuyên suốt video. Cần xem xét về quyền hình ảnh và sự đồng ý của người xuất hiện.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 1,
+     "input_tokens": 11847,
+     "output_tokens": 987,
+     "usd": 0.00168
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 561.9,
+     "tile_sharpness": 0.457
+    },
+    "sound": null,
+    "heard": null
+   }
+  }
+ ],
+ "usd": 0.00168
+}

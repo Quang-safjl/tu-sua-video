@@ -1,0 +1,175 @@
+{
+ "id": "t05",
+ "loai": "lỗi thật",
+ "loi": "",
+ "brief": {
+  "brand": "Áo Ấm Bản Xa",
+  "text": "Học sinh vùng cao.",
+  "required_texts": [
+   "Áo Ấm Bản Xa",
+   "Nhận áo cũ đến 20/1"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "tin": "Nhóm Áo Ấm Bản Xa nhờ bạn làm video vuông về các bé vùng cao. Trên video để tên nhóm và Nhận áo cũ đến 20/1. Tụi mình gom ở 3 điểm, danh sách gửi sau",
+ "project": {
+  "nen": "lop",
+  "ti_le": "1:1",
+  "chu": [
+   "Nhóm Áo Ấm Bản Xa",
+   "Nhận áo cũ đến 20/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "lop",
+    "ti_le": "1:1",
+    "chu": [
+     "Nhóm Áo Ấm Bản Xa",
+     "Nhận áo cũ đến 20/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "ae942990f7c9",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": null,
+      "detail": "Soi riêng tiếng “bản” trong “Áo Ấm Bản Xa”: thấy sắc, đúng phải là hỏi",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Sửa dấu thanh trên chữ \"bản\" trong \"Áo Ấm Bản Xa\" từ dấu sắc thành dấu hỏi (bản), rồi kiểm tra lại mọi lần chữ này xuất hiện trên màn hình, kể cả phụ đề và thẻ tên."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người nhìn rõ: người phụ nữ mặc trang phục thổ cẩm ở cửa nhà và các em nhỏ đeo balo. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 36652,
+     "output_tokens": 6740,
+     "usd": 0.00703
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 659.9,
+     "tile_sharpness": 0.523
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "lop",
+    "ti_le": "1:1",
+    "chu": [
+     "Áo Ấm Bản Xa",
+     "Nhận áo cũ đến 20/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "50807099e9c2",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người nhìn rõ: một phụ nữ đứng ở cửa nhà và ba trẻ em đeo cặp. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 34083,
+     "output_tokens": 4428,
+     "usd": 0.00562
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 578.4,
+     "tile_sharpness": 0.531
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_DIACRITIC"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01286
+}

@@ -1,0 +1,180 @@
+{
+ "id": "t10",
+ "loai": "lỗi thật",
+ "loi": "",
+ "brief": {
+  "brand": "Lò Rang Gió Núi",
+  "text": "Hạt cà phê.",
+  "required_texts": [
+   "Lò Rang Gió Núi",
+   "Hạt mới rang mỗi thứ Ba"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "tin": "cho minh video vuong cua Lo Rang Gio Nui, chu la ten lo voi Hat moi rang moi thu Ba. minh o Da Lat, lam ca phe duoc 5 nam roi",
+ "project": {
+  "nen": "hat",
+  "ti_le": "1:1",
+  "chu": [
+   "Lò Rang Gió Núi",
+   "Hạt mới rang mỗi thứ Ba",
+   "5 năm rang cà phê ở Đà Lạt"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "hat",
+    "ti_le": "1:1",
+    "chu": [
+     "Lò Rang Gió Núi",
+     "Hạt mới rang mỗi thứ Ba",
+     "5 năm rang cà phê ở Đà Lạt"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "43c63cca661f",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Thừa chữ",
+      "detail": "Brief không yêu cầu: 5 năm rang cà phê ở Đà Lạt",
+      "source": "code"
+     },
+     {
+      "id": "L1",
+      "code": "AUDIO_NONE",
+      "label": "Video không có tiếng",
+      "level": "should",
+      "second": null,
+      "detail": "Không có đường tiếng, hoặc cả video im lặng",
+      "confidence": "high",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Thêm đường tiếng cho toàn bộ video, ví dụ lời thuyết minh hoặc nhạc nền, rồi kiểm tra lại để chắc âm thanh phát đều từ đầu đến cuối."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 36235,
+     "output_tokens": 4759,
+     "usd": 0.006
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 975.8,
+     "tile_sharpness": 0.338
+    },
+    "sound": {
+     "has_sound": false
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "hat",
+    "ti_le": "1:1",
+    "chu": [
+     "Lò Rang Gió Núi",
+     "Hạt mới rang mỗi thứ Ba"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "a5b015fc2d6d",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_NONE",
+      "label": "Video không có tiếng",
+      "level": "should",
+      "second": null,
+      "detail": "Không có đường tiếng, hoặc cả video im lặng",
+      "confidence": "high",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Thêm đường âm thanh (nhạc nền hoặc tiếng hạt cà phê) vào video, sau đó xuất lại file và kiểm tra rằng file có track âm thanh và không bị tắt tiếng."
+     },
+     {
+      "id": "L2",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 3.5,
+      "detail": "Hạt cà phê ở giữa khung bị méo, nứt và biến dạng hình dạng so với các khung trước, có chỗ dính vào hạt bên cạnh.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Ở khoảng giây 3.5, render lại hoặc thay khung có hạt cà phê bị méo, nứt để hình dạng khớp với các khung trước. Tách hạt đang dính sang hạt bên cạnh bằng cách chỉnh vị trí hoặc cắt đoạn lỗi rồi làm mượt chuyển động."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 35838,
+     "output_tokens": 4870,
+     "usd": 0.00602
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 673.8,
+     "tile_sharpness": 0.347
+    },
+    "sound": {
+     "has_sound": false
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_EXTRA"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.0123
+}

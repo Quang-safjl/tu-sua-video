@@ -13,3 +13,13 @@ tu_sua/cham/
 tu_sua/ket_qua/
 tu_sua/ket_qua_2/**/*.mp4
 tu_sua/ket_qua_3/**/*.mp4
+tu_sua/cham_4/
+tu_sua/ket_qua_4/**/*.mp4
+tu_sua/cham_5/
+tu_sua/ket_qua_5/**/*.mp4
+tu_sua/cham_6/
+tu_sua/ket_qua_6/**/*.mp4
+
+# Canh Vita ban goc nang, ban nhe co trong docs/video
+tu_sua/nen/t*.mp4
+tu_sua/nen/p*.mp4

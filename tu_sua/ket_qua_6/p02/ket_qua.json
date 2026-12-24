@@ -1,0 +1,175 @@
+{
+ "id": "p02",
+ "loai": "sau khi vá",
+ "loi": "",
+ "brief": {
+  "brand": "Vườn Dâu Chú Lộc",
+  "text": "Một gia đình hái dâu tây chín bỏ vào giỏ giữa các luống dâu.",
+  "required_texts": [
+   "Vườn Dâu Chú Lộc",
+   "Hái dâu tại vườn 60k một kg"
+  ],
+  "voice_lines": [],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "tin": "ben minh la Vuon Dau Chu Loc, can video ngang. chu tren video: ten vuon voi Hai dau tai vuon 60k mot kg. mua nay dau ngot lam",
+ "tin_goc": "ben minh la Vuon Dau Chu Loc, can video ngang. chu tren video: ten vuon voi Hai dau tai vuon 60k mot kg. mua nay dau ngot lam",
+ "canh": "p02",
+ "project": {
+  "nen": "p02",
+  "ti_le": "16:9",
+  "chu": [
+   "Vườn Dâu Chú Lộc",
+   "Hái dâu tại vườn",
+   "60k một kg"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "p02",
+    "ti_le": "16:9",
+    "chu": [
+     "Vườn Dâu Chú Lộc",
+     "Hái dâu tại vườn",
+     "60k một kg"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "8e976f59f70c",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Chữ khác brief",
+      "detail": "Dòng không có trong brief: Hái dâu tại vườn | 60k một kg",
+      "source": "code"
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có ba người nhìn rõ (hai người lớn và một bé gái) trong vườn dâu. Không xác định danh tính; cần giấy đồng ý sử dụng hình ảnh nếu đây là người thật.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 57992,
+     "output_tokens": 5427,
+     "usd": 0.00852
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.025,
+     "sharpness": 578.9,
+     "tile_sharpness": 0.476
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -30.5,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "p02",
+    "ti_le": "16:9",
+    "chu": [
+     "Vườn Dâu Chú Lộc",
+     "Hái dâu tại vườn 60k một kg"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "0dc9537edad2",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có 3 người nhìn rõ (hai người lớn và một bé gái) trong khung hình. Không nhận diện danh tính. Nếu đây là người thật, cần kiểm tra việc có giấy tờ cho phép sử dụng hình ảnh hay không.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 58016,
+     "output_tokens": 5109,
+     "usd": 0.00835
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.025,
+     "sharpness": 585.6,
+     "tile_sharpness": 0.477
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -30.5,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_EXTRA"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01716
+}

@@ -1,0 +1,118 @@
+{
+ "id": "t08",
+ "loai": "lỗi thật",
+ "loi": "",
+ "brief": {
+  "brand": "Quán Ốc Dì Bảy",
+  "text": "Chợ đêm có quầy đồ ăn, đông người.",
+  "required_texts": [
+   "Quán Ốc Dì Bảy",
+   "Bán từ 4 giờ chiều"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin": "quan oc Di Bay trong cho dem, dang tiktok. quan ban tu 4 gio chieu toi khuya ma tren video chi ghi ten quan voi Ban tu 4 gio chieu thoi",
+ "project": {
+  "nen": "cho",
+  "ti_le": "9:16",
+  "chu": [
+   "Quán Ốc Dì Bảy",
+   "Bán từ 4 giờ chiều tới khuya"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "cho",
+    "ti_le": "9:16",
+    "chu": [
+     "Quán Ốc Dì Bảy",
+     "Bán từ 4 giờ chiều tới khuya"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "fca640edbc03",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_CLIP",
+      "label": "Vỡ tiếng",
+      "level": "should",
+      "second": null,
+      "detail": "0.6% âm thanh chạm mức tối đa",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Giảm mức âm lượng của đoạn âm thanh chạm mức tối đa (khoảng 0,6% thời lượng) bằng cách hạ gain hoặc dùng limiter, sau đó xuất lại để đảm bảo không còn tín hiệu vượt ngưỡng."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Có người đi dưới ô, mặt nhìn rõ, mặc áo mưa xanh. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Trên áo khoác đen của người đàn ông bên trái có một hình logo nhỏ màu đỏ, không đọc được chữ, không đủ dấu hiệu để xác định thương hiệu.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 83706,
+     "output_tokens": 5660,
+     "usd": 0.0112
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 368.7,
+     "tile_sharpness": 0.322
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -9.7,
+     "clipped_share": 0.00557,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.01152
+}

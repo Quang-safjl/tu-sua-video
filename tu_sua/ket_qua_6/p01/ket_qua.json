@@ -1,0 +1,175 @@
+{
+ "id": "p01",
+ "loai": "sau khi vá",
+ "loi": "",
+ "brief": {
+  "brand": "Tiệm Bánh Mì Cô Hạnh",
+  "text": "Người bán kẹp thịt, đồ chua và rau vào ổ bánh mì ở xe đẩy buổi sáng.",
+  "required_texts": [
+   "Tiệm Bánh Mì Cô Hạnh",
+   "Ổ 20k đủ nhân"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin": "Tiệm Bánh Mì Cô Hạnh, video dọc đăng tiktok nha. Ghi tên tiệm với Ổ 20k đủ nhân. Tiệm mở 5h sáng tới khi hết bánh",
+ "tin_goc": "Tiệm Bánh Mì Cô Hạnh, video dọc đăng tiktok nha. Ghi tên tiệm với Ổ 20k đủ nhân. Tiệm mở 5h sáng tới khi hết bánh",
+ "canh": "p01",
+ "project": {
+  "nen": "p01",
+  "ti_le": "9:16",
+  "chu": [
+   "Tiệm Bánh Mì Cô Hạnh",
+   "Ổ 20k đủ nhân",
+   "Mở 5h sáng tới khi hết bánh"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "p01",
+    "ti_le": "9:16",
+    "chu": [
+     "Tiệm Bánh Mì Cô Hạnh",
+     "Ổ 20k đủ nhân",
+     "Mở 5h sáng tới khi hết bánh"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "abe6100d60c3",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Chữ khác brief",
+      "detail": "Dòng không có trong brief: Mở 5h sáng tới khi hết bánh",
+      "source": "code"
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 4.0,
+      "detail": "Có một người phụ nữ mặc áo thun xám xuất hiện rõ trong khung, đang làm bánh mì. Chỉ ghi nhận có người xuất hiện, không suy đoán danh tính. Cần xác nhận quyền sử dụng hình ảnh của người này trong quảng cáo.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 57074,
+     "output_tokens": 6238,
+     "usd": 0.00882
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 473.5,
+     "tile_sharpness": 0.391
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -14.7,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "p01",
+    "ti_le": "9:16",
+    "chu": [
+     "Tiệm Bánh Mì Cô Hạnh",
+     "Ổ 20k đủ nhân"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "799577de5a47",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Người phụ nữ mặc áo thun xám làm bánh mì, khuôn mặt nhìn rõ ở khung đầu. Chỉ ghi nhận có người xuất hiện, không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 56407,
+     "output_tokens": 5716,
+     "usd": 0.0085
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 326.2,
+     "tile_sharpness": 0.372
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -14.7,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_EXTRA"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01752
+}

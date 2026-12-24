@@ -1,0 +1,124 @@
+{
+ "id": "p06",
+ "loai": "sau khi vá",
+ "loi": "",
+ "brief": {
+  "brand": "Sửa Xe Dạo Anh Long",
+  "text": "Thợ sửa bánh xe máy bên đường, chủ xe đứng chờ.",
+  "required_texts": [
+   "Sửa Xe Dạo Anh Long",
+   "Gọi là tới trong 30 phút"
+  ],
+  "voice_lines": [],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "tin": "giup em video ngang cho Sua Xe Dao Anh Long, chu la ten voi Goi la toi trong 30 phut. anh Long sua ca ban dem luon",
+ "tin_goc": "giup em video ngang cho Sua Xe Dao Anh Long, chu la ten voi Goi la toi trong 30 phut. anh Long sua ca ban dem luon",
+ "canh": "p06",
+ "project": {
+  "nen": "p06",
+  "ti_le": "16:9",
+  "chu": [
+   "Sửa Xe Đạo Anh Long",
+   "Gọi là tới trong 30 phút",
+   "Anh Long sửa ca bán đêm"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Dính bản quyền, máy không tự gỡ"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "p06",
+    "ti_le": "16:9",
+    "chu": [
+     "Sửa Xe Đạo Anh Long",
+     "Gọi là tới trong 30 phút",
+     "Anh Long sửa ca bán đêm"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "53ec8679d709",
+    "status": "BLOCKED",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Chữ khác brief",
+      "detail": "Dòng không có trong brief: Sửa Xe Đạo Anh Long | Anh Long sửa ca bán đêm",
+      "source": "code"
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "block",
+      "second": 0.0,
+      "detail": "Chữ SONIC và huy hiệu đỏ xanh trên thân sau xe máy là nhãn của bên khác (giống: Chữ SONIC trên thân xe)",
+      "action": "Xoá hoặc thay chi tiết này rồi kiểm tra lại.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Biển hiệu xanh lá có chữ ĐỨC THỊNH ở nền, là nhãn hiệu của cửa hàng khác (giống: Biển hiệu ĐỨC THỊNH)",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     },
+     {
+      "id": "R3",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Thợ sửa xe mặc áo polo xanh navy, khuôn mặt nhìn rõ một phần",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 1,
+     "input_tokens": 11847,
+     "output_tokens": 1353,
+     "usd": 0.00186
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 695.6,
+     "tile_sharpness": 0.443
+    },
+    "sound": null,
+    "heard": null
+   }
+  }
+ ],
+ "usd": 0.0021
+}

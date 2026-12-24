@@ -1,0 +1,97 @@
+{
+ "id": "t09",
+ "loai": "cảnh mới",
+ "loi": "",
+ "brief": {
+  "brand": "Trạm Cứu Hộ Mèo Hẻm 9",
+  "text": "Ba con mèo con chơi trên tấm chăn, một con đi về phía máy quay.",
+  "required_texts": [
+   "Trạm Cứu Hộ Mèo Hẻm 9",
+   "Nhận nuôi miễn phí Chủ nhật này"
+  ],
+  "voice_lines": [],
+  "ratio": "4:5",
+  "min_short_side": 720
+ },
+ "tin_goc": "Trạm Cứu Hộ Mèo Hẻm 9, khổ 4:5. Ghi tên trạm và Nhận nuôi miễn phí Chủ nhật này. Đừng ghi chữ bán nha, bên mình không bán mèo",
+ "project": {
+  "nen": "t09",
+  "ti_le": "4:5",
+  "chu": [
+   "Trạm Cứu Hộ Mèo Hẻm 9",
+   "Nhận nuôi miễn phí Chủ nhật này"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t09",
+    "ti_le": "4:5",
+    "chu": [
+     "Trạm Cứu Hộ Mèo Hẻm 9",
+     "Nhận nuôi miễn phí Chủ nhật này"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "ee5313bd9a64",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_QUIET",
+      "label": "Tiếng quá nhỏ",
+      "level": "should",
+      "second": null,
+      "detail": "Độ to đo được -34.8 dB, khá nhỏ",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Tăng âm lượng toàn bộ đoạn âm thanh lên khoảng 25 đến 30 dB trong phần mềm dựng (hoặc dùng chức năng chuẩn hóa loudness) để mức đo đạt khoảng -16 đến -20 dB, rồi kiểm tra lại mà không làm méo tiếng. Nếu tiếng chủ yếu từ mèo và chăn, ưu tiên tăng riêng đoạn đó để tránh đẩy tạp âm lên quá mức."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 47181,
+     "output_tokens": 5643,
+     "usd": 0.00754
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 518.8,
+     "tile_sharpness": 0.359
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -34.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00754
+}

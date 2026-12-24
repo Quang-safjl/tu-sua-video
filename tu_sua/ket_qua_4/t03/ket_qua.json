@@ -1,0 +1,104 @@
+{
+ "id": "t03",
+ "loai": "lỗi thật",
+ "loi": "",
+ "brief": {
+  "brand": "Cà Phê Nắng Sớm",
+  "text": "Hạt cà phê.",
+  "required_texts": [
+   "Cà Phê Nắng Sớm",
+   "Mở cửa từ 6 giờ 30"
+  ],
+  "voice_lines": [
+   "Cà phê Nắng Sớm, mở cửa từ sáu giờ rưỡi sáng."
+  ],
+  "ratio": "4:5",
+  "min_short_side": 720
+ },
+ "tin": "ca phe Nang Som, video 4:5, ghi ten quan voi dong Mo cua tu 6 gio 30. them giong doc: ca phe Nang Som, mo cua tu sau gio ruoi sang",
+ "project": {
+  "nen": "hat",
+  "ti_le": "4:5",
+  "chu": [
+   "Cà phê Nắng Sớm",
+   "Mở cửa từ 6 giờ 30"
+  ],
+  "giong": "Cà phê Nắng Sớm, mở cửa từ sáu giờ rưỡi sáng.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "hat",
+    "ti_le": "4:5",
+    "chu": [
+     "Cà phê Nắng Sớm",
+     "Mở cửa từ 6 giờ 30"
+    ],
+    "giong": "Cà phê Nắng Sớm, mở cửa từ sáu giờ rưỡi sáng.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "aff78ca6c777",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "VOICE_TONE",
+      "label": "Có thể đọc sai dấu",
+      "level": "should",
+      "second": 0.0,
+      "detail": "“cá” thay vì “cà”. Nghe được “cá phê nắng sớm mở cửa từ sáu giờ dưỡi sáng”, kịch bản là “Cà phê Nắng Sớm, mở cửa từ sáu giờ rưỡi sáng.”",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Tạo giọng đọc",
+      "fix": "Thu lại hoặc sửa phần lời đọc để giọng đọc phát rõ \"cà phê\" và \"rưỡi\", đối chiếu với kịch bản \"Cà phê Nắng Sớm, mở cửa từ sáu giờ rưỡi sáng\". Nếu dùng giọng AI, thay cách viết hoặc phiên âm của từ đó rồi nghe lại toàn bộ câu."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 40972,
+     "output_tokens": 4298,
+     "usd": 0.00625
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 547.4,
+     "tile_sharpness": 0.304
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -14.6,
+     "clipped_share": 0.0,
+     "silence": 0.9,
+     "silence_at": 3.1
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "Cá phê nắng sớm mở cửa từ 6 giờ dưỡi sáng."
+     }
+    ]
+   }
+  }
+ ],
+ "usd": 0.00652
+}

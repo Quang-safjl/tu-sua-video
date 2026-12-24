@@ -1,0 +1,97 @@
+{
+ "id": "t09",
+ "loai": "lỗi thật",
+ "loi": "",
+ "brief": {
+  "brand": "Trạm Cứu Hộ Mèo Hẻm 9",
+  "text": "Mèo con.",
+  "required_texts": [
+   "Trạm Cứu Hộ Mèo Hẻm 9",
+   "Nhận nuôi miễn phí Chủ nhật này"
+  ],
+  "voice_lines": [],
+  "ratio": "4:5",
+  "min_short_side": 720
+ },
+ "tin": "Trạm Cứu Hộ Mèo Hẻm 9, khổ 4:5. Ghi tên trạm và Nhận nuôi miễn phí Chủ nhật này. Đừng ghi chữ bán nha, bên mình không bán mèo",
+ "project": {
+  "nen": "meo",
+  "ti_le": "4:5",
+  "chu": [
+   "Trạm Cứu Hộ Mèo Hẻm 9",
+   "Nhận nuôi miễn phí Chủ nhật này"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "meo",
+    "ti_le": "4:5",
+    "chu": [
+     "Trạm Cứu Hộ Mèo Hẻm 9",
+     "Nhận nuôi miễn phí Chủ nhật này"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "9ec535886531",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_QUIET",
+      "label": "Tiếng quá nhỏ",
+      "level": "should",
+      "second": null,
+      "detail": "Độ to đo được -33.1 dB, khá nhỏ",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Tăng âm lượng giọng hoặc âm thanh chính lên khoảng 8 đến 10 dB để đạt mức trung bình quanh -24 dB, sau đó kiểm tra lại không bị rè hay clipping ở đoạn to nhất."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 43603,
+     "output_tokens": 5379,
+     "usd": 0.00705
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 547.3,
+     "tile_sharpness": 0.307
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -33.1,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00716
+}

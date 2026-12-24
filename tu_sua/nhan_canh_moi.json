@@ -1,0 +1,69 @@
+[
+ {
+  "clip": "c01A",
+  "nhan": "Cần sửa",
+  "ly_do": "trong hình là xe đạp mà "
+ },
+ {
+  "clip": "c02A",
+  "nhan": "Cần sửa",
+  "ly_do": "thừa chữ cần có"
+ },
+ {
+  "clip": "c02B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c03A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c04A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c05A",
+  "ly_do": "thừa chữ phải có : \"tới khuya\"",
+  "nhan": "Cần sửa"
+ },
+ {
+  "clip": "c06A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c07A",
+  "nhan": "Cần sửa",
+  "ly_do": "thừa chữ cần có"
+ },
+ {
+  "clip": "c08A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c09A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c09B",
+  "nhan": "Cần sửa",
+  "ly_do": "thừa chữ cần có"
+ },
+ {
+  "clip": "c10A",
+  "nhan": "Cần sửa",
+  "ly_do": "thừa chữ cần có"
+ },
+ {
+  "clip": "c11A",
+  "nhan": "Cần sửa",
+  "ly_do": "thừa chữ cần có"
+ },
+ {
+  "clip": "c11B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c12A",
+  "nhan": "Đăng được"
+ }
+]

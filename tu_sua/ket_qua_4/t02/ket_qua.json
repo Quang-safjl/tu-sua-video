@@ -1,0 +1,123 @@
+{
+ "id": "t02",
+ "loai": "lỗi thật",
+ "loi": "",
+ "brief": {
+  "brand": "Spa Thú Cưng Bông Xù",
+  "text": "Mèo con.",
+  "required_texts": [
+   "Spa Thú Cưng Bông Xù",
+   "Tắm sấy chỉ từ 150k"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "tin": "Mình bên Spa Thú Cưng Bông Xù, cần video vuông. Ghi tên spa với Tắm sấy chỉ từ 150k. À đừng ghi địa chỉ nhé tại sắp chuyển chỗ",
+ "project": {
+  "nen": "meo",
+  "ti_le": "1:1",
+  "chu": [
+   "Spa Thú Cưng Bông Xù",
+   "Tắm sấy chỉ từ 150k"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Bộ chấm chưa chắc"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "meo",
+    "ti_le": "1:1",
+    "chu": [
+     "Spa Thú Cưng Bông Xù",
+     "Tắm sấy chỉ từ 150k"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "67e05df9535e",
+    "status": "HUMAN_REVIEW",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 2.5,
+      "detail": "Hai chân trước trắng bị mờ, phát sáng và kéo dài bất thường, trông không liền với thân mèo.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Vẽ lại hoặc render lại hai chân trước trắng sao cho liền với thân mèo, bỏ hiệu ứng mờ và phát sáng, và giữ kích thước, hình dạng tự nhiên. Kiểm tra lại các khung hình quanh mốc 2.5 giây."
+     },
+     {
+      "id": "L2",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 3.5,
+      "detail": "Chân trước trắng phát sáng như bóng mờ, tách khỏi thân, hình dạng không tự nhiên.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Sửa cùng hai chân trước trắng ở mốc 3.5 giây: bỏ lớp sáng mờ, nối chân với thân liền mạch và chỉnh hình dạng cho đúng giải phẫu. Đảm bảo khung hình này khớp với cảnh trước và sau để không bị giật."
+     },
+     {
+      "id": "L3",
+      "code": "AUDIO_QUIET",
+      "label": "Tiếng quá nhỏ",
+      "level": "should",
+      "second": null,
+      "detail": "Độ to đo được -33.1 dB, khá nhỏ",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Tăng âm lượng toàn bộ âm thanh hoặc chuẩn hóa (normalize) để mức trung bình cao hơn khoảng 33 dB so với hiện tại, đồng thời kiểm tra để không bị clipping ở đỉnh."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 35440,
+     "output_tokens": 5479,
+     "usd": 0.00628
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 587.8,
+     "tile_sharpness": 0.317
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -33.1,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00649
+}

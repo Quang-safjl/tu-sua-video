@@ -1,0 +1,110 @@
+{
+ "id": "p04",
+ "loai": "sau khi vá",
+ "loi": "",
+ "brief": {
+  "brand": "Tiệm Hoa Nắng Hạ",
+  "text": "Người bán hoa buộc ruy băng cho bó hoa hướng dương và hoa hồng.",
+  "required_texts": [
+   "Tiệm Hoa Nắng Hạ",
+   "Giao hoa trong 2 giờ"
+  ],
+  "voice_lines": [
+   "Tiệm hoa Nắng Hạ, giao hoa trong hai giờ."
+  ],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin": "tiem hoa Nang Ha, lam video doc dang story. ghi ten tiem voi Giao hoa trong 2 gio. co giong doc: Tiệm hoa Nắng Hạ, giao hoa trong hai giờ.",
+ "tin_goc": "tiem hoa Nang Ha, lam video doc dang story. ghi ten tiem voi Giao hoa trong 2 gio. co giong doc: Tiệm hoa Nắng Hạ, giao hoa trong hai giờ.",
+ "canh": "p04",
+ "project": {
+  "nen": "p04",
+  "ti_le": "9:16",
+  "chu": [
+   "Tiệm hoa Nắng Hạ",
+   "Giao hoa trong 2 giờ"
+  ],
+  "giong": "Tiệm hoa Nắng Hạ, giao hoa trong hai giờ.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Bộ chấm chưa chấm xong: text: chưa soi rõ dấu của: tiệm, nắng, hạ"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "p04",
+    "ti_le": "9:16",
+    "chu": [
+     "Tiệm hoa Nắng Hạ",
+     "Giao hoa trong 2 giờ"
+    ],
+    "giong": "Tiệm hoa Nắng Hạ, giao hoa trong hai giờ.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "bb41bb7768f4",
+    "status": "INCOMPLETE",
+    "errors": [
+     "text: chưa soi rõ dấu của: tiệm, nắng, hạ"
+    ],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 1.5,
+      "detail": "Bàn tay dưới bên trái trông nhoè và dính vào cổ tay/tay áo, các ngón tay không rõ ràng.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Tạo lại hoặc thay đoạn có bàn tay dưới bên trái trong khoảng 1,5 giây để các ngón tay rõ ràng và tách khỏi cổ tay, tay áo; nếu dùng AI, render lại cảnh đó hoặc cắt bớt khung hình có tay bị nhoè, đồng thời kiểm tra lại toàn bộ cảnh buộc ruy băng."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 58813,
+     "output_tokens": 7340,
+     "usd": 0.00955
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 394.8,
+     "tile_sharpness": 0.393
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -17.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "Tiệm hoàn nắng hạ, sao ngoài trong 2 giờ."
+     }
+    ]
+   }
+  }
+ ],
+ "usd": 0.00977
+}

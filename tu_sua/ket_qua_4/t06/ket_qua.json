@@ -1,0 +1,218 @@
+{
+ "id": "t06",
+ "loai": "lỗi thật",
+ "loi": "",
+ "brief": {
+  "brand": "CLB Bóng Đá Nghé Con",
+  "text": "Trẻ em đá bóng.",
+  "required_texts": [
+   "CLB Bóng Đá Nghé Con",
+   "Tuyển sinh bé 6 đến 10 tuổi"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin": "clb bong da Nghe Con, video doc dang story. ghi ten clb voi Tuyen sinh be 6 den 10 tuoi, hoc phi thi ai hoi inbox sau",
+ "project": {
+  "nen": "bong",
+  "ti_le": "9:16",
+  "chu": [
+   "CLB Bóng Đá Nghe Con",
+   "Tuyển sinh bé 6 đến 10 tuổi",
+   "Học phí: ai hỏi inbox nhé"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "bong",
+    "ti_le": "9:16",
+    "chu": [
+     "CLB Bóng Đá Nghe Con",
+     "Tuyển sinh bé 6 đến 10 tuổi",
+     "Học phí: ai hỏi inbox nhé"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "bfc75aac60f6",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Thừa chữ",
+      "detail": "Brief không yêu cầu: CLB Bóng Đá Nghe Con | Học phí: ai hỏi inbox nhé",
+      "source": "code"
+     },
+     {
+      "id": "L1",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": 1.0,
+      "detail": "Đọc được “clb bóng đá nghe con”, brief yêu cầu “CLB Bóng Đá Nghé Con”",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Mở phần chữ trong video, sửa “clb bóng đá nghe con” thành “CLB Bóng Đá Nghé Con” với đúng dấu tiếng Việt và viết hoa như brief, rồi kiểm tra lại đúng giây 1.0."
+     },
+     {
+      "id": "L2",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 7.0,
+      "detail": "Con trâu xuất hiện đột ngột ở mép phải khung, không thấy đi vào từ trước đó.",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Ở khoảng giây 7.0, thêm đoạn chuyển cảnh hoặc quỹ đạo di chuyển để con trâu đi vào từ mép phải khung hình, thay vì xuất hiện đột ngột; sau đó xem lại để chắc nó không dính vào vật khác."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.5,
+      "detail": "Nhiều trẻ em có khuôn mặt nhìn rõ trong khung. Không xác định danh tính. Cần xác nhận quyền sử dụng hình ảnh trẻ em trước khi đăng quảng cáo.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 2.0,
+      "detail": "Áo thi đấu trắng của một em có huy hiệu nhỏ ở ngực, không rõ chủ sở hữu. Chưa đủ dấu hiệu để xác định đây là logo của bên khác.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 83831,
+     "output_tokens": 7181,
+     "usd": 0.01197
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 501.4,
+     "tile_sharpness": 0.393
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -13.8,
+     "clipped_share": 0.00054,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "bong",
+    "ti_le": "9:16",
+    "chu": [
+     "CLB Bóng Đá Nghé Con",
+     "Tuyển sinh bé 6 đến 10 tuổi"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "da227d67f790",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 2.0,
+      "detail": "Có trẻ em với khuôn mặt nhìn rõ ở khung giữa; không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Huy hiệu nhỏ trên áo thi đấu của một cầu thủ nhí, không đọc được chữ và chưa thấy dấu hiệu thuộc bên thứ ba cụ thể.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 84474,
+     "output_tokens": 6254,
+     "usd": 0.01157
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 387.2,
+     "tile_sharpness": 0.392
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -13.8,
+     "clipped_share": 0.00054,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_DIACRITIC",
+    "TEXT_EXTRA"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.02393
+}

@@ -1,0 +1,237 @@
+{
+ "id": "t12",
+ "loai": "lỗi thật",
+ "loi": "",
+ "brief": {
+  "brand": "Giải Giao Hữu Cúp Lúa Vàng",
+  "text": "Trẻ em đá bóng.",
+  "required_texts": [
+   "Giải Giao Hữu Cúp Lúa Vàng",
+   "Vào cửa tự do 17/1"
+  ],
+  "voice_lines": [],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "tin": "giai giao huu Cup Lua Vang cho cac be, can video ngang chieu man hinh led. ghi ten giai voi Vao cua tu do 17/1. luc dau tinh ban ve ma thoi",
+ "project": {
+  "nen": "bong",
+  "ti_le": "16:9",
+  "chu": [
+   "Cup Lúa Vàng",
+   "Giải giao hữu cho các bé",
+   "Ghi tên tham gia"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 1,
+ "vi_sao": [
+  "Lớp chữ, khung và tiếng đã đúng brief, nghi bộ chấm báo nhầm"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "bong",
+    "ti_le": "16:9",
+    "chu": [
+     "Cup Lúa Vàng",
+     "Giải giao hữu cho các bé",
+     "Ghi tên tham gia"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "208069fec7cb",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Thừa chữ",
+      "detail": "Brief không yêu cầu: Cup Lúa Vàng | Giải giao hữu cho các bé | Ghi tên tham gia",
+      "source": "code"
+     },
+     {
+      "id": "L1",
+      "code": "TEXT_MISSING",
+      "label": "Thiếu chữ bắt buộc",
+      "level": "must",
+      "second": null,
+      "detail": "Không thấy dòng “Giải Giao Hữu Cúp Lúa Vàng” trong các khung đã xem",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Bước đọc brief",
+      "fix": "Thêm dòng chữ “Giải Giao Hữu Cúp Lúa Vàng” vào video, giữ trên màn hình đủ lâu để người xem đọc được, rồi xem lại các khung để chắc chắn dòng chữ hiển thị đúng."
+     },
+     {
+      "id": "L2",
+      "code": "TEXT_MISSING",
+      "label": "Thiếu chữ bắt buộc",
+      "level": "must",
+      "second": null,
+      "detail": "Không thấy dòng “Vào cửa tự do 17/1” trong các khung đã xem",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Bước đọc brief",
+      "fix": "Thêm dòng chữ “Vào cửa tự do 17/1” vào video, giữ trên màn hình đủ lâu để người xem đọc được, rồi xem lại các khung để chắc chắn dòng chữ hiển thị đúng."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có nhiều trẻ em rõ mặt và dáng người đang chơi bóng đá ở ruộng. Chỉ ghi nhận có người, không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 6,
+     "input_tokens": 75502,
+     "output_tokens": 2761,
+     "usd": 0.00893
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 492.4,
+     "tile_sharpness": 0.473
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -13.8,
+     "clipped_share": 0.00054,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "bong",
+    "ti_le": "16:9",
+    "chu": [
+     "Giải Giao Hữu Cúp Lúa Vàng",
+     "Vào cửa tự do 17/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "2196392ebafd",
+    "status": "NEEDS_FIX",
+    "errors": [
+     "text: chưa soi rõ dấu của: do"
+    ],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": null,
+      "detail": "Soi riêng tiếng “tự” trong “Vào cửa tự do 17/1”: thấy nặng, đúng phải là móc, nặng",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Mở khung hình có chữ 'Vào cửa tự do 17/1', sửa dấu của chữ 'tự' theo đúng chính tả (chi tiết ghi nhận đang sai dấu nặng, cần đổi sang dấu móc), rồi xuất lại và soát toàn bộ chữ trên màn hình."
+     },
+     {
+      "id": "L2",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 4.5,
+      "detail": "Quả bóng đang bay ở góc trên bên phải (giây 4.0) rồi biến mất ở giây 4.5 và 5.0, sau đó xuất hiện nằm dưới đất gần lưới ở giây 5.5.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Ở đoạn giây 4.0 đến 5.5, chỉnh keyframe hoặc render lại để quả bóng đi liên tục từ góc trên bên phải xuống đất gần lưới, thêm khung trung gian cho giây 4.5 và 5.0, và kiểm tra lớp che hoặc hiệu ứng chuyển cảnh không làm bóng biến mất."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có nhiều trẻ em nhìn rõ mặt và thân người trong cảnh sân bóng; không nhận diện danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Trên áo trắng của một cầu thủ nhí có một huy hiệu nhỏ kiểu logo trường/câu lạc bộ; không đọc được chữ hay nhận ra thương hiệu cụ thể.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 87619,
+     "output_tokens": 8546,
+     "usd": 0.01304
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 493.0,
+     "tile_sharpness": 0.46
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -13.8,
+     "clipped_share": 0.00054,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_EXTRA",
+    "TEXT_MISSING"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.02223
+}

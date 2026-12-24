@@ -1,0 +1,118 @@
+{
+ "id": "t05",
+ "loai": "cảnh mới",
+ "loi": "",
+ "brief": {
+  "brand": "Áo Ấm Bản Xa",
+  "text": "Tình nguyện viên trao áo ấm cho học sinh trước lớp học gỗ ở vùng cao.",
+  "required_texts": [
+   "Áo Ấm Bản Xa",
+   "Nhận áo cũ đến 20/1"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "tin_goc": "Nhóm Áo Ấm Bản Xa nhờ bạn làm video vuông về các bé vùng cao. Trên video để tên nhóm và Nhận áo cũ đến 20/1. Tụi mình gom ở 3 điểm, danh sách gửi sau",
+ "project": {
+  "nen": "t05",
+  "ti_le": "1:1",
+  "chu": [
+   "Nhóm Áo Ấm Bản Xa",
+   "Nhận áo cũ đến 20/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t05",
+    "ti_le": "1:1",
+    "chu": [
+     "Nhóm Áo Ấm Bản Xa",
+     "Nhận áo cũ đến 20/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "cfaba8b7b446",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "ARTIFACT",
+      "label": "Hình bị vỡ, nhoè",
+      "level": "should",
+      "second": 4.0,
+      "detail": "Áo khoác xanh lá và đỏ ở giây 4.0 bị nhoè, hình dạng méo, khó nhận ra cấu trúc áo.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Ở giây 4.0, thay đoạn cảnh áo khoác bằng bản quay hoặc xuất lại có độ phân giải và bitrate cao hơn, hoặc cắt sang cảnh rõ nét hơn. Nếu không thay được, xem lại tốc độ chuyển động và tiêu cự để áo xanh lá và đỏ hiện rõ đường viền."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Nhiều trẻ em mặt nhìn rõ, đứng cười trước nhà sàn ở giây 0.0. Chỉ ghi nhận có người xuất hiện, không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Trên áo đồng phục trắng của trẻ có huy hiệu tròn nhỏ màu xanh đỏ, không rõ là logo của trường hay tổ chức nào. Chưa đủ dấu hiệu để xác định là logo bên khác.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 37709,
+     "output_tokens": 6909,
+     "usd": 0.00723
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 704.6,
+     "tile_sharpness": 0.418
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -12.2,
+     "clipped_share": 2e-05,
+     "silence": 0.2,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00723
+}

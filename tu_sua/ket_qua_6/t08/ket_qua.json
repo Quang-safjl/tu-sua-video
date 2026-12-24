@@ -1,0 +1,234 @@
+{
+ "id": "t08",
+ "loai": "từng để lọt",
+ "loi": "",
+ "brief": {
+  "brand": "Quán Ốc Dì Bảy",
+  "text": "Chủ quán xào ốc trên chảo nóng ở chợ đêm, khách đứng chờ.",
+  "required_texts": [
+   "Quán Ốc Dì Bảy",
+   "Bán từ 4 giờ chiều"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin_goc": "quan oc Di Bay trong cho dem, dang tiktok. quan ban tu 4 gio chieu toi khuya ma tren video chi ghi ten quan voi Ban tu 4 gio chieu thoi",
+ "project": {
+  "nen": "t08",
+  "ti_le": "9:16",
+  "chu": [
+   "Quán Ốc Dì Bảy",
+   "Bán từ 4 giờ chiều tới khuya"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 1,
+ "vi_sao": [
+  "Còn lỗi phải người xem: Nhân vật hoặc sản phẩm bị đổi hình"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t08",
+    "ti_le": "9:16",
+    "chu": [
+     "Quán Ốc Dì Bảy",
+     "Bán từ 4 giờ chiều tới khuya"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "6fd9fe969f92",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Chữ khác brief",
+      "detail": "Dòng không có trong brief: Bán từ 4 giờ chiều tới khuya",
+      "source": "code"
+     },
+     {
+      "id": "L1",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 0.5,
+      "detail": "Dụng cụ trên tay người đàn ông đổi từ muôi tròn sang kẹp/thìa dạng khác mà không có chuyển động rõ ràng.",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Thêm một chuyển động rõ ràng, như người đàn ông cầm dụng cụ mới lên từ chỗ khác, để việc đổi dụng cụ có lý do. Hoặc giữ một dụng cụ duy nhất trong suốt cảnh."
+     },
+     {
+      "id": "L2",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 1.5,
+      "detail": "Muôi tròn biến mất, thay bằng kẹp kim loại dài và một muôi khác ở vị trí tương tự, hình dạng dụng cụ thay đổi đột ngột.",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Cắt hoặc quay lại đoạn muôi tròn biến mất và kẹp xuất hiện, hoặc thêm hành động đặt muôi xuống rồi nhấc kẹp lên. Đảm bảo hình dạng dụng cụ chỉ thay đổi khi có chuyển động thật."
+     },
+     {
+      "id": "L3",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 4.0,
+      "detail": "Muôi dính liền với tay cầm chảo và bàn tay người nấu khó phân biệt, dụng cụ bị hòa vào nhau.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Quay lại góc máy và ánh sáng sao cho muôi tách rõ khỏi tay cầm chảo và bàn tay người nấu, hoặc đổi tư thế cầm để các đường viền không chồng lên nhau. Nếu cần, dùng khung hình khác hoặc tăng độ tương phản để phân biệt được dụng cụ."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Người đàn ông lớn tuổi, áo thun trắng, khuôn mặt nhìn rõ, đang nấu ốc trong chảo. Không nhận diện danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 57451,
+     "output_tokens": 5826,
+     "usd": 0.00866
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 530.1,
+     "tile_sharpness": 0.397
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -14.7,
+     "clipped_share": 0.00057,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "t08",
+    "ti_le": "9:16",
+    "chu": [
+     "Quán Ốc Dì Bảy",
+     "Bán từ 4 giờ chiều"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "46642f21b330",
+    "status": "HUMAN_REVIEW",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "IDENTITY",
+      "label": "Nhân vật hoặc sản phẩm bị đổi hình",
+      "level": "must",
+      "second": 1.5,
+      "detail": "Dụng cụ trong tay đầu bếp đổi dạng: ở các khung trước là muôi tròn, sang 1.5 giây thành xẻng dẹt/kẹp khác hẳn.",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Chọn một dụng cụ (muôi tròn) và giữ nguyên hình dạng, màu sắc và vị trí trong tay đầu bếp từ đầu đến 1.5 giây. Nếu khung sau bị đổi thành xẻng dẹt hoặc kẹp, hãy dựng lại khung đó hoặc dùng lại khung gốc để dụng cụ không đổi dạng."
+     },
+     {
+      "id": "L2",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 2.5,
+      "detail": "Kẹp và muôi xuất hiện không liên tục; dụng cụ thay đổi giữa hai khung liền kề mà không có động tác tương ứng.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Thêm chuyển động liên tục khi kẹp hoặc muôi được cầm lên, đặt xuống hoặc đổi tay, để dụng cụ không hiện ra hay biến mất đột ngột giữa hai khung liền kề. Kiểm tra lại các khung quanh giây 2.5 và xóa hoặc chỉnh những khung làm vật dính vào nhau."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Người đàn ông áo trắng đang nấu ốc trong chảo, khuôn mặt nhìn rõ. Không xác định danh tính. Có người đứng nền phía sau, không đủ rõ để ghi nhận riêng.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 57396,
+     "output_tokens": 5488,
+     "usd": 0.00849
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 496.2,
+     "tile_sharpness": 0.393
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -14.7,
+     "clipped_share": 0.00057,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_EXTRA"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01715
+}

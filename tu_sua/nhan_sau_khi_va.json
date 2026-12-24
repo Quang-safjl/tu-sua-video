@@ -1,0 +1,60 @@
+[
+ {
+  "clip": "c01A",
+  "nhan": "Cần sửa",
+  "ly_do": "thừa chữ nhóm "
+ },
+ {
+  "clip": "c01B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c02A",
+  "nhan": "Cần sửa",
+  "ly_do": "thừa chữ cần có"
+ },
+ {
+  "clip": "c02B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c03A",
+  "nhan": "Cần sửa",
+  "ly_do": "để thành 1 dòng ở 2 dòng dưới thôi"
+ },
+ {
+  "clip": "c03B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c04A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c05A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c05B",
+  "nhan": "Cần sửa",
+  "ly_do": "thừa chữ tới khuya"
+ },
+ {
+  "clip": "c06A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c06B",
+  "nhan": "Cần sửa",
+  "ly_do": "thừa chữ cần có"
+ },
+ {
+  "clip": "c07A",
+  "nhan": "Cần sửa",
+  "ly_do": "thừa chữ cần có"
+ },
+ {
+  "clip": "c08A",
+  "nhan": "Đăng được"
+ }
+]

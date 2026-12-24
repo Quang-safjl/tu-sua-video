@@ -78,8 +78,8 @@ def test_unverified_fix_goes_to_a_person_with_the_new_version():
 
 
 def test_unverified_fix_with_the_error_still_there_is_rejected():
-    _, b, p = de_bai.CAI_LOI[0]
-    out, _ = go(p, b, lambda x, k: res("TEXT_DIACRITIC", status="INCOMPLETE" if k else None))
+    _, b, p = de_bai.CAI_LOI[6]
+    out, _ = go(p, b, lambda x, k: res("AUDIO_CLIP_HEAVY", status="INCOMPLETE" if k else None))
     assert out["giu_ban"] == 0
 
 
@@ -137,8 +137,10 @@ def test_extra_line_is_removed():
     assert out["qua_trinh"][0]["cham"]["findings"][0]["code"] == "TEXT_EXTRA"
 
 
-def test_wrong_text_is_not_called_extra():
-    _, b, p = de_bai.CAI_LOI[0]
-    assert sua.extra_text(p, b, res())["findings"] == []
-    case = {**p, "chu": [t.upper() for t in b["required_texts"]]}
-    assert sua.extra_text(case, b, res())["findings"] == []
+def test_any_line_that_differs_from_brief_is_caught():
+    b = de_bai.LOI_THAT[7][1]
+    p = {**de_bai.good("cho", b), "chu": ["Quán Ốc Dì Bảy", "Bán từ 4 giờ chiều tới khuya"]}
+    out, made = go(p, b, lambda x, k: res())
+    assert out["ket"] == "TU_TRA" and out["giu_ban"] == 1 and made[1]["chu"] == b["required_texts"]
+    same = {**p, "chu": [t.upper() for t in b["required_texts"]]}  # chỉ khác viết hoa thì không tính
+    assert sua.extra_text(same, b, res())["findings"] == []

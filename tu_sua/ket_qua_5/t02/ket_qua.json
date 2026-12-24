@@ -1,0 +1,84 @@
+{
+ "id": "t02",
+ "loai": "cảnh mới",
+ "loi": "",
+ "brief": {
+  "brand": "Spa Thú Cưng Bông Xù",
+  "text": "Thợ sấy lông cho mèo trên bàn ở tiệm spa thú cưng.",
+  "required_texts": [
+   "Spa Thú Cưng Bông Xù",
+   "Tắm sấy chỉ từ 150k"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "tin_goc": "Mình bên Spa Thú Cưng Bông Xù, cần video vuông. Ghi tên spa với Tắm sấy chỉ từ 150k. À đừng ghi địa chỉ nhé tại sắp chuyển chỗ",
+ "project": {
+  "nen": "t02",
+  "ti_le": "1:1",
+  "chu": [
+   "Spa Thú Cưng Bông Xù",
+   "Tắm sấy chỉ từ 150k"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t02",
+    "ti_le": "1:1",
+    "chu": [
+     "Spa Thú Cưng Bông Xù",
+     "Tắm sấy chỉ từ 150k"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "c9b70435a8ba",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 37425,
+     "output_tokens": 5017,
+     "usd": 0.00626
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 483.8,
+     "tile_sharpness": 0.422
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -30.5,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00626
+}

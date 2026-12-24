@@ -35,13 +35,13 @@ def must(res):
 
 
 def extra_text(project, brief, res):
-    """Chữ thừa so với brief. So ngay trên lớp chữ nên không cần AI, và không nhầm với biển hiệu có sẵn trong cảnh.
-    Thêm sau khi người chấm chê một video có dòng chữ khách chỉ nói chuyện chứ không dặn ghi."""
+    """Dòng chữ khác brief. So ngay trên lớp chữ nên không cần AI, và không nhầm với biển hiệu có sẵn trong cảnh.
+    Bản đầu chỉ bắt khi thừa cả một dòng, nên để lọt "Bán từ 4 giờ chiều tới khuya". Giờ dòng nào khác brief cũng bắt."""
     allowed = {norm(t) for t in brief["required_texts"]}
-    more = [t for t in project["chu"] if t.strip() and norm(t) not in allowed and len(project["chu"]) > len(allowed)]
+    more = [t for t in project["chu"] if t.strip() and norm(t) not in allowed]
     if not more:
         return res
-    f = {"code": "TEXT_EXTRA", "level": "must", "confidence": "high", "label": "Thừa chữ", "detail": "Brief không yêu cầu: " + " | ".join(more), "source": "code"}
+    f = {"code": "TEXT_EXTRA", "level": "must", "confidence": "high", "label": "Chữ khác brief", "detail": "Dòng không có trong brief: " + " | ".join(more), "source": "code"}
     return {**res, "findings": [f, *res["findings"]], "status": "NEEDS_FIX" if res["status"] in ("READY", "HUMAN_REVIEW") else res["status"]}
 
 

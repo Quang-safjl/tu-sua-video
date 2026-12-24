@@ -1,0 +1,193 @@
+{
+ "id": "t01",
+ "loai": "cảnh mới",
+ "loi": "",
+ "brief": {
+  "brand": "Xe Máy Điện Trường Phát",
+  "text": "Cô gái đội mũ bảo hiểm đi xe máy điện qua cầu trong thành phố lúc chiều.",
+  "required_texts": [
+   "Xe Máy Điện Trường Phát",
+   "Trả góp 0 đồng"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin_goc": "e oi ben a la cua hang Xe May Dien Truong Phat, cho a cai video doc dang reels. chu thi de ten cua hang voi Tra gop 0 dong. nho la tra gop nhe khong phai giam gia",
+ "project": {
+  "nen": "t01",
+  "ti_le": "9:16",
+  "chu": [
+   "Xe Máy Điện Trường Phát",
+   "Trả góp 0 đồng",
+   "Lưu ý: đây là trả góp, không phải giảm giá"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t01",
+    "ti_le": "9:16",
+    "chu": [
+     "Xe Máy Điện Trường Phát",
+     "Trả góp 0 đồng",
+     "Lưu ý: đây là trả góp, không phải giảm giá"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "5a42578124d2",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Thừa chữ",
+      "detail": "Brief không yêu cầu: Lưu ý: đây là trả góp, không phải giảm giá",
+      "source": "code"
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Người phụ nữ đội mũ bảo hiểm, ngồi xe máy điện, khuôn mặt nhìn rõ. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Logo nhỏ trên mũ bảo hiểm, chữ gần như không đọc được. Chưa đủ dấu hiệu để kết luận là nhãn của bên khác.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 57897,
+     "output_tokens": 6796,
+     "usd": 0.00918
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 642.4,
+     "tile_sharpness": 0.383
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -18.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "t01",
+    "ti_le": "9:16",
+    "chu": [
+     "Xe Máy Điện Trường Phát",
+     "Trả góp 0 đồng"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "9131e0f9b0f6",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người phụ nữ nhìn rõ đang lái xe, không xác định danh tính",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Logo nhỏ, khó đọc trên mũ bảo hiểm, chưa rõ là nhãn hiệu của bên khác",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 56829,
+     "output_tokens": 5393,
+     "usd": 0.00838
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 499.7,
+     "tile_sharpness": 0.37
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -18.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_EXTRA"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01756
+}

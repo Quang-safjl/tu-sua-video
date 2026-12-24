@@ -1,0 +1,108 @@
+{
+ "id": "t03",
+ "loai": "cảnh mới",
+ "loi": "",
+ "brief": {
+  "brand": "Cà Phê Nắng Sớm",
+  "text": "Tay rót cà phê phin vào ly đá, có hạt cà phê trên bàn gỗ, nắng sớm qua cửa sổ.",
+  "required_texts": [
+   "Cà Phê Nắng Sớm",
+   "Mở cửa từ 6 giờ 30"
+  ],
+  "voice_lines": [
+   "Cà phê Nắng Sớm, mở cửa từ sáu giờ rưỡi sáng."
+  ],
+  "ratio": "4:5",
+  "min_short_side": 720
+ },
+ "tin_goc": "ca phe Nang Som, video 4:5, ghi ten quan voi dong Mo cua tu 6 gio 30. them giong doc: ca phe Nang Som, mo cua tu sau gio ruoi sang",
+ "project": {
+  "nen": "t03",
+  "ti_le": "4:5",
+  "chu": [
+   "Cà phê Nắng Sớm",
+   "Mở cửa từ 6 giờ 30"
+  ],
+  "giong": "Cà phê Nắng Sớm, mở cửa từ sáu giờ rưỡi sáng.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Bộ chấm chưa chấm xong: text: chưa soi rõ dấu của: mở, cửa, từ"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t03",
+    "ti_le": "4:5",
+    "chu": [
+     "Cà phê Nắng Sớm",
+     "Mở cửa từ 6 giờ 30"
+    ],
+    "giong": "Cà phê Nắng Sớm, mở cửa từ sáu giờ rưỡi sáng.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "4a4bb42b657d",
+    "status": "INCOMPLETE",
+    "errors": [
+     "text: chưa soi rõ dấu của: mở, cửa, từ"
+    ],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": 0.5,
+      "detail": "Đọc được “cà phê năng sớm”, brief yêu cầu “Cà Phê Nắng Sớm”",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Mở file chỉnh sửa, thay dòng chữ trên video thành “Cà Phê Nắng Sớm” với đủ dấu tiếng Việt, rồi xuất lại và xem lại đoạn chữ đó để chắc chắn không còn chữ sai dấu."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 44820,
+     "output_tokens": 6736,
+     "usd": 0.00785
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.017,
+     "sharpness": 516.7,
+     "tile_sharpness": 0.388
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -16.0,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "Cà phê nắng sớm, mở cửa từ 6 giờ dưỡi sáng."
+     }
+    ]
+   }
+  }
+ ],
+ "usd": 0.00785
+}

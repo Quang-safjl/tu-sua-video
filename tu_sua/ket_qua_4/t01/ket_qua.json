@@ -1,0 +1,173 @@
+{
+ "id": "t01",
+ "loai": "lỗi thật",
+ "loi": "",
+ "brief": {
+  "brand": "Xe Máy Điện Trường Phát",
+  "text": "Người đi xe điện trên cầu.",
+  "required_texts": [
+   "Xe Máy Điện Trường Phát",
+   "Trả góp 0 đồng"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin": "e oi ben a la cua hang Xe May Dien Truong Phat, cho a cai video doc dang reels. chu thi de ten cua hang voi Tra gop 0 dong. nho la tra gop nhe khong phai giam gia",
+ "project": {
+  "nen": "xe",
+  "ti_le": "9:16",
+  "chu": [
+   "Xe Máy Điện Trường Phát",
+   "Trả góp 0 đồng",
+   "Lưu ý: đây là trả góp, không phải giảm giá"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "xe",
+    "ti_le": "9:16",
+    "chu": [
+     "Xe Máy Điện Trường Phát",
+     "Trả góp 0 đồng",
+     "Lưu ý: đây là trả góp, không phải giảm giá"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "ee5a63e77efb",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Thừa chữ",
+      "detail": "Brief không yêu cầu: Lưu ý: đây là trả góp, không phải giảm giá",
+      "source": "code"
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người lái xe đạp điện, mặt nhìn rõ ở góc nghiêng. Nên có giấy đồng ý sử dụng hình ảnh của người này.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 53003,
+     "output_tokens": 5863,
+     "usd": 0.00823
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 657.4,
+     "tile_sharpness": 0.316
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.6,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "xe",
+    "ti_le": "9:16",
+    "chu": [
+     "Xe Máy Điện Trường Phát",
+     "Trả góp 0 đồng"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "6b9a0df40a4f",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 1.0,
+      "detail": "Có người đi xe đạp điện, mặt nhìn rõ; không xác định danh tính. Không thấy logo bên thứ ba, nhân vật hư cấu hay tác phẩm nghệ thuật.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 51943,
+     "output_tokens": 4014,
+     "usd": 0.0072
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 405.4,
+     "tile_sharpness": 0.304
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.6,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_EXTRA"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01566
+}

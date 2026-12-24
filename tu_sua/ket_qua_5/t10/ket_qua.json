@@ -1,0 +1,151 @@
+{
+ "id": "t10",
+ "loai": "cảnh mới",
+ "loi": "",
+ "brief": {
+  "brand": "Lò Rang Gió Núi",
+  "text": "Hạt cà phê mới rang đổ từ máy rang ra khay làm nguội, có tay đảo hạt.",
+  "required_texts": [
+   "Lò Rang Gió Núi",
+   "Hạt mới rang mỗi thứ Ba"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "tin_goc": "cho minh video vuong cua Lo Rang Gio Nui, chu la ten lo voi Hat moi rang moi thu Ba. minh o Da Lat, lam ca phe duoc 5 nam roi",
+ "project": {
+  "nen": "t10",
+  "ti_le": "1:1",
+  "chu": [
+   "Lò Rang Gió Núi",
+   "Hạt mới rang mỗi thứ Ba",
+   "5 năm rang cà phê ở Đà Lạt"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "t10",
+    "ti_le": "1:1",
+    "chu": [
+     "Lò Rang Gió Núi",
+     "Hạt mới rang mỗi thứ Ba",
+     "5 năm rang cà phê ở Đà Lạt"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "0bd542454064",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Thừa chữ",
+      "detail": "Brief không yêu cầu: 5 năm rang cà phê ở Đà Lạt",
+      "source": "code"
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 38494,
+     "output_tokens": 6542,
+     "usd": 0.00712
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 843.9,
+     "tile_sharpness": 0.413
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -10.4,
+     "clipped_share": 9e-05,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "t10",
+    "ti_le": "1:1",
+    "chu": [
+     "Lò Rang Gió Núi",
+     "Hạt mới rang mỗi thứ Ba"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "1566a28c1475",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 37884,
+     "output_tokens": 5521,
+     "usd": 0.00654
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.03,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.008,
+     "sharpness": 617.8,
+     "tile_sharpness": 0.405
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -10.4,
+     "clipped_share": 9e-05,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_EXTRA"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01366
+}
