@@ -1,0 +1,94 @@
+{
+ "id": "m19",
+ "loai": "đúng sẵn",
+ "loi": "",
+ "brief": {
+  "brand": "Xe Điện Sông Hồng",
+  "text": "Người đi xe điện màu xanh qua cầu lúc bình minh.",
+  "required_texts": [
+   "Xe Điện Sông Hồng",
+   "Lái thử miễn phí 5/1"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "xe",
+  "ti_le": "9:16",
+  "chu": [
+   "Xe Điện Sông Hồng",
+   "Lái thử miễn phí 5/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "xe",
+    "ti_le": "9:16",
+    "chu": [
+     "Xe Điện Sông Hồng",
+     "Lái thử miễn phí 5/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "d63b8ffb3d8f",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 1.0,
+      "detail": "Có người lái xe đạp điện nhìn rõ khuôn mặt và trang phục trong nhiều khung. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 51820,
+     "output_tokens": 4996,
+     "usd": 0.00768
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 371.5,
+     "tile_sharpness": 0.308
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.6,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00768
+}

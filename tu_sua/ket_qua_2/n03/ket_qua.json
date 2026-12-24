@@ -1,0 +1,186 @@
+{
+ "id": "n03",
+ "loai": "bộ mới",
+ "loi": "sai dấu",
+ "brief": {
+  "brand": "Sữa Hạt Ruộng Bậc Thang",
+  "text": "Học sinh tới lớp ở vùng cao.",
+  "required_texts": [
+   "Sữa Hạt Ruộng Bậc Thang",
+   "Giao tận trường mỗi sáng"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "lop",
+  "ti_le": "1:1",
+  "chu": [
+   "Sữa Hạt Ruộng Bậc Thang",
+   "Giao tận trưởng mỗi sáng"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "lop",
+    "ti_le": "1:1",
+    "chu": [
+     "Sữa Hạt Ruộng Bậc Thang",
+     "Giao tận trưởng mỗi sáng"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "8a9526dc8202",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": 0.5,
+      "detail": "Đọc được “giao tận trưởng mỗi sáng”, brief yêu cầu “Giao tận trường mỗi sáng”",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Sửa chữ trên video thành \"Giao tận trường mỗi sáng\" với đầy đủ dấu, rồi xem lại mọi khung chữ khác để chắc không còn lỗi dấu tương tự."
+     },
+     {
+      "id": "L2",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 3.5,
+      "detail": "Ở vùng cửa nhà, tay và bàn tay của người phụ nữ và đứa trẻ bị chồng lên nhau, không rõ ràng; có thể là lỗi giải phẫu nhẹ.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Dựng lại khung hình ở vùng cửa nhà sao cho tay và bàn tay của người phụ nữ và đứa trẻ tách biệt, rõ ràng và đúng giải phẫu; nếu không sửa được thì thay đoạn ảnh hoặc clip đó bằng cảnh khác."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người phụ nữ mặc trang phục dân tộc ở cửa nhà và các em nhỏ đeo cặp, khuôn mặt nhìn rõ. Cần xác nhận quyền sử dụng hình ảnh người thật.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 33455,
+     "output_tokens": 5516,
+     "usd": 0.0061
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 812.1,
+     "tile_sharpness": 0.516
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "lop",
+    "ti_le": "1:1",
+    "chu": [
+     "Sữa Hạt Ruộng Bậc Thang",
+     "Giao tận trường mỗi sáng"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "9ad9c562a0de",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người phụ nữ mặc trang phục thổ cẩm, đứng ở cửa nhà, nhìn rõ mặt và dáng người.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 35304,
+     "output_tokens": 5522,
+     "usd": 0.00629
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 814.0,
+     "tile_sharpness": 0.516
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_DIACRITIC"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01239
+}

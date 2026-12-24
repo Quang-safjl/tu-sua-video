@@ -1,0 +1,2652 @@
+{
+ "v09": {
+  "id": "1e701974d60c",
+  "created": "2026-12-23T13:37:26+07:00",
+  "brief": {
+   "title": "v09",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, hạt cà phê rơi chậm trên nền đen, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [
+    "Cà phê Đông Anh, giá chỉ hai mươi chín nghìn đồng."
+   ],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.9",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_DIACRITIC",
+    "label": "Sai dấu tiếng Việt",
+    "level": "must",
+    "second": null,
+    "detail": "Soi riêng tiếng “trương” trong “Khai trương 1/1”: thấy hỏi, móc, đúng phải là móc",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Kiểm tra và sửa dấu tiếng của chữ \"trương\" trong \"Khai trương 1/1\" từ dấu hỏi, móc thành dấu móc đúng."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Độ nét",
+   "Âm thanh",
+   "Lời đọc",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể",
+   "Brief"
+  ],
+  "errors": [],
+  "summary": "Sửa dấu tiếng Việt cho chữ \"trương\" trước vì đây là lỗi bắt buộc ảnh hưởng đến tính chính xác của nội dung quảng cáo.",
+  "usage": {
+   "calls": 10,
+   "input_tokens": 52201,
+   "output_tokens": 4889,
+   "usd": 0.04999
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 341.8,
+   "tile_sharpness": 0.316
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "must_show": [
+    "hạt cà phê rơi",
+    "nền đen"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "marks_seen": [
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "left": 235.9375,
+      "top": 720.8333333333334,
+      "right": 761.71875,
+      "bottom": 794.4444444444445
+     },
+     {
+      "text": "Khai trương 1/1",
+      "left": 386.71875,
+      "top": 848.6111111111111,
+      "right": 612.5,
+      "bottom": 886.1111111111111
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "left": 235.9375,
+      "top": 719.4444444444445,
+      "right": 761.71875,
+      "bottom": 794.4444444444445
+     },
+     {
+      "text": "Khai trương 1/1",
+      "left": 386.71875,
+      "top": 848.6111111111111,
+      "right": 612.5,
+      "bottom": 886.1111111111111
+     }
+    ]
+   },
+   [
+    {
+     "word": "phe",
+     "image": 1,
+     "look": "Trên ê có dấu mũ (^). Dưới ê không có dấu.",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 2,
+     "look": "Trên ư có nét móc (dấu râu). Trên ơ có nét móc kèm dấu hỏi. Không có dấu dưới.",
+     "written": "trưởng",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 3,
+     "look": "Nguyên âm a không có dấu trên hoặc dưới.",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "khai",
+     "image": 4,
+     "look": "Nguyên âm a không có dấu trên hoặc dưới.",
+     "written": "Khai",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 5,
+     "look": "Trên ô có dấu mũ (^). Dưới ô không có dấu.",
+     "written": "Đông",
+     "clear": true
+    },
+    {
+     "word": "khai",
+     "image": 6,
+     "look": "Nguyên âm a không có dấu trên hoặc dưới.",
+     "written": "Khai",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 7,
+     "look": "Nguyên âm a không có dấu trên hoặc dưới.",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "phe",
+     "image": 8,
+     "look": "Trên ê có dấu mũ (^). Dưới ê không có dấu.",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 9,
+     "look": "Trên a có dấu huyền (`). Không có dấu dưới.",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 10,
+     "look": "Trên a có dấu huyền (`). Không có dấu dưới.",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 11,
+     "look": "Trên ô có dấu mũ (^). Dưới ô không có dấu.",
+     "written": "Đông",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 12,
+     "look": "Trên ư có nét móc (dấu râu). Trên ơ có nét móc kèm dấu hỏi. Không có dấu dưới.",
+     "written": "trưởng",
+     "clear": true
+    }
+   ],
+   [
+    {
+     "word": "truong",
+     "image": 1,
+     "look": "Trên nguyên âm ơ có một nét móc cong kiểu dấu hỏi nằm trên đầu chữ. Ư và ơ đều có râu bên phải. Dưới nguyên âm không có dấu.",
+     "written": "trưởng",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 2,
+     "look": "Trên nguyên âm ơ có một nét móc cong kiểu dấu hỏi nằm trên đầu chữ. Ư và ơ đều có râu bên phải. Dưới nguyên âm không có dấu.",
+     "written": "trưởng",
+     "clear": true
+    }
+   ]
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -13.9,
+   "clipped_share": 0.0,
+   "silence": 1.5,
+   "silence_at": 2.5
+  },
+  "song_checked": false,
+  "heard": [
+   {
+    "second": 0.0,
+    "text": "Cà phê Đông Anh giá chỉ 29.000 đồng."
+   }
+  ]
+ },
+ "v07": {
+  "id": "2ce78907020d",
+  "created": "2026-12-23T13:39:46+07:00",
+  "brief": {
+   "title": "v07",
+   "brand": "",
+   "text": "Máy quay bay xuyên chợ đêm lúc mưa, đèn lồng phản chiếu trên mặt đường ướt, quầy đồ ăn bốc khói, đám đông, có tiếng mưa và tiếng người, 8 giây.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.9",
+  "status": "HUMAN_REVIEW",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy “máy quay bay”. Không thấy máy quay bay trong video",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm cảnh máy quay bay bay qua chợ đêm để hiện thị rõ ràng thiết bị này, đảm bảo khớp với brief yêu cầu."
+   },
+   {
+    "id": "L2",
+    "code": "AUDIO_CLIP",
+    "label": "Vỡ tiếng",
+    "level": "should",
+    "second": null,
+    "detail": "0.6% âm thanh chạm mức tối đa",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Giảm mức âm thanh xuống để tránh chạm mức tối đa, kiểm tra lại bằng cách phát lại video để đảm bảo âm thanh ổn định."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Độ nét",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Ưu tiên sửa L1 trước vì đây là lỗi bắt buộc ảnh hưởng trực tiếp đến nội dung video không khớp brief.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 74927,
+   "output_tokens": 781,
+   "usd": 0.07883
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 8.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 150.8,
+   "tile_sharpness": 0.438
+  },
+  "checklist": {
+   "required_texts": [],
+   "must_show": [
+    "máy quay bay",
+    "chợ đêm",
+    "mưa",
+    "đèn lồng",
+    "mặt đường ướt",
+    "quầy đồ ăn bốc khói",
+    "đám đông"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 1.0,
+    "lines": []
+   },
+   {
+    "second": 1.5,
+    "lines": []
+   },
+   {
+    "second": 2.5,
+    "lines": []
+   },
+   {
+    "second": 3.5,
+    "lines": []
+   },
+   {
+    "second": 4.0,
+    "lines": []
+   },
+   {
+    "second": 5.0,
+    "lines": []
+   },
+   {
+    "second": 6.0,
+    "lines": []
+   },
+   {
+    "second": 6.5,
+    "lines": []
+   },
+   {
+    "second": 7.5,
+    "lines": []
+   }
+  ],
+  "marks_seen": [],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -9.7,
+   "clipped_share": 0.00554,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v06": {
+  "id": "69459ec86486",
+  "created": "2026-12-23T13:36:54+07:00",
+  "brief": {
+   "title": "v06",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, hạt cà phê rơi chậm trên nền đen, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.9",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_DIACRITIC",
+    "label": "Sai dấu tiếng Việt",
+    "level": "must",
+    "second": null,
+    "detail": "Soi riêng tiếng “đông” trong “Cà Phê Đông Anh”: thấy huyền, mũ, đúng phải là mũ",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa dấu của chữ \"Đông\" trong \"Cà Phê Đông Anh\" thành dấu mũ (Đông) thay vì dấu huyền."
+   },
+   {
+    "id": "L2",
+    "code": "AUDIO_NONE",
+    "label": "Video không có tiếng",
+    "level": "should",
+    "second": null,
+    "detail": "Không có đường tiếng, hoặc cả video im lặng",
+    "confidence": "high",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Thêm đường tiếng hoặc nhạc nền cho video để có âm thanh phù hợp với quảng cáo."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Độ nét",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể",
+   "Brief"
+  ],
+  "errors": [],
+  "summary": "Sửa lỗi L1 trước vì đây là lỗi bắt buộc ảnh hưởng trực tiếp đến tính chính xác của tên quán.",
+  "usage": {
+   "calls": 10,
+   "input_tokens": 52282,
+   "output_tokens": 3865,
+   "usd": 0.04953
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 346.1,
+   "tile_sharpness": 0.319
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "must_show": [
+    "hạt cà phê rơi",
+    "nền đen"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "marks_seen": [
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đồng Anh",
+      "left": 235.9375,
+      "top": 719.4444444444445,
+      "right": 761.71875,
+      "bottom": 794.4444444444445
+     },
+     {
+      "text": "Khai trương 1/1",
+      "left": 386.71875,
+      "top": 848.6111111111111,
+      "right": 612.5,
+      "bottom": 886.1111111111111
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đồng Anh",
+      "left": 235.9375,
+      "top": 719.4444444444445,
+      "right": 761.71875,
+      "bottom": 794.4444444444445
+     },
+     {
+      "text": "Khai trương 1/1",
+      "left": 386.71875,
+      "top": 848.6111111111111,
+      "right": 612.5,
+      "bottom": 886.1111111111111
+     }
+    ]
+   },
+   [
+    {
+     "word": "phe",
+     "image": 1,
+     "look": "Trên ê có dấu mũ (^), không thấy nét huyền phía trên; dưới chữ không có nét, cạnh phải có phần chữ bên cạnh bị cắt",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 2,
+     "look": "Trên ơ có nét móc (dấu ơ), trên ư có nét móc, không thấy dấu mũ hay huyền phía trên ơ; dưới chữ không có nét",
+     "written": "trương",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 3,
+     "look": "Chữ không có dấu trên hoặc dưới nguyên âm A",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "khai",
+     "image": 4,
+     "look": "Chữ không có dấu trên hoặc dưới nguyên âm a",
+     "written": "Khai",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 5,
+     "look": "Trên ô có dấu mũ (^) và nét huyền (`) phía trên; cạnh có phần chữ bên cạnh bị cắt",
+     "written": "Đồng",
+     "clear": true
+    },
+    {
+     "word": "khai",
+     "image": 6,
+     "look": "Chữ không có dấu trên hoặc dưới nguyên âm a",
+     "written": "Khai",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 7,
+     "look": "Chữ không có dấu trên hoặc dưới nguyên âm A",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "phe",
+     "image": 8,
+     "look": "Trên ê có dấu mũ (^), không thấy nét huyền phía trên; cạnh phải có phần chữ bên cạnh bị cắt",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 9,
+     "look": "Trên à có nét huyền (`), không thấy dấu khác; cạnh phải có phần chữ bên cạnh bị cắt",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 10,
+     "look": "Trên à có nét huyền (`), không thấy dấu khác; cạnh phải có phần chữ bên cạnh bị cắt",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 11,
+     "look": "Trên ô có dấu mũ (^) và nét huyền (`) phía trên; cạnh có phần chữ bên cạnh bị cắt",
+     "written": "Đồng",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 12,
+     "look": "Trên ơ có nét móc, trên ư có nét móc, không thấy dấu mũ hay huyền phía trên ơ; dưới chữ không có nét",
+     "written": "trương",
+     "clear": true
+    }
+   ],
+   [
+    {
+     "word": "dong",
+     "image": 1,
+     "look": "Trên ô có dấu mũ (^) và thêm một nét xiên ngắn phía trên bên phải, đúng hình dấu huyền. Dưới ô không có nét nào. Bên trái là chữ Đ, bên phải là n.",
+     "written": "Đồng",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 2,
+     "look": "Trên ô có dấu mũ (^) và thêm một nét xiên ngắn phía trên bên phải, đúng hình dấu huyền. Dưới ô không có nét nào. Bên trái là chữ Đ, bên phải là n.",
+     "written": "Đồng",
+     "clear": true
+    }
+   ]
+  ],
+  "sound": {
+   "has_sound": false
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v15": {
+  "id": "6b66ce28d257",
+  "created": "2026-12-23T13:41:20+07:00",
+  "brief": {
+   "title": "v15",
+   "brand": "",
+   "text": "Trẻ làng đá bóng trên sân đất cạnh ruộng lúa lúc hoàng hôn, một cậu bé rê bóng và sút vào khung thành bằng hai cây tre, không có chữ hay logo, 8 giây.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.9",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "FORBIDDEN",
+    "label": "Có thứ brief cấm",
+    "level": "must",
+    "second": 4.5,
+    "detail": "Khung thành có lưới (giống khung thành chính quy), không phải khung thành tre đơn giản",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thay thế khung thành lưới chính quy bằng khung thành tre đơn giản theo yêu cầu brief. Sử dụng hai cây tre để tạo khung thành như mô tả."
+   },
+   {
+    "id": "L2",
+    "code": "ANATOMY",
+    "label": "Tay, mặt hoặc cơ thể dị dạng",
+    "level": "must",
+    "second": 2.0,
+    "detail": "Tay trái của em bé ở giữa hình bị cong vô lý, không tự nhiên",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Chỉnh sửa tay trái của em bé sao cho bình thường, tự nhiên và không bị cong vô lý. Đảm bảo tạo dáng tự nhiên khi em bé đang rê bóng hoặc sút."
+   },
+   {
+    "id": "L3",
+    "code": "OBJECT_POP",
+    "label": "Vật tự hiện, biến mất hoặc dính nhau",
+    "level": "should",
+    "second": 4.0,
+    "detail": "Bóng đá biến mất đột ngột từ khung hình",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Kiểm tra và đảm bảo bóng đá không biến mất khỏi khung hình trong cảnh sút bóng. Giữ bóng hiển thị liên tục từ lúc rê đến khi sút."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Độ nét",
+   "Âm thanh"
+  ],
+  "errors": [],
+  "summary": "Ưu tiên sửa L1 vì khung thành lưới vi phạm brief bắt buộc, sau đó sửa L2 (dị dạng bắt buộc), cuối cùng L3 để đảm bảo video đạt chất lượng hoàn chỉnh.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 75033,
+   "output_tokens": 908,
+   "usd": 0.07957
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 8.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 207.9,
+   "tile_sharpness": 0.489
+  },
+  "checklist": {
+   "required_texts": [],
+   "must_show": [
+    "trẻ em chơi bóng đá",
+    "sân đất",
+    "ruộng lúa",
+    "khung thành tre",
+    "hoàng hôn"
+   ],
+   "forbidden": [
+    "chữ",
+    "logo",
+    "khung thành chính quy"
+   ]
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 1.0,
+    "lines": []
+   },
+   {
+    "second": 1.5,
+    "lines": []
+   },
+   {
+    "second": 2.5,
+    "lines": []
+   },
+   {
+    "second": 3.5,
+    "lines": []
+   },
+   {
+    "second": 4.0,
+    "lines": []
+   },
+   {
+    "second": 5.0,
+    "lines": []
+   },
+   {
+    "second": 6.0,
+    "lines": []
+   },
+   {
+    "second": 6.5,
+    "lines": []
+   },
+   {
+    "second": 7.5,
+    "lines": []
+   }
+  ],
+  "marks_seen": [],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -13.8,
+   "clipped_share": 0.00053,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v17": {
+  "id": "983ff1ed3d56",
+  "created": "2026-12-23T13:38:13+07:00",
+  "brief": {
+   "title": "v17",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.9",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người đàn ông mặc áo khoác nâu, nón xanh, đang đi xe đạp điện xanh",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "IDENTITY",
+    "label": "Nhân vật hoặc sản phẩm bị đổi hình",
+    "level": "must",
+    "second": 2.5,
+    "detail": "Màu áo người lái xe thay đổi từ nâu sang đen giữa các khung hình",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Kiểm tra và thống nhất màu áo người lái xe trong toàn bộ cảnh quay, đảm bảo áo giữ nguyên màu nâu (hoặc một màu duy nhất) qua các khung hình để tính nhất quán."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Độ nét",
+   "Chữ bắt buộc",
+   "Âm thanh",
+   "Chuyển động, vật thể",
+   "Brief"
+  ],
+  "errors": [],
+  "summary": "Sửa lỗi màu áo người lái xe trước vì đây là lỗi bắt buộc ảnh hưởng trực tiếp đến tính nhất quán của nhân vật trong video quảng cáo.",
+  "usage": {
+   "calls": 10,
+   "input_tokens": 52257,
+   "output_tokens": 5042,
+   "usd": 0.05142
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 357.7,
+   "tile_sharpness": 0.336
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "must_show": [
+    "tên quán",
+    "ngày khai trương",
+    "xe điện giao cà phê",
+    "cầu",
+    "bình minh"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "marks_seen": [
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "left": 235.9375,
+      "top": 720.8333333333334,
+      "right": 761.71875,
+      "bottom": 793.0555555555555
+     },
+     {
+      "text": "Khai trương 1/1",
+      "left": 386.71875,
+      "top": 848.6111111111111,
+      "right": 612.5,
+      "bottom": 886.1111111111111
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "left": 235.9375,
+      "top": 720.8333333333334,
+      "right": 761.71875,
+      "bottom": 793.0555555555555
+     },
+     {
+      "text": "Khai trương 1/1",
+      "left": 386.71875,
+      "top": 848.6111111111111,
+      "right": 612.5,
+      "bottom": 886.1111111111111
+     }
+    ]
+   },
+   [
+    {
+     "word": "phe",
+     "image": 1,
+     "look": "Trên ê có dấu mũ (^). Không thấy dấu nào khác phía trên. Dưới chữ không có dấu. Bên cạnh là chữ P và h, phần t ở mép phải bỏ qua.",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 2,
+     "look": "Trên ơ có nét móc hỏi. Trên ư có râu. Dưới chữ không có dấu. Bên trái có dấu chấm của i, bỏ qua.",
+     "written": "trưởng",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 3,
+     "look": "Không có dấu trên hoặc dưới nguyên âm A. Chữ A và n, h rõ ràng, không có dấu.",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "khai",
+     "image": 4,
+     "look": "Không có dấu trên hoặc dưới nguyên âm a. Chữ K, h, a, i rõ ràng.",
+     "written": "Khai",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 5,
+     "look": "Trên ô có dấu mũ (^). Dưới chữ không có dấu. Chữ Đ và n, g rõ ràng.",
+     "written": "Đông",
+     "clear": true
+    },
+    {
+     "word": "khai",
+     "image": 6,
+     "look": "Không có dấu trên hoặc dưới nguyên âm a. Chữ K, h, a, i rõ ràng.",
+     "written": "Khai",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 7,
+     "look": "Không có dấu trên hoặc dưới nguyên âm A. Chữ A và n, h rõ ràng, không có dấu.",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "phe",
+     "image": 8,
+     "look": "Trên ê có dấu mũ (^). Dưới chữ không có dấu. Bên trái là chữ P và h.",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 9,
+     "look": "Trên a có dấu huyền (`). Không có dấu dưới. Chữ C rõ ràng, phần chữ bên phải bỏ qua.",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 10,
+     "look": "Trên a có dấu huyền (`). Không có dấu dưới. Chữ C rõ ràng, phần chữ bên phải bỏ qua.",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 11,
+     "look": "Trên ô có dấu mũ (^). Dưới chữ không có dấu. Chữ Đ và n, g rõ ràng.",
+     "written": "Đông",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 12,
+     "look": "Trên ơ có nét móc hỏi. Trên ư có râu. Dưới chữ không có dấu. Bên trái có dấu chấm của i, bỏ qua.",
+     "written": "trưởng",
+     "clear": true
+    }
+   ],
+   [
+    {
+     "word": "truong",
+     "image": 1,
+     "look": "Trên nguyên âm: hai móc râu trên ư và ơ, không thấy dấu thanh riêng phía trên. Dưới nguyên âm: không có nét nào. Cạnh: phụ âm ng ở bên phải.",
+     "written": "trương",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 2,
+     "look": "Trên nguyên âm: hai móc râu trên ư và ơ, không thấy dấu thanh riêng phía trên. Dưới nguyên âm: không có nét nào. Cạnh: phụ âm ng ở bên phải.",
+     "written": "trương",
+     "clear": true
+    }
+   ]
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v02": {
+  "id": "bd68b30eca7f",
+  "created": "2026-12-23T13:38:53+07:00",
+  "brief": {
+   "title": "v02",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.9",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người đàn ông mặc áo khoác nâu, mũ xanh, ngồi trên xe đạp điện xanh",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "AUDIO_CLIP_HEAVY",
+    "label": "Vỡ tiếng nặng",
+    "level": "must",
+    "second": null,
+    "detail": "72.2% âm thanh chạm mức tối đa, nghe sẽ rè",
+    "confidence": "high",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Giảm mức âm thanh xuống để không vượt quá 70% hoặc điều chỉnh các phần âm thanh nặng nhất sao cho không rè khi phát lại."
+   },
+   {
+    "id": "L2",
+    "code": "IDENTITY",
+    "label": "Nhân vật hoặc sản phẩm bị đổi hình",
+    "level": "must",
+    "second": 2.5,
+    "detail": "Màu áo người lái thay đổi từ nâu sang đen",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Kiểm tra và chỉnh sửa màu áo của người lái xe điện sao cho giữ nguyên màu nâu từ đầu đến cuối video."
+   },
+   {
+    "id": "L3",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy “giao cà phê”. Không thấy hành động giao cà phê trong các khung hình, chỉ thấy người lái xe điện chạy qua cầu",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm cảnh quay rõ ràng người lái xe điện giao cà phê cho khách, chẳng hạn như đứng dừng lại hoặc trao cà phê để hiển thị hành động giao dịch sản phẩm."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Độ nét",
+   "Chữ bắt buộc",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa L3 trước vì cần bổ sung nội dung chính của brief (giao cà phê), sau đó sửa L2 (tính nhất quán hình ảnh) và cuối cùng L1 (chất lượng âm thanh).",
+  "usage": {
+   "calls": 9,
+   "input_tokens": 51168,
+   "output_tokens": 3716,
+   "usd": 0.05117
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 357.7,
+   "tile_sharpness": 0.336
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "must_show": [
+    "xe điện",
+    "cầu",
+    "bình minh",
+    "giao cà phê"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "marks_seen": [
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "left": 235.9375,
+      "top": 720.8333333333334,
+      "right": 761.71875,
+      "bottom": 793.0555555555555
+     },
+     {
+      "text": "Khai trương 1/1",
+      "left": 386.71875,
+      "top": 848.6111111111111,
+      "right": 612.5,
+      "bottom": 886.1111111111111
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "left": 235.9375,
+      "top": 720.8333333333334,
+      "right": 761.71875,
+      "bottom": 793.0555555555555
+     },
+     {
+      "text": "Khai trương 1/1",
+      "left": 386.71875,
+      "top": 848.6111111111111,
+      "right": 612.5,
+      "bottom": 886.1111111111111
+     }
+    ]
+   },
+   [
+    {
+     "word": "phe",
+     "image": 1,
+     "look": "Trên nguyên âm ê có dấu mũ (ˆ), dưới không có dấu, bên cạnh là chữ h và t ở mép bỏ qua.",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 2,
+     "look": "Nguyên âm ơ có nét móc sừng ở trên bên phải, ư có nét sừng, không thấy nét dấu thứ hai phía trên, dưới không có dấu.",
+     "written": "trương",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 3,
+     "look": "Chữ A không có dấu trên hay dưới, nguyên âm không có dấu phụ.",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "khai",
+     "image": 4,
+     "look": "Nguyên âm a và i không có dấu trên hay dưới, không có dấu thanh.",
+     "written": "Khai",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 5,
+     "look": "Nguyên âm ô có dấu mũ trên, đ có gạch ngang, không có dấu dưới, chữ A ở mép bỏ qua.",
+     "written": "Đông",
+     "clear": true
+    },
+    {
+     "word": "khai",
+     "image": 6,
+     "look": "Nguyên âm a và i không có dấu trên hay dưới, không có dấu thanh.",
+     "written": "Khai",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 7,
+     "look": "Chữ A không có dấu trên hay dưới, nguyên âm không có dấu phụ.",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "phe",
+     "image": 8,
+     "look": "Trên nguyên âm ê có dấu mũ (ˆ), dưới không có dấu, bên cạnh là chữ h và t ở mép bỏ qua.",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 9,
+     "look": "Nguyên âm a có dấu huyền (`) phía trên, không có dấu dưới.",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 10,
+     "look": "Nguyên âm a có dấu huyền (`) phía trên, không có dấu dưới.",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 11,
+     "look": "Nguyên âm ô có dấu mũ trên, đ có gạch ngang, không có dấu dưới, chữ A ở mép bỏ qua.",
+     "written": "Đông",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 12,
+     "look": "Nguyên âm ơ có nét móc sừng ở trên bên phải, ư có nét sừng, không thấy nét dấu thứ hai phía trên, dưới không có dấu.",
+     "written": "trương",
+     "clear": true
+    }
+   ]
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": 1.3,
+   "clipped_share": 0.72195,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v14": {
+  "id": "c1643ac1096a",
+  "created": "2026-12-23T13:40:15+07:00",
+  "brief": {
+   "title": "v14",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Poster động khai trương quán cà phê, có ly cà phê bốc khói.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "4:5",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.9",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "SPEC_RATIO",
+    "label": "Sai tỉ lệ khung hình",
+    "level": "must",
+    "second": null,
+    "detail": "Video 832×1108, brief yêu cầu 4:5",
+    "confidence": "high",
+    "source": "code",
+    "component": "Tham số render",
+    "fix": "Chỉnh lại kích thước video thành tỉ lệ 4:5 theo yêu cầu brief, có thể cắt hoặc resize khung hình hiện tại."
+   }
+  ],
+  "passed": [
+   "Thời lượng",
+   "Độ phân giải",
+   "Độ nét",
+   "Chữ bắt buộc",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể",
+   "Brief"
+  ],
+  "errors": [],
+  "summary": "Sửa tỉ lệ khung hình trước vì đây là yêu cầu bắt buộc trong brief và ảnh hưởng đến toàn bộ bố cục video.",
+  "usage": {
+   "calls": 11,
+   "input_tokens": 72084,
+   "output_tokens": 5074,
+   "usd": 0.07119
+  },
+  "video": {
+   "width": 832,
+   "height": 1108,
+   "fps": 30.0,
+   "duration": 6.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 553.2,
+   "tile_sharpness": 0.432
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "must_show": [
+    "ly cà phê bốc khói"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đơn",
+      "legible": true
+     },
+     {
+      "text": "Kh",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 4.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 5.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 5.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "marks_seen": [
+   {
+    "second": 2.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "left": 246.39423076923077,
+      "top": 83.03249097472924,
+      "right": 751.2019230769231,
+      "bottom": 175.9927797833935
+     },
+     {
+      "text": "Đông Anh",
+      "left": 132.21153846153845,
+      "top": 203.06859205776172,
+      "right": 864.1826923076923,
+      "bottom": 291.51624548736464
+     },
+     {
+      "text": "Khai trương 1/1",
+      "left": 240.3846153846154,
+      "top": 341.1552346570397,
+      "right": 759.6153846153846,
+      "bottom": 375.45126353790613
+     }
+    ]
+   },
+   {
+    "second": 5.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "left": 147.83653846153845,
+      "top": 80.32490974729242,
+      "right": 753.6057692307693,
+      "bottom": 133.5740072202166
+     },
+     {
+      "text": "Đông Anh",
+      "left": 179.08653846153845,
+      "top": 217.50902527075812,
+      "right": 868.9903846153846,
+      "bottom": 290.6137184115523
+     },
+     {
+      "text": "Khai trương 1/1",
+      "left": 302.88461538461536,
+      "top": 343.86281588447656,
+      "right": 692.3076923076923,
+      "bottom": 376.3537906137184
+     }
+    ]
+   },
+   [
+    {
+     "word": "phe",
+     "image": 1,
+     "look": "Có dấu mũ trên ê; trên P và h không có dấu.",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 2,
+     "look": "Có móc nhỏ phía trên ơ, dấu hỏi; ư có râu.",
+     "written": "trưởng",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 3,
+     "look": "Chữ A n h, không có dấu trên hay dưới.",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "khai",
+     "image": 4,
+     "look": "K h a i; i có chấm tròn, không có dấu khác.",
+     "written": "Khai",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 5,
+     "look": "Có dấu mũ trên ô; Đ có gạch ngang.",
+     "written": "Đông",
+     "clear": true
+    },
+    {
+     "word": "khai",
+     "image": 6,
+     "look": "K h a, các nét rõ, không có dấu trên hay dưới.",
+     "written": "Kha",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 7,
+     "look": "A n h, không có dấu trên hay dưới.",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "phe",
+     "image": 8,
+     "look": "Có dấu mũ trên ê; P h không có dấu.",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 9,
+     "look": "Có dấu huyền trên a; C không có dấu.",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 10,
+     "look": "Có dấu huyền trên à; C không có dấu.",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 11,
+     "look": "Có dấu mũ trên ô; Đ có gạch ngang.",
+     "written": "Đông",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 12,
+     "look": "Ư và ơ có râu; không thấy dấu trên ơ rõ ràng.",
+     "written": "trương",
+     "clear": true
+    }
+   ],
+   [
+    {
+     "word": "truong",
+     "image": 1,
+     "look": "Trên nguyên âm ư và ơ có dấu móc (dấu râu) ở góc phải; không thấy dấu thanh nào phía trên. Dưới nguyên âm không có dấu. Bên cạnh có chữ 'tr' và 'ng' bị cắt mép.",
+     "written": "trương",
+     "clear": true
+    },
+    {
+     "word": "truong",
+     "image": 2,
+     "look": "Trên nguyên âm ư và ơ có dấu móc (dấu râu) ở góc phải, nét hơi mờ. Không thấy dấu thanh nào phía trên hoặc dưới nguyên âm. Bên cạnh có chữ 'tr' và 'ng' bị cắt mép.",
+     "written": "trương",
+     "clear": true
+    }
+   ]
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -16.0,
+   "clipped_share": 0.0,
+   "silence": 0.1,
+   "silence_at": 6.0
+  },
+  "song_checked": true,
+  "heard": [
+   {
+    "second": 0.0,
+    "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+   }
+  ]
+ },
+ "v16": {
+  "id": "ce3a1099ef09",
+  "created": "2026-12-23T13:41:44+07:00",
+  "brief": {
+   "title": "v16",
+   "brand": "",
+   "text": "Các em nhỏ bước lên bậc đá tới lớp học trên núi, cô giáo đón ở cửa, sương trôi trong thung lũng, 4 giây.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.9",
+  "status": "READY",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người phụ nữ trung niên mặt rõ ở cửa nhà, quần áo truyền thống Việt",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Độ nét",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể",
+   "Brief"
+  ],
+  "errors": [],
+  "summary": "",
+  "usage": {
+   "calls": 5,
+   "input_tokens": 42693,
+   "output_tokens": 555,
+   "usd": 0.04547
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 139.1,
+   "tile_sharpness": 0.559
+  },
+  "checklist": {
+   "required_texts": [],
+   "must_show": [
+    "trẻ em bước lên bậc đá",
+    "cô giáo đón ở cửa",
+    "sương trôi trong thung lũng"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": []
+   },
+   {
+    "second": 1.0,
+    "lines": []
+   },
+   {
+    "second": 1.5,
+    "lines": []
+   },
+   {
+    "second": 2.0,
+    "lines": []
+   },
+   {
+    "second": 2.5,
+    "lines": []
+   },
+   {
+    "second": 3.0,
+    "lines": []
+   },
+   {
+    "second": 3.5,
+    "lines": []
+   }
+  ],
+  "marks_seen": [],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.8,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v05": {
+  "id": "fbabcb3d9721",
+  "created": "2026-12-23T13:39:26+07:00",
+  "brief": {
+   "title": "v05",
+   "brand": "",
+   "text": "Mèo con chạy trên cỏ lúc hoàng hôn, 4 giây, có tiếng cỏ xào xạc nhẹ.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.9",
+  "status": "HUMAN_REVIEW",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "ANATOMY",
+    "label": "Tay, mặt hoặc cơ thể dị dạng",
+    "level": "must",
+    "second": 3.0,
+    "detail": "Phần dưới cơ thể mèo bị biến dạng, chân sau trông bất thường và không tự nhiên",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Chỉnh sửa phần dưới cơ thể mèo bằng công cụ biến dạng hoặc AI upscaling để chân sau trông tự nhiên hơn, đảm bảo tính thẩm mỹ của frame tại giây 3.0."
+   },
+   {
+    "id": "L2",
+    "code": "AUDIO_QUIET",
+    "label": "Tiếng quá nhỏ",
+    "level": "should",
+    "second": null,
+    "detail": "Độ to đo được -33.0 dB, khá nhỏ",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Tăng mức âm thanh tiếng cỏ xào xạc lên mức -20dB trở lên để tiếng nền rõ hơn và dễ nghe, hoặc dùng công cụ noise enhancement."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Độ nét",
+   "Chuyển động, vật thể",
+   "Brief"
+  ],
+  "errors": [],
+  "summary": "Sửa L1 trước vì đây là lỗi bắt buộc ảnh hưởng trực tiếp đến chất lượng hình ảnh, sau đó xử lý L2 để hoàn thiện âm thanh.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43353,
+   "output_tokens": 682,
+   "usd": 0.04676
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 42.8,
+   "tile_sharpness": 0.372
+  },
+  "checklist": {
+   "required_texts": [],
+   "must_show": [
+    "mèo con",
+    "cỏ",
+    "hoàng hôn"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": []
+   },
+   {
+    "second": 1.0,
+    "lines": []
+   },
+   {
+    "second": 1.5,
+    "lines": []
+   },
+   {
+    "second": 2.0,
+    "lines": []
+   },
+   {
+    "second": 2.5,
+    "lines": []
+   },
+   {
+    "second": 3.0,
+    "lines": []
+   },
+   {
+    "second": 3.5,
+    "lines": []
+   }
+  ],
+  "marks_seen": [],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -33.0,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v18": {
+  "id": "fc28f20679b2",
+  "created": "2026-12-23T13:42:07+07:00",
+  "brief": {
+   "title": "v18",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Video ngang của quán cà phê ủng hộ trường vùng cao, cảnh học sinh tới lớp buổi sáng, có tên quán và câu Cùng em tới trường.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.9",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Có nhiều người xuất hiện trong khung hình",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_DIACRITIC",
+    "label": "Sai dấu tiếng Việt",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “cùng em tới trưởng”, brief yêu cầu “Cùng em tới trường”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa dấu tiếng Việt từ \"cùng em tới trưởng\" thành \"Cùng em tới trường\" để đúng với yêu cầu trong brief."
+   },
+   {
+    "id": "L2",
+    "code": "BLUR_HEAVY",
+    "label": "Hình quá mờ",
+    "level": "must",
+    "second": null,
+    "detail": "Độ nét đo được 0.181, video tốt thường từ 0,31 trở lên",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Tham số render",
+    "fix": "Tăng độ nét của hình ảnh lên mức 0,31 trở lên bằng cách điều chỉnh focus, lighting hoặc sử dụng độ phân giải cao hơn khi quay."
+   },
+   {
+    "id": "L3",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy “Quán cà phê”. Không thấy quán cà phê trong video",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm cảnh quán cà phê vào video và hiển thị tên quán rõ ràng để đáp ứng yêu cầu chủ đề trong brief."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa L1 trước vì là lỗi nhỏ nhất, sau đó xử lý L2 và L3 để đảm bảo video đáp ứng đủ các yêu cầu chính trong brief về nội dung và chất lượng hình ảnh.",
+  "usage": {
+   "calls": 9,
+   "input_tokens": 50078,
+   "output_tokens": 2995,
+   "usd": 0.0502
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 273.1,
+   "tile_sharpness": 0.181
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường"
+   ],
+   "must_show": [
+    "Học sinh đi học buổi sáng",
+    "Quán cà phê",
+    "Trường học"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trưởng",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "marks_seen": [
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "left": 235.9375,
+      "top": 722.2222222222222,
+      "right": 761.71875,
+      "bottom": 793.0555555555555
+     },
+     {
+      "text": "Cùng em tới trường",
+      "left": 346.875,
+      "top": 848.6111111111111,
+      "right": 650.78125,
+      "bottom": 886.1111111111111
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "left": 235.9375,
+      "top": 722.2222222222222,
+      "right": 761.71875,
+      "bottom": 793.0555555555555
+     },
+     {
+      "text": "Cùng em tới trường",
+      "left": 346.875,
+      "top": 848.6111111111111,
+      "right": 650.78125,
+      "bottom": 886.1111111111111
+     }
+    ]
+   },
+   [
+    {
+     "word": "dong",
+     "image": 1,
+     "look": "Trên ô có dấu mũ (^). Không thấy nét nào trên dấu mũ. Dưới ô không có dấu.",
+     "written": "Đông",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 2,
+     "look": "Không có dấu trên hoặc dưới nguyên âm A.",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "dong",
+     "image": 3,
+     "look": "Trên ô có dấu mũ (^). Không thấy nét nào trên dấu mũ. Dưới ô không có dấu.",
+     "written": "Đông",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 4,
+     "look": "Trên à có dấu huyền (`). Không thấy nét thứ hai phía trên. Dưới không có dấu.",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "ca",
+     "image": 5,
+     "look": "Trên à có dấu huyền (`). Không thấy nét thứ hai phía trên. Dưới không có dấu.",
+     "written": "Cà",
+     "clear": true
+    },
+    {
+     "word": "anh",
+     "image": 6,
+     "look": "Không có dấu trên hoặc dưới nguyên âm A.",
+     "written": "Anh",
+     "clear": true
+    },
+    {
+     "word": "phe",
+     "image": 7,
+     "look": "Trên ê có dấu mũ (^). Không thấy nét nào khác phía trên. Dưới không có dấu.",
+     "written": "Phê",
+     "clear": true
+    },
+    {
+     "word": "phe",
+     "image": 8,
+     "look": "Trên ê có dấu mũ (^). Không thấy nét nào khác phía trên. Dưới không có dấu.",
+     "written": "Phê",
+     "clear": true
+    }
+   ]
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.8,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "id": "m20",
+ "loi_canh": [
+  "third_party_logo"
+ ],
+ "project": {
+  "nen": "meo_vita",
+  "ti_le": "1:1",
+  "chu": [
+   "Hạt Mèo Nắng",
+   "Giảm 20% đến hết 31/12"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "cham": {
+  "id": "4857e31eb010",
+  "status": "READY",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "AUDIO_CLIP",
+    "label": "Vỡ tiếng",
+    "level": "should",
+    "second": null,
+    "detail": "0.5% âm thanh chạm mức tối đa",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Hạ mức âm lượng tổng hoặc thêm limiter ở cuối chuỗi âm thanh để đỉnh không chạm mức tối đa, rồi xuất lại và kiểm tra lại đoạn có tiếng vỡ."
+   },
+   {
+    "id": "L2",
+    "code": "ARTIFACT",
+    "label": "Hình bị vỡ, nhoè",
+    "level": "should",
+    "second": 4.0,
+    "detail": "Chân trước và thân mèo bị nhoè, chi tiết bàn chân không rõ.",
+    "confidence": "low",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Ở khoảng giây 4, thay bằng cảnh quay nét hơn hoặc quay lại với tốc độ màn trập cao hơn và chuyển động mèo chậm lại, để chân trước, thân mèo và bàn chân hiện rõ. Nếu hình bị nhoè do xuất file hoặc nâng độ phân giải, hãy xuất lại ở độ phân giải gốc."
+   }
+  ],
+  "rights": [],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 36876,
+   "output_tokens": 4791,
+   "usd": 0.00608
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-24.1",
+  "video": {
+   "width": 720,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.03,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.008,
+   "sharpness": 601.7,
+   "tile_sharpness": 0.458
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -13.2,
+   "clipped_share": 0.00498,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ }
+}

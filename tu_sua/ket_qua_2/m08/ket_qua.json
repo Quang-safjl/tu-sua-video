@@ -1,0 +1,107 @@
+{
+ "id": "m08",
+ "loai": "Haiku viết",
+ "loi": "",
+ "brief": {
+  "brand": "Trạm Xe Điện Long Biên",
+  "text": "Người đi xe điện trên cầu.",
+  "required_texts": [
+   "Trạm Xe Điện Long Biên",
+   "Thuê xe 80k một ngày"
+  ],
+  "voice_lines": [],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "tin": "Bên em là Trạm Xe Điện Long Biên, cần video ngang đăng YouTube. Trên video ghi tên trạm và dòng Thuê xe 80k một ngày. Trước là 100k nhưng tháng này giảm rồi nha.",
+ "project": {
+  "nen": "xe",
+  "ti_le": "16:9",
+  "chu": [
+   "Trạm Xe Điện Long Biên",
+   "Thuê xe 80k một ngày",
+   "Trước 100k, tháng này giảm rồi"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "xe",
+    "ti_le": "16:9",
+    "chu": [
+     "Trạm Xe Điện Long Biên",
+     "Thuê xe 80k một ngày",
+     "Trước 100k, tháng này giảm rồi"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "f213def257fa",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người lái xe điện đội mũ bảo hiểm xanh trên cầu, nhìn rõ mặt; không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Chữ nhỏ trên thân xe điện xanh ở giây 0.0 không đọc rõ; chưa đủ dấu hiệu logo bên thứ ba cụ thể.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 52473,
+     "output_tokens": 4194,
+     "usd": 0.00734
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 684.7,
+     "tile_sharpness": 0.333
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.6,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00759
+}

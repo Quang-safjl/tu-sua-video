@@ -1,0 +1,94 @@
+{
+ "id": "m12",
+ "loai": "đúng sẵn",
+ "loi": "",
+ "brief": {
+  "brand": "Quỹ Sách Vùng Cao",
+  "text": "Học sinh vùng cao tới lớp, cô giáo đón ở cửa.",
+  "required_texts": [
+   "Quỹ Sách Vùng Cao",
+   "Góp sách trước 15/1"
+  ],
+  "voice_lines": [],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "lop",
+  "ti_le": "16:9",
+  "chu": [
+   "Quỹ Sách Vùng Cao",
+   "Góp sách trước 15/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "lop",
+    "ti_le": "16:9",
+    "chu": [
+     "Quỹ Sách Vùng Cao",
+     "Góp sách trước 15/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "c070cb784163",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có nhiều người rõ mặt gồm một bé gái cười ở tiền cảnh và một giáo viên đứng ở cửa lớp. Chỉ ghi nhận có mặt người, không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 51640,
+     "output_tokens": 4407,
+     "usd": 0.00736
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 415.7,
+     "tile_sharpness": 0.532
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00736
+}

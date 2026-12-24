@@ -1,0 +1,193 @@
+{
+ "id": "n04",
+ "loai": "bộ mới",
+ "loi": "sai giọng đọc, rè tiếng",
+ "brief": {
+  "brand": "Kho Cà Phê Buôn Hồ",
+  "text": "Hạt cà phê trên nền đen.",
+  "required_texts": [
+   "Kho Cà Phê Buôn Hồ",
+   "Giá sỉ từ 5kg"
+  ],
+  "voice_lines": [
+   "Kho cà phê Buôn Hồ, giá sỉ từ năm ki lô."
+  ],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "hat",
+  "ti_le": "16:9",
+  "chu": [
+   "Kho Cà Phê Buôn Hồ",
+   "Giá sỉ từ 5kg"
+  ],
+  "giong": "Kho cà phê Buôn Hồ, giá sỉ từ mười ki lô.",
+  "tang_am": 40,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Sửa xong không đỡ hơn nên giữ bản trước"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "hat",
+    "ti_le": "16:9",
+    "chu": [
+     "Kho Cà Phê Buôn Hồ",
+     "Giá sỉ từ 5kg"
+    ],
+    "giong": "Kho cà phê Buôn Hồ, giá sỉ từ mười ki lô.",
+    "tang_am": 40,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "b4840f9a644b",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_CLIP_HEAVY",
+      "label": "Vỡ tiếng nặng",
+      "level": "must",
+      "second": null,
+      "detail": "6.2% âm thanh chạm mức tối đa, nghe sẽ rè",
+      "confidence": "high",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Giảm mức âm lượng tổng hoặc đặt limiter trên bản mix để không còn đoạn nào chạm mức tối đa, sau đó xuất lại và nghe kiểm tra các đoạn đỉnh."
+     },
+     {
+      "id": "L2",
+      "code": "VOICE_MISSING",
+      "label": "Thiếu lời đọc",
+      "level": "must",
+      "second": null,
+      "detail": "Không nghe thấy câu “Kho cà phê Buôn Hồ, giá sỉ từ năm ki lô.”",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Tạo giọng đọc",
+      "fix": "Thêm lại giọng đọc “Kho cà phê Buôn Hồ, giá sỉ từ năm ki lô.” vào đúng đoạn hình, kiểm tra track giọng không bị tắt hoặc mute và âm lượng đủ nghe rõ."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 52300,
+     "output_tokens": 3916,
+     "usd": 0.00718
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 393.1,
+     "tile_sharpness": 0.328
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -0.9,
+     "clipped_share": 0.06222,
+     "silence": 1.3,
+     "silence_at": 2.7
+    },
+    "heard": [
+     {
+      "second": 0.1,
+      "text": "Khóc Tà Phi mê mùa sáng sáng tờ mùa kỷ lưu"
+     }
+    ]
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "hat",
+    "ti_le": "16:9",
+    "chu": [
+     "Kho Cà Phê Buôn Hồ",
+     "Giá sỉ từ 5kg"
+    ],
+    "giong": "Kho cà phê Buôn Hồ, giá sỉ từ năm ki lô.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "a13cc82610d0",
+    "status": "HUMAN_REVIEW",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "VOICE_WRONG",
+      "label": "Lời đọc khác kịch bản",
+      "level": "must",
+      "second": 0.0,
+      "detail": "Có thể đọc sai số. Nghe được “kho cà phê bốn hổ giá sỉ từ năm kg”, kịch bản là “Kho cà phê Buôn Hồ, giá sỉ từ năm ki lô.”",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Tạo giọng đọc",
+      "fix": "Thu lại đoạn lồng tiếng ngay từ 0.0 giây, đọc đúng kịch bản \"Kho cà phê Buôn Hồ, giá sỉ từ năm ki lô\" và tránh đọc thành \"bốn hổ\" hay \"năm kg\". Nghe lại toàn bộ đoạn để chắc chắn đã khớp với kịch bản."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 52256,
+     "output_tokens": 3762,
+     "usd": 0.00711
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 393.1,
+     "tile_sharpness": 0.328
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -15.5,
+     "clipped_share": 0.0,
+     "silence": 1.3,
+     "silence_at": 2.7
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "Kho cà phê 4 hổ giá sỉ từ 5 kg."
+     }
+    ]
+   },
+   "buoc": [
+    "Đưa âm lượng về mức gốc",
+    "Đọc lại theo kịch bản"
+   ],
+   "sua_loi": [
+    "AUDIO_CLIP_HEAVY",
+    "VOICE_MISSING"
+   ],
+   "nhan": false
+  }
+ ],
+ "usd": 0.01429
+}

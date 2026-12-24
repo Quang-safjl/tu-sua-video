@@ -1,0 +1,109 @@
+{
+ "id": "m03",
+ "loai": "cài lỗi",
+ "loi": "hình mờ",
+ "brief": {
+  "brand": "Quỹ Sách Vùng Cao",
+  "text": "Học sinh vùng cao tới lớp, cô giáo đón ở cửa.",
+  "required_texts": [
+   "Quỹ Sách Vùng Cao",
+   "Góp sách trước 15/1"
+  ],
+  "voice_lines": [],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "lop",
+  "ti_le": "16:9",
+  "chu": [
+   "Quỹ Sách Vùng Cao",
+   "Góp sách trước 15/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 7
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Còn lỗi phải người xem: Hình quá mờ"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "lop",
+    "ti_le": "16:9",
+    "chu": [
+     "Quỹ Sách Vùng Cao",
+     "Góp sách trước 15/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 7
+   },
+   "cham": {
+    "id": "5bb21a4dadcf",
+    "status": "HUMAN_REVIEW",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "BLUR_HEAVY",
+      "label": "Hình quá mờ",
+      "level": "must",
+      "second": null,
+      "detail": "Độ nét đo được 0.175, video tốt thường từ 0,31 trở lên",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Tham số render",
+      "fix": "Quay lại cảnh học sinh và cô giáo ở cửa lớp, giữ máy ổn định (dùng chân máy), lấy nét đúng chủ thể và đủ ánh sáng, rồi xuất lại ở độ phân giải cao hơn. Kiểm tra lại để độ nét đạt từ 0,31 trở lên."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có giáo viên và các học sinh đeo cặp ở trước lớp học vùng cao; khuôn mặt bị mờ nên không rõ chi tiết.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 52319,
+     "output_tokens": 3923,
+     "usd": 0.00719
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 305.4,
+     "tile_sharpness": 0.175
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00719
+}

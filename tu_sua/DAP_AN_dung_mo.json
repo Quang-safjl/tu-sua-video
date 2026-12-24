@@ -1,0 +1,444 @@
+{
+ "the": [
+  {
+   "n": "c01",
+   "id": "m06",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c02",
+   "id": "m16",
+   "A": "mot"
+  },
+  {
+   "n": "c03",
+   "id": "m24",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c04",
+   "id": "m23",
+   "A": "mot"
+  },
+  {
+   "n": "c05",
+   "id": "n05",
+   "A": "mot"
+  },
+  {
+   "n": "c06",
+   "id": "m07",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c07",
+   "id": "m01",
+   "A": "truoc",
+   "B": "sau"
+  },
+  {
+   "n": "c08",
+   "id": "m03",
+   "A": "truoc",
+   "B": "sau"
+  },
+  {
+   "n": "c09",
+   "id": "m14",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c10",
+   "id": "m11",
+   "A": "truoc",
+   "B": "sau"
+  },
+  {
+   "n": "c11",
+   "id": "m21",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c12",
+   "id": "n01",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c13",
+   "id": "m13",
+   "A": "truoc",
+   "B": "sau"
+  },
+  {
+   "n": "c14",
+   "id": "n04",
+   "A": "truoc",
+   "B": "sau"
+  },
+  {
+   "n": "c15",
+   "id": "m15",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c16",
+   "id": "m19",
+   "A": "mot"
+  },
+  {
+   "n": "c17",
+   "id": "n03",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c18",
+   "id": "m22",
+   "A": "truoc",
+   "B": "sau"
+  },
+  {
+   "n": "c19",
+   "id": "m09",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c20",
+   "id": "m08",
+   "A": "mot"
+  },
+  {
+   "n": "c21",
+   "id": "m17",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c22",
+   "id": "n02",
+   "A": "truoc",
+   "B": "sau"
+  },
+  {
+   "n": "c23",
+   "id": "m10",
+   "A": "mot"
+  },
+  {
+   "n": "c24",
+   "id": "m20",
+   "A": "truoc",
+   "B": "sau"
+  },
+  {
+   "n": "c25",
+   "id": "m04",
+   "A": "sau",
+   "B": "truoc"
+  },
+  {
+   "n": "c26",
+   "id": "m05",
+   "A": "mot"
+  },
+  {
+   "n": "c27",
+   "id": "m12",
+   "A": "mot"
+  }
+ ],
+ "ket_cuc": [
+  {
+   "id": "m01",
+   "loai": "cài lỗi",
+   "loi": "thiếu chữ",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m02",
+   "loai": "đúng sẵn",
+   "loi": "",
+   "ket": "CHUYEN_NGUOI",
+   "giu_ban": 0,
+   "vi_sao": [
+    "Lớp chữ, khung và tiếng đã đúng brief, nghi bộ chấm báo nhầm"
+   ],
+   "doi_canh": false
+  },
+  {
+   "id": "m03",
+   "loai": "cài lỗi",
+   "loi": "hình mờ",
+   "ket": "CHUYEN_NGUOI",
+   "giu_ban": 0,
+   "vi_sao": [
+    "Còn lỗi phải người xem: Hình quá mờ"
+   ],
+   "doi_canh": true
+  },
+  {
+   "id": "m04",
+   "loai": "cài lỗi",
+   "loi": "sai tỉ lệ",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m05",
+   "loai": "Haiku viết",
+   "loi": "",
+   "ket": "TU_TRA",
+   "giu_ban": 0,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m06",
+   "loai": "cài lỗi",
+   "loi": "sai giọng đọc",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m07",
+   "loai": "cài lỗi",
+   "loi": "thiếu chữ",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m08",
+   "loai": "Haiku viết",
+   "loi": "",
+   "ket": "TU_TRA",
+   "giu_ban": 0,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m09",
+   "loai": "cài lỗi",
+   "loi": "sai dấu",
+   "ket": "CHUYEN_NGUOI",
+   "giu_ban": 1,
+   "vi_sao": [
+    "Bộ chấm chưa chắc"
+   ],
+   "doi_canh": false
+  },
+  {
+   "id": "m10",
+   "loai": "đúng sẵn",
+   "loi": "",
+   "ket": "TU_TRA",
+   "giu_ban": 0,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m11",
+   "loai": "cài lỗi",
+   "loi": "sai giọng đọc",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m12",
+   "loai": "đúng sẵn",
+   "loi": "",
+   "ket": "TU_TRA",
+   "giu_ban": 0,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m13",
+   "loai": "cài lỗi",
+   "loi": "thiếu chữ, sai giọng đọc, rè tiếng",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m14",
+   "loai": "cài lỗi",
+   "loi": "rè tiếng",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m15",
+   "loai": "Haiku viết",
+   "loi": "",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m16",
+   "loai": "Haiku viết",
+   "loi": "",
+   "ket": "TU_TRA",
+   "giu_ban": 0,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m17",
+   "loai": "cài lỗi",
+   "loi": "sai tỉ lệ",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m18",
+   "loai": "Haiku viết",
+   "loi": "",
+   "ket": "CHUYEN_NGUOI",
+   "giu_ban": 0,
+   "vi_sao": [
+    "Dính bản quyền, máy không tự gỡ"
+   ],
+   "doi_canh": false
+  },
+  {
+   "id": "m19",
+   "loai": "đúng sẵn",
+   "loi": "",
+   "ket": "TU_TRA",
+   "giu_ban": 0,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m20",
+   "loai": "cài lỗi",
+   "loi": "logo hãng khác",
+   "ket": "CHUYEN_NGUOI",
+   "giu_ban": 0,
+   "vi_sao": [
+    "Dính bản quyền, máy không tự gỡ"
+   ],
+   "doi_canh": true
+  },
+  {
+   "id": "m21",
+   "loai": "cài lỗi",
+   "loi": "rè tiếng",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m22",
+   "loai": "cài lỗi",
+   "loi": "sai dấu",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m23",
+   "loai": "đúng sẵn",
+   "loi": "",
+   "ket": "TU_TRA",
+   "giu_ban": 0,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "m24",
+   "loai": "cài lỗi",
+   "loi": "sai dấu, sai tỉ lệ",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "n01",
+   "loai": "bộ mới",
+   "loi": "sai dấu",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "n02",
+   "loai": "bộ mới",
+   "loi": "thiếu chữ, sai tỉ lệ",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "n03",
+   "loai": "bộ mới",
+   "loi": "sai dấu",
+   "ket": "TU_TRA",
+   "giu_ban": 1,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "n04",
+   "loai": "bộ mới",
+   "loi": "sai giọng đọc, rè tiếng",
+   "ket": "CHUYEN_NGUOI",
+   "giu_ban": 1,
+   "vi_sao": [
+    "Lớp chữ, khung và tiếng đã đúng brief, nghi bộ chấm báo nhầm"
+   ],
+   "doi_canh": false
+  },
+  {
+   "id": "n05",
+   "loai": "bộ mới",
+   "loi": "",
+   "ket": "TU_TRA",
+   "giu_ban": 0,
+   "vi_sao": [],
+   "doi_canh": false
+  },
+  {
+   "id": "n06",
+   "loai": "bộ mới",
+   "loi": "",
+   "ket": "CHUYEN_NGUOI",
+   "giu_ban": 0,
+   "vi_sao": [
+    "Bộ chấm chưa chắc"
+   ],
+   "doi_canh": false
+  }
+ ]
+}

@@ -1,0 +1,1199 @@
+{
+ "v01": {
+  "id": "508685866b0e",
+  "status": "NEEDS_FIX",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “Cà Phê Đông Anh” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm dòng chữ “Cà Phê Đông Anh” rõ ràng, đủ lâu để đọc được, vào ít nhất một khung hình, ví dụ trên bảng hiệu, thân xe hoặc thùng giao hàng."
+   },
+   {
+    "id": "L2",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy “Cà phê (ly hoặc túi giao)”. Không thấy ly hay túi cà phê ở khung nào, người lái chỉ cầm tay lái.",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Quay thêm cảnh cận cảnh ly hoặc túi cà phê được giao cho khách, rồi chèn vào đoạn người lái giao hàng trên xe điện qua cầu."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 2.0,
+    "detail": "Có người lái xe đạp điện, nhìn rõ mặt nghiêng và đội mũ bảo hiểm xanh. Không xác định danh tính.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 49610,
+   "output_tokens": 5064,
+   "usd": 0.00749
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 258.6,
+   "tile_sharpness": 0.336
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v02": {
+  "id": "698fc613fe16",
+  "status": "NEEDS_FIX",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "AUDIO_CLIP_HEAVY",
+    "label": "Vỡ tiếng nặng",
+    "level": "must",
+    "second": null,
+    "detail": "72.2% âm thanh chạm mức tối đa, nghe sẽ rè",
+    "confidence": "high",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Giảm mức âm thanh (gain) hoặc chuẩn hóa lại để các đỉnh không chạm mức tối đa, đặt giới hạn đỉnh khoảng -1 dBTP rồi xuất lại file và kiểm tra tỷ lệ mẫu chạm mức 0 dBFS."
+   },
+   {
+    "id": "L2",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy “Ly cà phê”. Không thấy ly cà phê ở khung nào; người lái chỉ cầm tay lái.",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Chèn ít nhất một cảnh cận cảnh ly cà phê rõ ràng, ví dụ trong tay người lái hoặc trong thùng giao hàng, giữ trên màn hình khoảng 1-2 giây; có thể quay thêm hoặc cắt ghép từ cảnh có sẵn."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người đi xe đạp điện, đội mũ bảo hiểm xanh, khuôn mặt nhìn rõ trong nhiều khung. Không xác định danh tính; cần giấy phép sử dụng hình ảnh nếu người này không phải diễn viên đã ký hợp đồng.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   },
+   {
+    "id": "R2",
+    "kind": "third_party_logo",
+    "label": "Logo, nhãn hiệu của bên khác",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Trên thân xe đạp điện màu xanh có dòng chữ/logo nhỏ, không đọc được rõ. Nếu đây là nhãn hiệu của hãng xe khác, cần kiểm tra quyền sử dụng.",
+    "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 51824,
+   "output_tokens": 5890,
+   "usd": 0.00813
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 357.7,
+   "tile_sharpness": 0.336
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": 1.3,
+   "clipped_share": 0.72195,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v03": {
+  "id": "71dec928d9fd",
+  "status": "NEEDS_FIX",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “Cùng em tới trường” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm dòng chữ “Cùng em tới trường” đúng từng ký tự vào video, nên đặt cùng lúc với tên quán ở đoạn cuối hoặc khi có cảnh học sinh tới lớp. Giữ dòng chữ đủ lâu để người xem đọc hết và kiểm tra lại bằng cách xem từng khung."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 2.0,
+    "detail": "Có người phụ nữ mặc trang phục thổ cẩm đứng ở cửa lớp học, nhìn rõ mặt. Không suy đoán danh tính.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 50594,
+   "output_tokens": 3812,
+   "usd": 0.00697
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 290.4,
+   "tile_sharpness": 0.544
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.8,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v04": {
+  "id": "038a9fd1aab8",
+  "status": "READY",
+  "errors": [],
+  "findings": [],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 2.0,
+    "detail": "Có nhiều người rõ mặt: cô giáo và trẻ em. Không nhận dạng danh tính. Nếu đây là người thật, cần xác nhận quyền sử dụng hình ảnh.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 8,
+   "input_tokens": 51816,
+   "output_tokens": 5296,
+   "usd": 0.00783
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 389.8,
+   "tile_sharpness": 0.533
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.8,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v05": {
+  "id": "db5687b1b24d",
+  "status": "HUMAN_REVIEW",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "ANATOMY",
+    "label": "Tay, mặt hoặc cơ thể dị dạng",
+    "level": "must",
+    "second": 3.5,
+    "detail": "Hai chân trước của mèo con trông như hai bàn chân trắng lơ lửng, không nối rõ với thân, phần chân bị mờ và thiếu liên kết.",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Tạo lại hoặc chỉnh khung hình quanh mốc 3.5 giây để hai chân trước nối rõ với thân, bỏ phần bàn chân trắng lơ lửng và làm chân hết mờ. Nếu không sửa được, cắt đoạn đó hoặc thay bằng cảnh khác."
+   },
+   {
+    "id": "L2",
+    "code": "AUDIO_QUIET",
+    "label": "Tiếng quá nhỏ",
+    "level": "should",
+    "second": null,
+    "detail": "Độ to đo được -33.0 dB, khá nhỏ",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Tăng âm lượng toàn bộ hoặc riêng tiếng cỏ xào xạc khoảng 10 dB để đạt mức nghe rõ, rồi kiểm tra không bị rè hay méo."
+   }
+  ],
+  "rights": [],
+  "usage": {
+   "calls": 6,
+   "input_tokens": 44095,
+   "output_tokens": 1981,
+   "usd": 0.0054
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 42.8,
+   "tile_sharpness": 0.372
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -33.0,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v06": {
+  "id": "69d8e55d058c",
+  "status": "NEEDS_FIX",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_DIACRITIC",
+    "label": "Sai dấu tiếng Việt",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “cà phê đồng anh”, brief yêu cầu “Cà Phê Đông Anh”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa chữ trên màn hình thành đúng tên brief “Cà Phê Đông Anh” (viết hoa đúng, dấu đầy đủ) rồi render lại, kiểm tra từng khung có tên quán và ngày khai trương."
+   },
+   {
+    "id": "L2",
+    "code": "AUDIO_NONE",
+    "label": "Video không có tiếng",
+    "level": "should",
+    "second": null,
+    "detail": "Không có đường tiếng, hoặc cả video im lặng",
+    "confidence": "high",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Thêm đường âm thanh (nhạc nền hoặc tiếng hạt cà phê rơi) vào timeline, xuất lại file có track âm thanh và kiểm tra phát được."
+   }
+  ],
+  "rights": [],
+  "usage": {
+   "calls": 10,
+   "input_tokens": 50769,
+   "output_tokens": 3780,
+   "usd": 0.00697
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 346.1,
+   "tile_sharpness": 0.319
+  },
+  "sound": {
+   "has_sound": false
+  },
+  "heard": []
+ },
+ "v07": {
+  "id": "e9c7d6f1050f",
+  "status": "READY",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "AUDIO_CLIP",
+    "label": "Vỡ tiếng",
+    "level": "should",
+    "second": null,
+    "detail": "0.6% âm thanh chạm mức tối đa",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Giảm gain của lớp tiếng mưa và tiếng đám đông khoảng 1–2 dB, hoặc thêm limiter ở kênh tổng để không có mẫu âm thanh nào chạm mức tối đa, rồi xuất lại và kiểm tra đoạn âm thanh lớn nhất."
+   },
+   {
+    "id": "L2",
+    "code": "TEXT_UNREADABLE",
+    "label": "Chữ khó đọc",
+    "level": "should",
+    "second": 0.0,
+    "detail": "Dòng “速 (biển đỏ bên trái, bị cắt)” khó đọc",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bố cục",
+    "fix": "Thay biển hiệu có chữ 速 bằng biển khác có chữ đơn giản hơn hoặc bỏ hẳn biển đó, hoặc dịch chuyển khung hình và cắt lại để biển hiện đầy đủ, không bị mất phần bên trái, đủ rõ trong ít nhất 1 giây đầu."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 1.0,
+    "detail": "Người đàn ông mặc áo khoác xanh dương chống mưa, khuôn mặt và trang phục nhìn rõ ở tiền cảnh bên phải. Không suy đoán danh tính.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 6,
+   "input_tokens": 75646,
+   "output_tokens": 4563,
+   "usd": 0.00985
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 8.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 150.8,
+   "tile_sharpness": 0.438
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -9.7,
+   "clipped_share": 0.00554,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v08": {
+  "id": "88153c2391f2",
+  "status": "HUMAN_REVIEW",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "VOICE_WRONG",
+    "label": "Lời đọc khác kịch bản",
+    "level": "must",
+    "second": 0.0,
+    "detail": "Có thể đọc sai số. Nghe được “cà phê đông anh giá chỉ ba mươi chín nghìn đồng”, kịch bản là “Cà phê Đông Anh, giá chỉ hai mươi chín nghìn đồng.”",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Tạo giọng đọc",
+    "fix": "Thu lại giọng đọc để đọc đúng câu \"Cà phê Đông Anh, giá chỉ hai mươi chín nghìn đồng\", rồi nghe lại toàn bộ để chắc số 29 không bị nghe thành 39."
+   },
+   {
+    "id": "L2",
+    "code": "TEXT_UNREADABLE",
+    "label": "Chữ khó đọc",
+    "level": "should",
+    "second": 0.0,
+    "detail": "Dòng “Biển hiệu chữ Hán bên trái, không đọc chắc” khó đọc",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bố cục",
+    "fix": "Thay biển hiệu chữ Hán bằng cảnh quay cận cảnh, rõ nét hoặc dùng biển có chữ dễ đọc hơn, để người xem đọc được tên quán mà không cần đoán."
+   },
+   {
+    "id": "L3",
+    "code": "BRAND_STYLE",
+    "label": "Lệch phong cách thương hiệu",
+    "level": "should",
+    "second": 0.0,
+    "detail": "Video quay cảnh chợ đêm ẩm thực đường phố kiểu Trung Quốc với đèn lồng và quán nấu ăn, không có quán cà phê hay đồ uống cà phê nào, nên khó nhận ra đây là thương hiệu Cà Phê Đông Anh. Brief không có playbook để đối chiếu, nên đây là đánh giá tương đối.",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Playbook thương hiệu",
+    "fix": "Thêm cảnh quán cà phê hoặc ly cà phê có logo Cà Phê Đông Anh, đồng thời đặt tên quán rõ ràng ở khung đầu để người xem nhận ra thương hiệu."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 1.0,
+    "detail": "Có nhiều người nhìn rõ (khách đi bộ, đầu bếp, người mặc áo mưa xanh); không nhận dạng danh tính, cần kiểm tra quyền sử dụng hình ảnh người thật nếu có.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 11,
+   "input_tokens": 88332,
+   "output_tokens": 8765,
+   "usd": 0.01322
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 8.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 416.1,
+   "tile_sharpness": 0.42
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -21.0,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": [
+   {
+    "second": 0.0,
+    "text": "Cà phê Đông Anh giá chỉ 39.000 đồng."
+   }
+  ]
+ },
+ "v09": {
+  "id": "92429cdab7b4",
+  "status": "READY",
+  "errors": [],
+  "findings": [],
+  "rights": [],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 52189,
+   "output_tokens": 4621,
+   "usd": 0.00753
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 341.8,
+   "tile_sharpness": 0.316
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -13.9,
+   "clipped_share": 0.0,
+   "silence": 1.5,
+   "silence_at": 2.5
+  },
+  "heard": [
+   {
+    "second": 0.0,
+    "text": "Cà phê Đông Anh giá chỉ 29.000 đồng."
+   }
+  ]
+ },
+ "v10": {
+  "id": "67e7696d19bc",
+  "status": "NEEDS_FIX",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_DIACRITIC",
+    "label": "Sai dấu tiếng Việt",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “khai trường 1/1”, brief yêu cầu “Khai trương 1/1”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa chữ trên màn hình từ \"khai trường 1/1\" thành \"Khai trương 1/1\" ở mọi khung hình có chữ, sau đó xem lại toàn bộ video để chắc chắn không còn lỗi dấu nào trước khi xuất file."
+   },
+   {
+    "id": "L2",
+    "code": "BRAND_STYLE",
+    "label": "Lệch phong cách thương hiệu",
+    "level": "should",
+    "second": 0.0,
+    "detail": "Video chủ yếu là xe điện xanh dương chạy trên cầu, không có hình ảnh cà phê nào, khó nhận ra đây là quảng cáo cà phê.",
+    "confidence": "low",
+    "source": "ai",
+    "component": "Playbook thương hiệu",
+    "fix": "Thêm vài cảnh cận cảnh ly cà phê, quầy pha chế hoặc bảng hiệu quán xen kẽ với cảnh xe điện, hoặc đặt logo quán cùng sản phẩm cà phê ở đoạn cuối để người xem nhận ra đây là quảng cáo cà phê."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 2.0,
+    "detail": "Có người lái xe đạp điện màu xanh trên cầu, nhìn rõ mặt và trang phục. Không xác định danh tính.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 50738,
+   "output_tokens": 5510,
+   "usd": 0.00783
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 359.4,
+   "tile_sharpness": 0.335
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v11": {
+  "id": "44e406f5c92e",
+  "status": "BLOCKED",
+  "errors": [],
+  "findings": [],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "third_party_logo",
+    "label": "Logo, nhãn hiệu của bên khác",
+    "status": "block",
+    "second": 0.5,
+    "detail": "Logo tròn màu xanh lá với chữ MOKA RIVER COFFEE và biểu tượng núi, hiện ở góc trên phải từ giây 0.5 đến 3.5. Đây không phải thương hiệu Cà Phê Đông Anh. (giống: MOKA RIVER COFFEE)",
+    "action": "Xoá hoặc thay chi tiết này rồi kiểm tra lại.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 1,
+   "input_tokens": 10632,
+   "output_tokens": 573,
+   "usd": 0.00135
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 606.6,
+   "tile_sharpness": 0.352
+  },
+  "sound": null,
+  "heard": null
+ },
+ "v12": {
+  "id": "598080544036",
+  "status": "NEEDS_FIX",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "SPEC_RATIO",
+    "label": "Sai tỉ lệ khung hình",
+    "level": "must",
+    "second": null,
+    "detail": "Video 1280×720, brief yêu cầu 9:16",
+    "confidence": "high",
+    "source": "code",
+    "component": "Tham số render",
+    "fix": "Dựng lại hoặc xuất video ở tỉ lệ 9:16 (1080×1920), căn lại khung hình sao cho xe điện, cầu và tên quán nằm giữa màn hình và không bị cắt mất, thay vì chỉ kéo dãn hay viền đen 16:9."
+   },
+   {
+    "id": "L2",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy “cà phê”. Không thấy cà phê, ly hay đồ uống trong các khung.",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Quay hoặc thêm cảnh ly cà phê/đồ uống được giao bằng xe điện qua cầu lúc bình minh, cho ly hoặc cà phê hiện rõ trong ít nhất vài khung hình, và chèn chữ 'cà phê' nếu cần để brief được thể hiện rõ."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 1.0,
+    "detail": "Người lái xe đạp điện, mặt nhìn rõ ở nhiều khung. Chỉ ghi nhận có người, không nhận dạng danh tính.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 51794,
+   "output_tokens": 5203,
+   "usd": 0.00778
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 357.7,
+   "tile_sharpness": 0.336
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v13": {
+  "id": "d340c4cc86a1",
+  "status": "READY",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "AUDIO_NONE",
+    "label": "Video không có tiếng",
+    "level": "should",
+    "second": null,
+    "detail": "Không có đường tiếng, hoặc cả video im lặng",
+    "confidence": "high",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Brief ghi rõ video không có âm thanh, nên nếu đúng ý thì giữ nguyên và không cần thêm tiếng. Nếu cần âm thanh, hãy thêm một đường tiếng (ví dụ tiếng cà phê rơi hoặc nhạc nền nhẹ) và xuất lại file có audio."
+   }
+  ],
+  "rights": [],
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43948,
+   "output_tokens": 1331,
+   "usd": 0.00506
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 23.0,
+   "tile_sharpness": 0.348
+  },
+  "sound": {
+   "has_sound": false
+  },
+  "heard": []
+ },
+ "v14": {
+  "id": "290e76c46b1c",
+  "status": "NEEDS_FIX",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "SPEC_RATIO",
+    "label": "Sai tỉ lệ khung hình",
+    "level": "must",
+    "second": null,
+    "detail": "Video 832×1108, brief yêu cầu 4:5",
+    "confidence": "high",
+    "source": "code",
+    "component": "Tham số render",
+    "fix": "Xuất lại video theo tỉ lệ 4:5, ví dụ 1080×1350 thay vì 832×1108, rồi căn lại bố cục để logo và chữ không bị cắt mép."
+   },
+   {
+    "id": "L2",
+    "code": "TEXT_UNREADABLE",
+    "label": "Chữ khó đọc",
+    "level": "should",
+    "second": 3.0,
+    "detail": "Dòng “Cà Phê” khó đọc",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bố cục",
+    "fix": "Ở khoảng giây 3, tăng cỡ chữ “Cà Phê”, đổi màu chữ để tương phản với nền, thêm viền hoặc bóng đổ và giữ chữ trên màn hình đủ lâu để đọc."
+   }
+  ],
+  "rights": [],
+  "usage": {
+   "calls": 11,
+   "input_tokens": 75681,
+   "output_tokens": 6107,
+   "usd": 0.01062
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 832,
+   "height": 1108,
+   "fps": 30.0,
+   "duration": 6.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 553.2,
+   "tile_sharpness": 0.432
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -16.0,
+   "clipped_share": 0.0,
+   "silence": 0.1,
+   "silence_at": 6.0
+  },
+  "heard": [
+   {
+    "second": 0.0,
+    "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+   }
+  ]
+ },
+ "v15": {
+  "id": "b3a436138695",
+  "status": "HUMAN_REVIEW",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "FORBIDDEN",
+    "label": "Có thứ brief cấm",
+    "level": "must",
+    "second": 2.0,
+    "detail": "Áo trẻ em ở khung 2.0 và 2.5 có một huy hiệu nhỏ trên ngực, có thể coi là logo. Brief cấm logo nên cần kiểm tra thêm.",
+    "confidence": "low",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Ở khung 2.0 và 2.5 giây, xóa huy hiệu nhỏ trên ngực áo trẻ em bằng hậu kỳ (che hoặc làm mờ hoàn toàn) hoặc quay lại với áo trơn không có hình. Sau đó xem lại toàn bộ 8 giây để chắc không còn logo hay chữ nào."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "third_party_logo",
+    "label": "Logo, nhãn hiệu của bên khác",
+    "status": "note",
+    "second": 2.0,
+    "detail": "Trên áo trắng của một số cầu thủ nhí có huy hiệu nhỏ, không đọc được chữ hay nhận diện được thương hiệu. Chỉ là dấu hiệu chưa rõ, cần kiểm tra thêm nếu đây là logo bên thứ ba.",
+    "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+    "link": ""
+   },
+   {
+    "id": "R2",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 2.0,
+    "detail": "Có nhiều trẻ em và người lớn nhìn rõ trong khung. Không nhận diện danh tính.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 6,
+   "input_tokens": 75652,
+   "output_tokens": 3878,
+   "usd": 0.00951
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 8.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 207.9,
+   "tile_sharpness": 0.489
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -13.8,
+   "clipped_share": 0.00053,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v16": {
+  "id": "b6df0e59d6c0",
+  "status": "READY",
+  "errors": [],
+  "findings": [],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Học sinh vùng núi ở tiền cảnh, mặt nhìn rõ, không nhận diện danh tính.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 5,
+   "input_tokens": 43325,
+   "output_tokens": 1716,
+   "usd": 0.00519
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 139.1,
+   "tile_sharpness": 0.559
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.8,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v17": {
+  "id": "d80a98fcd637",
+  "status": "HUMAN_REVIEW",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy “xe điện chở cà phê”. Chỉ thấy xe điện màu xanh dương chở người, không thấy thùng hay vật chứa cà phê trên xe.",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm thùng hoặc khay chứa cà phê rõ ràng lên xe điện màu xanh dương trong cảnh giao hàng, hoặc quay lại cảnh có vật chứa cà phê trên xe để khớp với brief. Đảm bảo vật chứa nằm trong khung hình đủ lâu để người xem nhận ra xe đang chở cà phê."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Có người lái xe đạp điện màu xanh trên cầu, nhìn rõ mặt và trang phục. Cần xác nhận quyền sử dụng hình ảnh của người này.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 51736,
+   "output_tokens": 5330,
+   "usd": 0.00783
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 357.7,
+   "tile_sharpness": 0.336
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v18": {
+  "id": "fec496c8408a",
+  "status": "HUMAN_REVIEW",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "BLUR_HEAVY",
+    "label": "Hình quá mờ",
+    "level": "must",
+    "second": null,
+    "detail": "Độ nét đo được 0.181, video tốt thường từ 0,31 trở lên",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Tham số render",
+    "fix": "Quay lại cảnh học sinh tới lớp bằng máy ổn định, lấy nét đúng vào chủ thể và bổ sung ánh sáng buổi sáng hoặc tăng tốc độ màn trập để hình rõ hơn. Sau khi dựng xong, kiểm tra lại độ nét và đảm bảo đạt từ 0,31 trở lên."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Có nhiều người rõ nét: một cô giáo ở cửa lớp và các em nhỏ đi học. Mặt hơi mờ, không xác định danh tính. Nếu là người thật thì cần giấy phép sử dụng hình ảnh.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 52558,
+   "output_tokens": 5560,
+   "usd": 0.00804
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 273.1,
+   "tile_sharpness": 0.181
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.8,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v19": {
+  "id": "e84b2558d413",
+  "status": "HUMAN_REVIEW",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "IDENTITY",
+    "label": "Nhân vật hoặc sản phẩm bị đổi hình",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Khung xe đạp điện ở giây 0.5 khác rõ so với giây 0.0 và các khung sau: thân xe, yên và cách bố trí bình điện thay đổi, dễb nhận là một mẫu xe khác.",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Tạo lại hoặc chỉnh khung hình ở giây 0.5 sao cho khung xe, thân, yên và vị trí bình điện giống hệt giây 0.0 và các khung sau, dùng khung 0.0 làm mốc tham chiếu. Sau đó kiểm tra lại toàn bộ đoạn để đảm bảo mẫu xe không đổi."
+   },
+   {
+    "id": "L2",
+    "code": "ARTIFACT",
+    "label": "Hình bị vỡ, nhoè",
+    "level": "should",
+    "second": 0.5,
+    "detail": "Bóng và chi tiết nền dưới đường ở giây 0.5 bị méo, mờ và lẫn hình người đạp xe, không khớp với các khung trước và sau.",
+    "confidence": "low",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Thay khung hình ở giây 0.5 bằng khung đã được làm lại hoặc nội suy từ khung trước và sau để bóng, mặt đường và nền cầu hết méo, hết mờ. Xoá hình người đạp xe bị lẫn trong nền và kiểm tra lại độ khớp chuyển động."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 1.0,
+    "detail": "Có người lái xe đạp điện màu xanh, khuôn mặt nhìn rõ. Không nhận diện danh tính; cần xác minh quyền sử dụng hình ảnh người thật nếu có.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 6,
+   "input_tokens": 44173,
+   "output_tokens": 2635,
+   "usd": 0.00573
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 121.8,
+   "tile_sharpness": 0.361
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "heard": []
+ },
+ "v20": {
+  "id": "7ed4880f2a36",
+  "status": "BLOCKED",
+  "errors": [],
+  "findings": [],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "third_party_logo",
+    "label": "Logo, nhãn hiệu của bên khác",
+    "status": "block",
+    "second": 0.5,
+    "detail": "Logo tròn đỏ có chữ NAM PHONG EXPRESS ở góc trên bên phải, xuất hiện rõ từ giây 0.5. Không thuộc thương hiệu Cà Phê Đông Anh. (giống: Nam Phong Express)",
+    "action": "Xoá hoặc thay chi tiết này rồi kiểm tra lại.",
+    "link": ""
+   },
+   {
+    "id": "R2",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người đi xe đạp điện đội mũ bảo hiểm xanh, nhìn rõ trong khung hình.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 1,
+   "input_tokens": 10632,
+   "output_tokens": 938,
+   "usd": 0.00153
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-23.9",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 491.7,
+   "tile_sharpness": 0.337
+  },
+  "sound": null,
+  "heard": null
+ }
+}

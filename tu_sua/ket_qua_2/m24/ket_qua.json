@@ -1,0 +1,200 @@
+{
+ "id": "m24",
+ "loai": "cài lỗi",
+ "loi": "sai dấu, sai tỉ lệ",
+ "brief": {
+  "brand": "Xe Điện Sông Hồng",
+  "text": "Người đi xe điện màu xanh qua cầu lúc bình minh.",
+  "required_texts": [
+   "Xe Điện Sông Hồng",
+   "Lái thử miễn phí 5/1"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "xe",
+  "ti_le": "16:9",
+  "chu": [
+   "Xe Điện Sống Hồng",
+   "Lái thử miễn phí 5/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "xe",
+    "ti_le": "16:9",
+    "chu": [
+     "Xe Điện Sống Hồng",
+     "Lái thử miễn phí 5/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "647719c1bf25",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "SPEC_RATIO",
+      "label": "Sai tỉ lệ khung hình",
+      "level": "must",
+      "second": null,
+      "detail": "Video 1280×720, brief yêu cầu 9:16",
+      "confidence": "high",
+      "source": "code",
+      "component": "Tham số render",
+      "fix": "Xuất lại video ở tỉ lệ 9:16 (ví dụ 1080×1920) thay vì 1280×720: căn lại khung để người đi xe điện và cầu nằm giữa, hoặc dùng nền mờ phía trên và dưới để lấp khoảng trống."
+     },
+     {
+      "id": "L2",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": null,
+      "detail": "Soi riêng tiếng “sông” trong “Xe Điện Sông Hồng”: thấy mũ, sắc, đúng phải là mũ",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Sửa chữ \"Sông\" trong \"Xe Điện Sông Hồng\" sang dấu mũ đúng, bỏ dấu sắc đang hiển thị, rồi xem lại toàn bộ chữ trên màn hình để chắc không còn lỗi dấu."
+     },
+     {
+      "id": "L3",
+      "code": "ARTIFACT",
+      "label": "Hình bị vỡ, nhoè",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Khung hình bị nhoè chuyển động mạnh ở vùng cầu và hậu cảnh, nhưng không phải lỗi AI rõ ràng, chỉ là hiệu ứng quay.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Không bắt buộc sửa: đây là hiệu ứng nhoè do chuyển động quay, không phải lỗi AI. Nếu muốn gọn hơn, giảm độ nhoè ở vùng cầu và hậu cảnh hoặc làm ổn định khung hình trong đoạn đó."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người lái xe mặc áo khoác, đội mũ bảo hiểm xanh, mặt nhìn thấy rõ ở góc nghiêng. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 53931,
+     "output_tokens": 6261,
+     "usd": 0.00853
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 434.2,
+     "tile_sharpness": 0.334
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.6,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "xe",
+    "ti_le": "9:16",
+    "chu": [
+     "Xe Điện Sông Hồng",
+     "Lái thử miễn phí 5/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "3f5d345074f2",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Người đi xe đạp điện, mặt nghiêng nhìn rõ, xuất hiện xuyên suốt video. Cần xác nhận có giấy phép sử dụng hình ảnh người này.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 51820,
+     "output_tokens": 5217,
+     "usd": 0.00779
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 371.5,
+     "tile_sharpness": 0.308
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.6,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Dựng lại đúng tỉ lệ khung",
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "SPEC_RATIO",
+    "TEXT_DIACRITIC"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01632
+}

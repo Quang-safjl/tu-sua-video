@@ -1,0 +1,76 @@
+{
+ "id": "m03",
+ "loi_canh": [
+  "BLUR_HEAVY"
+ ],
+ "project": {
+  "nen": "lop_vita",
+  "ti_le": "16:9",
+  "chu": [
+   "Quỹ Sách Vùng Cao",
+   "Góp sách trước 15/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "cham": {
+  "id": "f8aca50e6507",
+  "status": "READY",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "AUDIO_QUIET",
+    "label": "Tiếng quá nhỏ",
+    "level": "should",
+    "second": null,
+    "detail": "Độ to đo được -34.5 dB, khá nhỏ",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Tăng âm lượng toàn bộ đoạn âm thanh (dùng chuẩn hóa hoặc tăng gain) để mức âm trung bình đạt khoảng -16 dB và đỉnh không vượt -1 dB, sau đó nghe lại để chắc lời cô giáo và học sinh rõ ràng. Không tăng quá mức để tránh rè hoặc méo tiếng."
+   }
+  ],
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 1.0,
+    "detail": "Người phụ nữ mặc áo xanh đứng ở cửa nhà sàn. Chỉ ghi nhận có mặt người, không nhận diện danh tính.",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 57154,
+   "output_tokens": 4189,
+   "usd": 0.00781
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-24.1",
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.03,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.008,
+   "sharpness": 565.2,
+   "tile_sharpness": 0.553
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -34.5,
+   "clipped_share": 0.0,
+   "silence": 0.1,
+   "silence_at": 4.0
+  },
+  "heard": []
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "id": "m16",
+ "loai": "Haiku viết",
+ "loi": "",
+ "brief": {
+  "brand": "Phòng Khám Thú Y Mèo Mướp",
+  "text": "Mèo con.",
+  "required_texts": [
+   "Phòng Khám Thú Y Mèo Mướp",
+   "Tiêm phòng miễn phí Chủ nhật"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "tin": "lam video vuong cho phong kham thu y Meo Muop, tren video de ten phong kham va dong tiem phong mien phi chu nhat. hinh con meo la duoc",
+ "project": {
+  "nen": "meo",
+  "ti_le": "1:1",
+  "chu": [
+   "Phòng khám thú y Mèo Mướp",
+   "Tiêm phòng miễn phí chủ nhật"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "meo",
+    "ti_le": "1:1",
+    "chu": [
+     "Phòng khám thú y Mèo Mướp",
+     "Tiêm phòng miễn phí chủ nhật"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "847302be229e",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_QUIET",
+      "label": "Tiếng quá nhỏ",
+      "level": "should",
+      "second": null,
+      "detail": "Độ to đo được -33.1 dB, khá nhỏ",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Tăng âm lượng giọng hoặc âm thanh chính lên khoảng 8 đến 10 dB để đạt mức nghe rõ, sau đó kiểm tra lại độ to và đảm bảo không bị rè hoặc clip."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 37009,
+     "output_tokens": 4779,
+     "usd": 0.00609
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 741.1,
+     "tile_sharpness": 0.311
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -33.1,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00625
+}

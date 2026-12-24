@@ -1,0 +1,231 @@
+{
+ "id": "n01",
+ "loai": "bộ mới",
+ "loi": "sai dấu",
+ "brief": {
+  "brand": "Trại Hoa Nhật Tân",
+  "text": "Trẻ em chạy nhảy, đá bóng ngoài trời.",
+  "required_texts": [
+   "Trại Hoa Nhật Tân",
+   "Vé trẻ em 30.000đ"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "bong",
+  "ti_le": "9:16",
+  "chu": [
+   "Trại Hoa Nhất Tân",
+   "Vé trẻ em 30.000đ"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "bong",
+    "ti_le": "9:16",
+    "chu": [
+     "Trại Hoa Nhất Tân",
+     "Vé trẻ em 30.000đ"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "067de7dc15ec",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": 1.0,
+      "detail": "Đọc được “trại hoa nhất tân”, brief yêu cầu “Trại Hoa Nhật Tân”",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Sửa chữ trên biển hoặc băng rôn thành \"Trại Hoa Nhật Tân\" đúng dấu, sau đó rà soát mọi dòng chữ khác trong video để kiểm tra dấu."
+     },
+     {
+      "id": "L2",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 3.5,
+      "detail": "Chân và bàn chân của cậu bé chạy bóng bị mờ, hòa vào đất và dép, hình dạng không rõ ràng.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Cắt bỏ đoạn cậu bé chạy bóng có chân và bàn chân bị mờ, hoặc thay bằng cảnh quay rõ hình dáng chân, với ánh sáng và độ tương phản đủ để tách chân khỏi đất và dép."
+     },
+     {
+      "id": "L3",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 5.5,
+      "detail": "Tay của một số bé đứng bên trái và giữa khung có tư thế không tự nhiên, khớp tay khó nhận ra.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Cắt bỏ đoạn có bé đứng bên trái và giữa khung có tay không tự nhiên, hoặc thay bằng cảnh quay mà tay và khớp tay rõ ràng, tự nhiên."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.5,
+      "detail": "Trẻ em nhìn rõ ở nhiều khung (ví dụ giây 0.5, 1.0). Không xác định danh tính. Cần giấy phép hình ảnh hoặc sự đồng ý của người đại diện nếu dùng trong quảng cáo.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 2.0,
+      "detail": "Có huy hiệu nhỏ trên áo của một cầu thủ nhí, nét mờ, không đọc được chữ hay hình. Cần kiểm tra xem có phải logo của bên khác không.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 81461,
+     "output_tokens": 7156,
+     "usd": 0.01173
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 292.3,
+     "tile_sharpness": 0.392
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -13.8,
+     "clipped_share": 0.00054,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "bong",
+    "ti_le": "9:16",
+    "chu": [
+     "Trại Hoa Nhật Tân",
+     "Vé trẻ em 30.000đ"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "de62a2d854ee",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 7.0,
+      "detail": "Con trâu xuất hiện ở mép phải khung hình mà không thấy từ các khung trước, có thể là hiện tự nhiên.",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Ở khoảng giây 7, thêm vài khung chuyển động cho con trâu đi vào từ mép phải, hoặc che khuất nó bằng vật tiền cảnh, để nó không hiện đột ngột; nếu không kịp, cắt đoạn đó đi."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 2.0,
+      "detail": "Trẻ em nhìn rõ mặt đang chơi bóng đá ngoài đồng. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Huy hiệu nhỏ trên áo thi đấu của một cầu thủ nhí, không rõ là logo của bên nào. Cần kiểm tra thêm nếu đây là nhãn hiệu thật.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 83496,
+     "output_tokens": 5307,
+     "usd": 0.011
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 293.0,
+     "tile_sharpness": 0.392
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -13.8,
+     "clipped_share": 0.00054,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_DIACRITIC"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.02273
+}

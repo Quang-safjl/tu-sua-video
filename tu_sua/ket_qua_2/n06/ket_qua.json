@@ -1,0 +1,131 @@
+{
+ "id": "n06",
+ "loai": "bộ mới",
+ "loi": "",
+ "brief": {
+  "brand": "Trại Hoa Nhật Tân",
+  "text": "Trẻ em chạy nhảy, đá bóng ngoài trời.",
+  "required_texts": [
+   "Trại Hoa Nhật Tân",
+   "Vé trẻ em 30.000đ"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "bong",
+  "ti_le": "9:16",
+  "chu": [
+   "Trại Hoa Nhật Tân",
+   "Vé trẻ em 30.000đ"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Bộ chấm chưa chắc"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "bong",
+    "ti_le": "9:16",
+    "chu": [
+     "Trại Hoa Nhật Tân",
+     "Vé trẻ em 30.000đ"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "2bd3db523b44",
+    "status": "HUMAN_REVIEW",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 2.0,
+      "detail": "Bàn chân cậu bé ở giữa khung có hình dạng hơi méo và bị mờ khi chạm bóng.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Cắt lại hoặc tạo lại đoạn có bàn chân cậu bé lúc chạm bóng ở khoảng giây 2.0 sao cho bàn chân có hình dạng tự nhiên, không méo; nếu dùng AI, chọn cảnh khác hoặc tạo lại khung hình rồi kiểm tra kỹ chi tiết chân."
+     },
+     {
+      "id": "L2",
+      "code": "ARTIFACT",
+      "label": "Hình bị vỡ, nhoè",
+      "level": "should",
+      "second": 3.5,
+      "detail": "Chân và bàn chân của cậu bé đang sút bóng bị nhoè, hình dáng không rõ ràng.",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Thay bằng cảnh quay rõ nét hơn ở khoảng giây 3.5 hoặc giảm chuyển động nhanh của chân khi sút bóng; nếu đang dùng hiệu ứng làm mờ, bỏ bớt để chân và bàn chân hiện rõ hình dáng."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 2.0,
+      "detail": "Có nhiều trẻ em nhìn rõ mặt và thân trong khung. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Áo đấu của một cầu thủ nhí có huy hiệu nhỏ ở ngực, chưa rõ là logo của bên nào. Cần kiểm tra thêm nếu huy hiệu này thuộc đội bóng hoặc thương hiệu khác.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 83626,
+     "output_tokens": 7632,
+     "usd": 0.01218
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 293.0,
+     "tile_sharpness": 0.392
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -13.8,
+     "clipped_share": 0.00054,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.01218
+}

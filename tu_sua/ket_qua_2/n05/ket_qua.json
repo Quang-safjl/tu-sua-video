@@ -1,0 +1,94 @@
+{
+ "id": "n05",
+ "loai": "bộ mới",
+ "loi": "",
+ "brief": {
+  "brand": "Sữa Hạt Ruộng Bậc Thang",
+  "text": "Học sinh tới lớp ở vùng cao.",
+  "required_texts": [
+   "Sữa Hạt Ruộng Bậc Thang",
+   "Giao tận trường mỗi sáng"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "lop",
+  "ti_le": "1:1",
+  "chu": [
+   "Sữa Hạt Ruộng Bậc Thang",
+   "Giao tận trường mỗi sáng"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "lop",
+    "ti_le": "1:1",
+    "chu": [
+     "Sữa Hạt Ruộng Bậc Thang",
+     "Giao tận trường mỗi sáng"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "816a2bfd2db9",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người phụ nữ đứng ở cửa nhà và nhiều trẻ em đeo cặp rõ mặt, nhìn thấy trực tiếp. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 35313,
+     "output_tokens": 5482,
+     "usd": 0.00627
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 814.0,
+     "tile_sharpness": 0.516
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  }
+ ],
+ "usd": 0.00627
+}

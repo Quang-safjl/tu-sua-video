@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Chấm video thương hiệu</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#16202b;--mute:#5a6877;--line:#d9e0e7;--act:#0b5c7a;--act-ink:#fff;--red:#b3261e;--red-bg:#fdecea;--amb:#8a5300;--amb-bg:#fff4de;--grn:#1b6b3a;--grn-bg:#e5f5ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:14px 24px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+h1{font-size:19px;margin:0}h2{font-size:17px;margin:0 0 12px}h3{font-size:15px;margin:18px 0 8px}
+nav{display:flex;gap:4px;margin-left:auto}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px}
+button:hover{border-color:var(--act)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #7cc3dd;outline-offset:1px}
+button.main{background:var(--act);border-color:var(--act);color:var(--act-ink);font-weight:600}button:disabled{opacity:.5;cursor:default}
+nav button[aria-current=page]{background:var(--act);color:#fff;border-color:var(--act)}
+main{max-width:1180px;margin:0 auto;padding:24px;display:grid;grid-template-columns:minmax(320px,430px) minmax(0,1fr);gap:24px;align-items:start}
+main.one{grid-template-columns:minmax(0,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+label.check{font-weight:400;display:flex;gap:8px;align-items:flex-start}label.check input{width:auto;margin-top:4px}
+input,select,textarea{width:100%;font:inherit;font-size:15px;padding:8px 10px;border:1px solid #b9c4cf;border-radius:8px;background:#fff;color:var(--ink)}
+textarea{min-height:64px;resize:vertical}small,.mute{color:var(--mute);font-size:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+fieldset{border:1px solid var(--line);border-radius:10px;padding:4px 14px 14px;margin:18px 0}legend{font-weight:700;padding:0 6px}
+.banner{border-radius:10px;padding:16px 18px;margin-bottom:16px}.banner b{font-size:19px;display:block}
+.red{background:var(--red-bg);color:var(--red)}.amb{background:var(--amb-bg);color:var(--amb)}.grn{background:var(--grn-bg);color:var(--grn)}.gray{background:#eaeef2;color:#36424e}
+.mock{background:#36424e;color:#fff;padding:8px 24px;font-size:14px}
+.item{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.item.plain{grid-template-columns:1fr}.item img{width:120px;max-height:190px;object-fit:contain;background:#0c1116;border-radius:6px;cursor:pointer;display:block}
+.item p{margin:4px 0;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:5px;padding:1px 8px;margin-right:6px}
+video{width:100%;max-height:420px;background:#0c1116;border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:20px}.stats div{background:var(--bg);border-radius:10px;padding:14px}.stats strong{font-size:24px;display:block}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.err{color:var(--red);font-weight:600}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);padding:14px}nav{margin-left:0}}
+</style>
+</head>
+<body>
+<div id="mock" class="mock" hidden>Đang chạy giả lập: kết quả của AI là dữ liệu soạn sẵn, không phải nhận xét về video của bạn. Phần đo thông số vẫn là thật.</div>
+<header><h1>Chấm video thương hiệu</h1><nav>
+<button data-tab="check" aria-current="page">Kiểm tra</button><button data-tab="history">Lịch sử</button><button data-tab="insights">Cải thiện agent</button></nav></header>
+<main id="main">
+<form id="form" class="card">
+<h2>Video cần kiểm tra</h2>
+<label for="video">File video</label><input id="video" type="file" accept=".mp4,.mov,.webm,.m4v" required>
+<label for="title">Tên video</label><input id="title" maxlength="120" placeholder="Poster động khai trương">
+<div id="scenarioBox" hidden><label for="scenario">Kịch bản giả lập</label><select id="scenario"><option value="fix">Qua bản quyền, có lỗi cần sửa</option><option value="block">Bị chặn vì bản quyền</option><option value="note">Qua, có lưu ý bản quyền</option><option value="ready">Qua hết</option></select></div>
+<fieldset><legend>Thương hiệu và brief</legend>
+<label for="brand">Tên thương hiệu của mình <small>để máy không chặn nhầm logo của bạn</small></label><input id="brand">
+<label for="brief">Brief</label><textarea id="brief" placeholder="Quảng cáo dọc 8 giây, có ly cà phê, kết thúc bằng lời mời ghé quán"></textarea>
+<label for="texts">Chữ bắt buộc phải có <small>mỗi dòng một câu, gõ đúng dấu</small></label><textarea id="texts" placeholder="Cà Phê Đông Anh&#10;Khai trương 1/1"></textarea>
+<label for="voice">Lời đọc bắt buộc <small>mỗi dòng một câu</small></label><textarea id="voice"></textarea>
+<div class="row"><div><label for="ratio">Tỉ lệ</label><select id="ratio"><option>9:16</option><option>16:9</option><option>1:1</option><option>4:5</option></select></div>
+<div><label for="short">Cạnh ngắn tối thiểu</label><select id="short"><option value="720">720px</option><option value="1080">1080px</option><option value="480">480px</option></select></div>
+<div><label for="min">Từ (giây)</label><input id="min" type="number" min="0" step="0.5"></div><div><label for="max">Đến (giây)</label><input id="max" type="number" min="0" step="0.5"></div></div>
+<label for="logo">Logo gốc</label><input id="logo" type="file" accept=".png,.jpg,.jpeg,.webp">
+<label for="product">Ảnh sản phẩm thật</label><input id="product" type="file" accept=".png,.jpg,.jpeg,.webp" multiple>
+<label for="playbook">Phong cách thương hiệu</label><textarea id="playbook"></textarea>
+</fieldset>
+<p id="formErr" class="err" role="alert"></p>
+<button class="main" id="go">Kiểm tra video</button>
+</form>
+<section id="out" class="card" aria-live="polite"><h2>Kết quả</h2><p class="mute">Chọn video, điền brief rồi bấm Kiểm tra video.</p></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);let cfg={},current=null,timer=null;
+function el(tag,props={},...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(props)){if(k==="class")e.className=v;else if(k.startsWith("on"))e.addEventListener(k.slice(2),v);else e[k]=v}e.append(...kids.filter(x=>x!==null&&x!==undefined&&x!==false));return e}
+async function api(url,opt){const r=await fetch(url,opt);const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(typeof j.detail==="string"?j.detail:"Có lỗi, thử lại nhé.");return j}
+const post=(url,b)=>api(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)});
+const lines=id=>$(id).value.split("\n").map(s=>s.trim()).filter(Boolean);
+const STATUS={RUNNING:["gray","Đang kiểm tra"],PASSED:["gray","Đã qua tầng 1, đang chấm tầng 2"],BLOCKED:["red","Vấn đề bản quyền: chưa sẵn sàng xuất bản"],ON_HOLD:["gray","Kết quả của bản cũ, hãy kiểm tra lại video này"],NEEDS_FIX:["amb","Cần sửa trước khi đăng"],HUMAN_REVIEW:["amb","Máy chưa chắc: cần người xem"],READY:["grn","Sẵn sàng xuất bản"],INCOMPLETE:["gray","Chưa chấm đủ: có phần bị lỗi"],ERROR:["red","Không kiểm tra được"]};
+const CONF={high:"chắc",medium:"chưa chắc",low:"ít chắc"};
+
+$("form").addEventListener("submit",async e=>{e.preventDefault();$("formErr").textContent="";
+ const b={title:$("title").value.trim()||$("video").files[0].name,brand:$("brand").value.trim(),
+  text:$("brief").value.trim(),required_texts:lines("texts"),voice_lines:lines("voice"),
+  ratio:$("ratio").value,min_short_side:+$("short").value,min_seconds:+$("min").value||0,max_seconds:+$("max").value||0,playbook:$("playbook").value.trim()};
+ const f=new FormData();f.append("video",$("video").files[0]);f.append("brief",JSON.stringify(b));f.append("scenario",$("scenario").value);
+ for(const x of $("logo").files)f.append("logo",x);for(const x of $("product").files)f.append("product",x);
+ $("go").disabled=true;try{open((await api("/api/runs",{method:"POST",body:f})).id)}catch(err){$("formErr").textContent=err.message}$("go").disabled=false});
+
+function open(id){current=id;clearTimeout(timer);tab("check");$("out").scrollIntoView({behavior:"smooth",block:"start"});poll()}
+async function poll(){const id=current;let r;try{r=await api("/api/runs/"+id)}catch(e){$("out").replaceChildren(el("p",{class:"err",textContent:e.message}));return}
+ if(id!==current)return;draw(r);if(["RUNNING","PASSED"].includes(r.status))timer=setTimeout(poll,1000)}
+
+function shot(r,t){return el("img",{src:`/api/runs/${r.id}/frame?t=${t}`,alt:`Khung hình ở giây ${t}`,title:"Bấm để tới giây này",onclick:()=>{const v=document.querySelector("#out video");if(v){v.currentTime=t;v.scrollIntoView({block:"center"})}}})}
+const at=t=>t===null||t===undefined?"":`Giây ${t}: `;
+
+function draw(r){const o=$("out"),[c,t]=STATUS[r.status],must=(r.findings||[]).filter(f=>f.level==="must"),should=(r.findings||[]).filter(f=>f.level==="should");
+ const sub=r.stage||(r.status==="NEEDS_FIX"?`${must.length} lỗi bắt buộc, ${should.length} góp ý`:r.status==="READY"&&should.length?`Còn ${should.length} góp ý nhỏ, không bắt buộc`:r.status==="BLOCKED"?"Đã dừng ở tầng 1, chưa chấm chất lượng":"");
+ const kids=[el("h2",{textContent:r.brief.title}),el("div",{class:"banner "+c},el("b",{textContent:t}),sub)];
+ if(r.mock)kids.push(el("p",{class:"mute",textContent:"Lần chấm giả lập, không tính vào thống kê."}));
+ for(const e of r.errors||[])kids.push(el("p",{class:"err",textContent:e}));
+ if(r.status==="BLOCKED")kids.push(...r.rights.map(i=>rightsItem(r,i)));
+ if(r.summary)kids.push(el("p",{},el("strong",{textContent:"Nên làm trước: "}),r.summary));
+ if(must.length)kids.push(el("h3",{textContent:"Bắt buộc sửa"}),...must.map(f=>finding(r,f)));
+ if(should.length)kids.push(el("h3",{textContent:"Nên sửa"}),...should.map(f=>finding(r,f)));
+ if((r.passed||[]).length)kids.push(el("h3",{textContent:"Không thấy lỗi ở"}),el("p",{textContent:r.passed.join(", ")}));
+ const notes=r.rights.filter(i=>i.status==="note");if(notes.length&&r.status!=="BLOCKED")kids.push(el("h3",{textContent:"Lưu ý bản quyền, không chặn"}),...notes.map(i=>rightsItem(r,i)));
+ if(["READY","NEEDS_FIX","HUMAN_REVIEW","INCOMPLETE"].includes(r.status))kids.push(el("p",{class:"mute",textContent:(r.song_checked?"Đã xem lời nghe được có phải bài hát không. ":"Không tra bài hát vì không thấy nhạc có lời lạ. ")+"Nhạc không lời thì máy chưa kiểm tra được bản quyền."}));
+ if((r.checklist&&r.checklist.required_texts.length)||(r.transcript||[]).length||(r.heard||[]).length)kids.push(el("details",{},el("summary",{textContent:"Máy đã đọc và nghe được gì"}),el("p",{textContent:"Chữ cần có: "+(r.checklist.required_texts.join(" / ")||"không có")}),...r.transcript.map(x=>el("p",{class:"mute",textContent:`Giây ${x.second}: ${x.lines.map(l=>l.text).join(" / ")||"không có chữ"}`})),el("p",{textContent:"Lời nghe được (máy có thể nghe nhầm):"}),...((r.heard||[]).length?r.heard.map(h=>el("p",{class:"mute",textContent:`Giây ${h.second}: ${h.text}`})):[el("p",{class:"mute",textContent:r.mock?"Chế độ giả lập không chép lời.":"Không nghe thấy lời nói."})])));
+ if(r.usage)kids.push(el("p",{class:"mute",textContent:r.mock?"Không tốn tiền vì chạy giả lập.":`${r.usage.calls} lần gọi, ${(r.usage.input_tokens+r.usage.output_tokens).toLocaleString("vi")} token`+(r.usage.usd!==null?`, khoảng ${r.usage.usd.toFixed(4)} USD`:"")}));
+ const old=o.querySelector("video"),v=old&&old.dataset.id===r.id?old:el("video",{controls:true,preload:"auto",src:`/api/runs/${r.id}/video#t=0.1`});v.dataset.id=r.id;
+ kids.splice(2,0,v);o.replaceChildren(...kids)}
+
+function finding(r,f){return el("div",{class:"item"+(f.second===null?" plain":"")},f.second!==null&&shot(r,f.second),el("div",{},el("strong",{textContent:f.label}),el("p",{textContent:at(f.second)+f.detail}),el("p",{},el("strong",{textContent:"Cách sửa: "}),f.fix),el("small",{textContent:`${f.source==="code"?"Đo bằng code":"AI nhận xét, "+CONF[f.confidence]}. Bộ phận cần xem: ${f.component}`})))}
+
+function rightsItem(r,i){return el("div",{class:"item"+(i.second===null?" plain":"")},i.second!==null&&shot(r,i.second),el("div",{},el("span",{class:"tag "+(i.status==="block"?"red":"gray"),textContent:i.status==="block"?"Chặn":"Lưu ý"}),el("strong",{textContent:i.label}),el("p",{textContent:at(i.second)+i.detail}),el("p",{},el("strong",{textContent:"Cách xử lý: "}),i.action),/^https?:\/\//.test(i.link||"")&&el("a",{href:i.link,target:"_blank",rel:"noopener noreferrer",textContent:"Xem trang tìm được"})))}
+
+async function tab(name){document.querySelectorAll("nav button").forEach(b=>b.dataset.tab===name?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+ const m=$("main");document.querySelectorAll(".page").forEach(x=>x.remove());const check=name==="check";$("form").hidden=!check;$("out").hidden=!check;m.className=check?"":"one";if(check)return;
+ const page=el("section",{class:"card page"});m.append(page);
+ try{if(name==="history"){const rs=await api("/api/runs");page.append(el("h2",{textContent:"Lịch sử"}));
+   if(!rs.length)page.append(el("p",{class:"mute",textContent:"Chưa chấm video nào."}));
+   else page.append(table(["Video","Kết quả",""],rs.map(r=>[r.title+(r.mock?" (giả lập)":""),STATUS[r.status][1],el("button",{textContent:"Mở",onclick:()=>open(r.id)})])))}
+  else{const s=await api("/api/insights");
+   page.append(el("h2",{textContent:"Agent cần sửa gì"}),el("div",{class:"stats"},stat(String(s.runs),"video đã chấm",""),stat(String(s.ready),"video sẵn sàng xuất bản",""),stat(String(s.blocked),"video bị chặn bản quyền",""),stat(s.spend.toFixed(3)+" USD","đã dùng, tính theo giá niêm yết",`Hạn mức ${cfg.budget} USD`)));
+   page.append(el("h3",{textContent:"Lỗi nên ưu tiên sửa ở agent"}));
+   if(!s.issues.length)page.append(el("p",{class:"mute",textContent:"Chưa có dữ liệu. Các lần chấm giả lập không được tính."}));
+   else page.append(table(["Lỗi","Bộ phận cần xem","Số video","Mức"],s.issues.map(i=>[i.label,i.component,String(i.videos),i.level==="must"?"Bắt buộc":"Nên sửa"])),el("p",{class:"mute",textContent:"Xếp theo số video bị lỗi × mức nặng (bắt buộc = 3, nên sửa = 1)."}))}
+ }catch(e){page.append(el("p",{class:"err",textContent:e.message}))}}
+const stat=(n,t,s)=>el("div",{},el("strong",{textContent:n}),t,el("br"),el("small",{textContent:s}));
+const table=(h,rows)=>el("table",{},el("thead",{},el("tr",{},...h.map(x=>el("th",{textContent:x})))),el("tbody",{},...rows.map(r=>el("tr",{},...r.map(c=>el("td",{},c))))));
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>tab(b.dataset.tab)));
+api("/api/config").then(c=>{cfg=c;$("mock").hidden=$("scenarioBox").hidden=!c.mock});
+</script>
+</body>
+</html>

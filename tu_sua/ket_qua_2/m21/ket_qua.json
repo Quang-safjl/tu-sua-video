@@ -1,0 +1,225 @@
+{
+ "id": "m21",
+ "loai": "cài lỗi",
+ "loi": "rè tiếng",
+ "brief": {
+  "brand": "Chợ Đêm Phố Cổ",
+  "text": "Chợ đêm lúc trời mưa, đèn lồng, quầy đồ ăn bốc khói, đông người.",
+  "required_texts": [
+   "Chợ Đêm Phố Cổ",
+   "Mở cửa từ 6 giờ tối"
+  ],
+  "voice_lines": [
+   "Chợ đêm phố cổ, mở cửa từ sáu giờ tối."
+  ],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "cho",
+  "ti_le": "16:9",
+  "chu": [
+   "Chợ Đêm Phố Cổ",
+   "Mở cửa từ 6 giờ tối"
+  ],
+  "giong": "Chợ đêm phố cổ, mở cửa từ sáu giờ tối.",
+  "tang_am": 40,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "cho",
+    "ti_le": "16:9",
+    "chu": [
+     "Chợ Đêm Phố Cổ",
+     "Mở cửa từ 6 giờ tối"
+    ],
+    "giong": "Chợ đêm phố cổ, mở cửa từ sáu giờ tối.",
+    "tang_am": 40,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "b511a76c69cc",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_CLIP_HEAVY",
+      "label": "Vỡ tiếng nặng",
+      "level": "must",
+      "second": null,
+      "detail": "5.8% âm thanh chạm mức tối đa, nghe sẽ rè",
+      "confidence": "high",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Giảm mức âm lượng của đoạn tại mốc bị chạm trần (hoặc hạ gain tổng) để đỉnh tín hiệu thấp hơn 0 dBFS, rồi thêm limiter nhẹ để không còn sample nào chạm mức tối đa."
+     },
+     {
+      "id": "L2",
+      "code": "VOICE_MISSING",
+      "label": "Thiếu lời đọc",
+      "level": "must",
+      "second": null,
+      "detail": "Không nghe thấy câu “Chợ đêm phố cổ, mở cửa từ sáu giờ tối.”",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Tạo giọng đọc",
+      "fix": "Thu lại hoặc chèn lời đọc đúng câu “Chợ đêm phố cổ, mở cửa từ sáu giờ tối.”, đảm bảo giọng đọc rõ và âm lượng ngang các đoạn lời khác."
+     },
+     {
+      "id": "L3",
+      "code": "TEXT_UNREADABLE",
+      "label": "Chữ khó đọc",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Dòng “Biển hiệu tiếng Trung, không đọc chắc chữ” khó đọc",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Bố cục",
+      "fix": "Tăng cỡ chữ và độ tương phản của dòng “Biển hiệu tiếng Trung, không đọc chắc chữ”, đồng thời kéo dài thời gian hiển thị để người xem đọc kịp."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 3.0,
+      "detail": "Có người đàn ông đứng gần giữa khung, mặt nhìn rõ, cầm ô. Chỉ ghi nhận có người xuất hiện, không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 88271,
+     "output_tokens": 7283,
+     "usd": 0.01247
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 477.2,
+     "tile_sharpness": 0.432
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -1.0,
+     "clipped_share": 0.05779,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "Chạy bên chế cửa, mặt cửa tươi sớm sớm không?"
+     }
+    ]
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "cho",
+    "ti_le": "16:9",
+    "chu": [
+     "Chợ Đêm Phố Cổ",
+     "Mở cửa từ 6 giờ tối"
+    ],
+    "giong": "Chợ đêm phố cổ, mở cửa từ sáu giờ tối.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "063e7b422418",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_UNREADABLE",
+      "label": "Chữ khó đọc",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Dòng “Biển hiệu tiếng Trung (không đọc rõ)” khó đọc",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Bố cục",
+      "fix": "Phóng to biển hiệu tiếng Trung hoặc đặt chữ lên nền tối có viền sáng để tăng độ tương phản, rồi giữ trên màn hình đủ lâu để người xem đọc kịp. Nếu cần, thêm phụ đề tiếng Việt ngay bên dưới để chữ không bị lẫn vào ánh đèn lồng và mưa."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.5,
+      "detail": "Có người đi bộ và người nấu ăn nhìn rõ ở tiền cảnh. Không nhận diện danh tính; cần kiểm tra quyền hình ảnh nếu người đó có thể nhận ra.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 84483,
+     "output_tokens": 6865,
+     "usd": 0.01188
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 477.2,
+     "tile_sharpness": 0.432
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -21.3,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "trợ đêm phố cổ mở cửa từ 6 giờ tối."
+     }
+    ]
+   },
+   "buoc": [
+    "Đưa âm lượng về mức gốc",
+    "Đọc lại theo kịch bản"
+   ],
+   "sua_loi": [
+    "AUDIO_CLIP_HEAVY",
+    "VOICE_MISSING"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.02435
+}

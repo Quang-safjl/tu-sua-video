@@ -1,0 +1,90 @@
+{
+ "id": "m20",
+ "loi_canh": [
+  "third_party_logo"
+ ],
+ "project": {
+  "nen": "meo_vita",
+  "ti_le": "1:1",
+  "chu": [
+   "Hạt Mèo Nắng",
+   "Giảm 20% đến hết 31/12"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0,
+  "tieng_nen": "meo"
+ },
+ "cham": {
+  "id": "d483e9b10551",
+  "status": "HUMAN_REVIEW",
+  "errors": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "ANATOMY",
+    "label": "Tay, mặt hoặc cơ thể dị dạng",
+    "level": "must",
+    "second": 2.5,
+    "detail": "Bàn chân trước phía dưới khung quá to so với thân, chân mèo trông bị biến dạng.",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Ở khoảng giây 2.5, chỉnh lại kích thước bàn chân trước phía dưới khung cho cân đối với thân mèo, hoặc tạo lại đoạn cảnh đó để chân có hình dạng tự nhiên."
+   },
+   {
+    "id": "L2",
+    "code": "ANATOMY",
+    "label": "Tay, mặt hoặc cơ thể dị dạng",
+    "level": "must",
+    "second": 3.5,
+    "detail": "Chân trước bên phải dưới khung có hình dạng bất thường, chân dường như hoà vào cỏ và khó xác định số lượng chân.",
+    "confidence": "low",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Ở khoảng giây 3.5, vẽ lại hoặc tái tạo chân trước bên phải để đường viền tách rõ khỏi cỏ, số chân nhìn thấy rõ ràng và đúng với một con mèo."
+   },
+   {
+    "id": "L3",
+    "code": "AUDIO_QUIET",
+    "label": "Tiếng quá nhỏ",
+    "level": "should",
+    "second": null,
+    "detail": "Độ to đo được -33.1 dB, khá nhỏ",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Tăng âm lượng tổng thể để mức đo khoảng -33 dB lên vùng âm lượng bình thường, tránh làm méo tiếng; lỗi này không bắt buộc nên có thể sửa sau."
+   }
+  ],
+  "rights": [],
+  "usage": {
+   "calls": 9,
+   "input_tokens": 36987,
+   "output_tokens": 5378,
+   "usd": 0.00638
+  },
+  "model": "claude-haiku-5-5",
+  "prompt_version": "2026-12-24.1",
+  "video": {
+   "width": 720,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.03,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.008,
+   "sharpness": 601.7,
+   "tile_sharpness": 0.458
+  },
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -33.1,
+   "clipped_share": 0.0,
+   "silence": 0.1,
+   "silence_at": 4.0
+  },
+  "heard": []
+ }
+}

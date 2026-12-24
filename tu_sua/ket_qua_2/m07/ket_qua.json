@@ -1,0 +1,187 @@
+{
+ "id": "m07",
+ "loai": "cài lỗi",
+ "loi": "thiếu chữ",
+ "brief": {
+  "brand": "Hạt Mèo Nắng",
+  "text": "Mèo con trên bãi cỏ lúc hoàng hôn.",
+  "required_texts": [
+   "Hạt Mèo Nắng",
+   "Giảm 20% đến hết 31/12"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "meo",
+  "ti_le": "1:1",
+  "chu": [
+   "Hạt Mèo Nắng"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "meo",
+    "ti_le": "1:1",
+    "chu": [
+     "Hạt Mèo Nắng"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "3ae3ac33364e",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_MISSING",
+      "label": "Thiếu chữ bắt buộc",
+      "level": "must",
+      "second": null,
+      "detail": "Không thấy dòng “Giảm 20% đến hết 31/12” trong các khung đã xem",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Bước đọc brief",
+      "fix": "Thêm dòng chữ “Giảm 20% đến hết 31/12” vào video, giữ trên màn hình đủ lâu để người xem đọc kịp và kiểm tra lại đúng nội dung khuyến mãi."
+     },
+     {
+      "id": "L2",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 2.0,
+      "detail": "Chân trước bên phải của mèo con bị méo, thiếu cấu trúc bàn chân rõ ràng, trông như một khối cụt.",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Thay đoạn có chân trước phải méo bằng cảnh quay khác có bàn chân rõ ràng, hoặc cắt bỏ đoạn đó; nếu không thay được thì dùng công cụ chỉnh sửa AI/VFX để phục hồi hình dạng chân."
+     },
+     {
+      "id": "L3",
+      "code": "AUDIO_QUIET",
+      "label": "Tiếng quá nhỏ",
+      "level": "should",
+      "second": null,
+      "detail": "Độ to đo được -33.1 dB, khá nhỏ",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Tăng âm lượng tiếng mèo khoảng 10 dB để đạt mức nghe rõ, đồng thời kiểm tra đỉnh âm không vượt mức 0 dBFS để tránh méo tiếng."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 33842,
+     "output_tokens": 5143,
+     "usd": 0.00596
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 329.8,
+     "tile_sharpness": 0.33
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -33.1,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "meo",
+    "ti_le": "1:1",
+    "chu": [
+     "Hạt Mèo Nắng",
+     "Giảm 20% đến hết 31/12"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "98f52eded782",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_QUIET",
+      "label": "Tiếng quá nhỏ",
+      "level": "should",
+      "second": null,
+      "detail": "Độ to đo được -33.1 dB, khá nhỏ",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Tăng âm lượng tiếng trong video lên khoảng 8–10 dB để đạt mức nghe rõ, rồi kiểm tra lại bằng tai nghe và loa. Nếu có nhạc nền, giảm nhạc để không che tiếng chính."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 34031,
+     "output_tokens": 4086,
+     "usd": 0.00545
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 523.4,
+     "tile_sharpness": 0.354
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -33.1,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_MISSING"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01141
+}

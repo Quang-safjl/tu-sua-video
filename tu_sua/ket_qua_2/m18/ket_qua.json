@@ -1,0 +1,111 @@
+{
+ "id": "m18",
+ "loai": "Haiku viết",
+ "loi": "",
+ "brief": {
+  "brand": "Giải Bóng Nhi Đồng Xã Đông Hội",
+  "text": "Trẻ em đá bóng.",
+  "required_texts": [
+   "Giải Bóng Nhi Đồng Xã Đông Hội",
+   "Khai mạc 8 giờ sáng 11/1"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin": "giai bong nhi dong xa Dong Hoi, video doc cho story, ghi ten giai voi dong khai mac 8 gio sang 11/1. ten viet hoa chu dau cho dep",
+ "project": {
+  "nen": "bong",
+  "ti_le": "9:16",
+  "chu": [
+   "Giải Bóng Nhi Đồng Xã Đồng Hới",
+   "Khai mạc 8 giờ sáng 11/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Dính bản quyền, máy không tự gỡ"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "bong",
+    "ti_le": "9:16",
+    "chu": [
+     "Giải Bóng Nhi Đồng Xã Đồng Hới",
+     "Khai mạc 8 giờ sáng 11/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "c8db8f260ed7",
+    "status": "BLOCKED",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "block",
+      "second": 3.0,
+      "detail": "Quần đùi đen có ba sọc trắng song song ở bên hông, giống thiết kế nhận diện của một hãng thể thao khác. Cần kiểm tra quyền sử dụng. (giống: Sọc ba vạch trên quần đùi)",
+      "action": "Xoá hoặc thay chi tiết này rồi kiểm tra lại.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Áo thi đấu có huy hiệu nhỏ ở ngực, không rõ chữ hay logo. Chưa đủ thông tin để xác định là của bên khác. (giống: Huy hiệu nhỏ trên áo)",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     },
+     {
+      "id": "R3",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 2.0,
+      "detail": "Có trẻ em nhìn rõ mặt ở cận cảnh. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 1,
+     "input_tokens": 20332,
+     "output_tokens": 1073,
+     "usd": 0.00257
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 419.1,
+     "tile_sharpness": 0.383
+    },
+    "sound": null,
+    "heard": null
+   }
+  }
+ ],
+ "usd": 0.00316
+}

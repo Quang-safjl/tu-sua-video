@@ -1,0 +1,254 @@
+{
+ "id": "n02",
+ "loai": "bộ mới",
+ "loi": "thiếu chữ, sai tỉ lệ",
+ "brief": {
+  "brand": "Phở Gánh Hàng Thùng",
+  "text": "Chợ đêm, quầy đồ ăn bốc khói.",
+  "required_texts": [
+   "Phở Gánh Hàng Thùng",
+   "Bán từ nửa đêm"
+  ],
+  "voice_lines": [
+   "Phở gánh hàng thùng, bán từ nửa đêm."
+  ],
+  "ratio": "4:5",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "cho",
+  "ti_le": "1:1",
+  "chu": [
+   "Phở Gánh Hàng Thùng"
+  ],
+  "giong": "Phở gánh hàng thùng, bán từ nửa đêm.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "cho",
+    "ti_le": "1:1",
+    "chu": [
+     "Phở Gánh Hàng Thùng"
+    ],
+    "giong": "Phở gánh hàng thùng, bán từ nửa đêm.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "5bcae2d65014",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "SPEC_RATIO",
+      "label": "Sai tỉ lệ khung hình",
+      "level": "must",
+      "second": null,
+      "detail": "Video 720×720, brief yêu cầu 4:5",
+      "confidence": "high",
+      "source": "code",
+      "component": "Tham số render",
+      "fix": "Xuất lại video với tỉ lệ 4:5 (ví dụ 1080×1350) thay vì 720×720, cắt hoặc căn lại khung hình cho đúng tỉ lệ trước khi xuất."
+     },
+     {
+      "id": "L2",
+      "code": "TEXT_MISSING",
+      "label": "Thiếu chữ bắt buộc",
+      "level": "must",
+      "second": null,
+      "detail": "Không thấy dòng “Bán từ nửa đêm” trong các khung đã xem",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Bước đọc brief",
+      "fix": "Thêm dòng chữ “Bán từ nửa đêm” vào video, đặt ở vị trí dễ đọc và giữ đủ thời gian hiển thị trên màn hình."
+     },
+     {
+      "id": "L3",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 3.5,
+      "detail": "Cánh tay và thân người mặc áo mưa xanh ở giữa khung trông bị méo, khó xác định tư thế.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Tại khoảng 3,5 giây, thay khung hoặc chỉnh lại cánh tay và thân người mặc áo mưa xanh cho đúng tư thế; nếu dùng AI tạo hình, hãy tạo lại đoạn này hoặc cắt ngắn đoạn có lỗi."
+     },
+     {
+      "id": "L4",
+      "code": "ARTIFACT",
+      "label": "Hình bị vỡ, nhoè",
+      "level": "should",
+      "second": 4.0,
+      "detail": "Người mặc áo mưa xanh ở mép phải bị nhoè mạnh, đường nét cơ thể không rõ.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Tại khoảng 4 giây, thay đoạn có người áo mưa xanh ở mép phải bằng cảnh rõ nét hơn hoặc cắt bỏ phần nhoè, tránh để chủ thể ở mép khung bị mờ."
+     },
+     {
+      "id": "L5",
+      "code": "ARTIFACT",
+      "label": "Hình bị vỡ, nhoè",
+      "level": "should",
+      "second": 5.0,
+      "detail": "Khuôn mặt người đàn ông áo hoodie ở góc trái bị nhoè, méo nhẹ so với các khung trước.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Tại khoảng 5 giây, sửa hoặc thay khung có khuôn mặt người áo hoodie ở góc trái để khuôn mặt rõ nét và cân đối với các khung trước."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Có người đi bộ rõ ở giữa khung, mặc áo mưa xanh và cầm ô. Chỉ ghi nhận có người xuất hiện, không xác định danh tính. Nên có sự đồng ý hoặc quyền sử dụng hình ảnh nếu người này là người thật.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Các bảng hiệu quán ăn chữ Hán và biển món ăn ở hai bên đường không rõ là thương hiệu cụ thể nào. Chưa thấy logo nhận diện được. Chỉ cần kiểm tra lại nếu chữ trên biển là nhãn hiệu đã đăng ký.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 51154,
+     "output_tokens": 5277,
+     "usd": 0.00776
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 644.3,
+     "tile_sharpness": 0.43
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -23.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "phở khánh hàng thùng bán từ nửa đêm."
+     }
+    ]
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "cho",
+    "ti_le": "4:5",
+    "chu": [
+     "Phở Gánh Hàng Thùng",
+     "Bán từ nửa đêm"
+    ],
+    "giong": "Phở gánh hàng thùng, bán từ nửa đêm.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "cff69bc039e3",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Có nhiều người đi bộ và làm việc ở quầy, mặt nhìn rõ ở tiền cảnh; không nhận diện danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Có một hình logo nhỏ màu đỏ trên áo khoác của người đàn ông che ô bên trái, không đọc được rõ chữ hay nhãn hiệu.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 63218,
+     "output_tokens": 4928,
+     "usd": 0.00878
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 601.7,
+     "tile_sharpness": 0.386
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -23.2,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "Phở khánh hàng thùng bán từ đuổi đêm."
+     }
+    ]
+   },
+   "buoc": [
+    "Dựng lại đúng tỉ lệ khung",
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "SPEC_RATIO",
+    "TEXT_MISSING"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01654
+}

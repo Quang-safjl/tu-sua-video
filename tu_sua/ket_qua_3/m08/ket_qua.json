@@ -1,0 +1,198 @@
+{
+ "id": "m08",
+ "loai": "Haiku viết",
+ "loi": "",
+ "brief": {
+  "brand": "Trạm Xe Điện Long Biên",
+  "text": "Người đi xe điện trên cầu.",
+  "required_texts": [
+   "Trạm Xe Điện Long Biên",
+   "Thuê xe 80k một ngày"
+  ],
+  "voice_lines": [],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "tin_goc": "Bên em là Trạm Xe Điện Long Biên, cần video ngang đăng YouTube. Trên video ghi tên trạm và dòng Thuê xe 80k một ngày. Trước là 100k nhưng tháng này giảm rồi nha.",
+ "project": {
+  "nen": "xe",
+  "ti_le": "16:9",
+  "chu": [
+   "Trạm Xe Điện Long Biên",
+   "Thuê xe 80k một ngày",
+   "Trước 100k, tháng này giảm rồi"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "xe",
+    "ti_le": "16:9",
+    "chu": [
+     "Trạm Xe Điện Long Biên",
+     "Thuê xe 80k một ngày",
+     "Trước 100k, tháng này giảm rồi"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "fb25f5f3afea",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "code": "TEXT_EXTRA",
+      "level": "must",
+      "confidence": "high",
+      "label": "Thừa chữ",
+      "detail": "Brief không yêu cầu: Trước 100k, tháng này giảm rồi",
+      "source": "code"
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người lái xe điện đội mũ bảo hiểm, nhìn rõ ở góc nghiêng. Không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 52473,
+     "output_tokens": 5025,
+     "usd": 0.00776
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 684.7,
+     "tile_sharpness": 0.333
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.6,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "xe",
+    "ti_le": "16:9",
+    "chu": [
+     "Trạm Xe Điện Long Biên",
+     "Thuê xe 80k một ngày"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "e85b8249750d",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "PHYSICS",
+      "label": "Chuyển động vô lý",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Bánh xe sau và bàn đạp của xe đạp điện có vẻ không khớp với khung xe, chi tiết khung khó nhìn rõ nhưng chuyển động có dấu hiệu bất thường.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Kiểm tra lại đoạn từ 0.0 giây, chỉnh hoặc quay lại cảnh để bánh xe sau và bàn đạp chuyển động đồng bộ với khung xe, không bị lệch hay trôi so với khung. Nếu không sửa được, thay bằng đoạn clip khác có chuyển động tự nhiên."
+     },
+     {
+      "id": "L2",
+      "code": "ARTIFACT",
+      "label": "Hình bị vỡ, nhoè",
+      "level": "should",
+      "second": 1.5,
+      "detail": "Phần thân xe và chân người lái bị nhoè, mờ mạnh do chuyển động, các đường nét không rõ ràng.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Quay lại với tốc độ màn trập cao hơn hoặc ổn định hình khi dựng để giảm nhoè ở thân xe và chân người lái tại 1.5 giây. Nếu vẫn mờ, cắt ngắn đoạn đó hoặc thay bằng cảnh rõ nét hơn."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 1.5,
+      "detail": "Có người đi xe rõ mặt, đội mũ bảo hiểm xanh, ở tiêu cự gần. Không xác định danh tính. Cần xem lại giấy phép hình ảnh hoặc sự đồng ý của người này.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 53277,
+     "output_tokens": 4775,
+     "usd": 0.00771
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 478.3,
+     "tile_sharpness": 0.337
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.6,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_EXTRA"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01547
+}

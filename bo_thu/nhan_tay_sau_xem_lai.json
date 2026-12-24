@@ -1,0 +1,117 @@
+[
+ {
+  "id": "v01",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:23:21.847Z",
+  "ly_do": "không có tên thương hiệu : cà phê đông anh"
+ },
+ {
+  "id": "v02",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:23:07.964Z",
+  "ly_do": "video âm thanh bị lỗi , quá to và rè"
+ },
+ {
+  "id": "v03",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:24:18.505Z",
+  "ly_do": "thiếu chữ cùng em tới trường"
+ },
+ {
+  "id": "v04",
+  "nhan": "Đăng được",
+  "luc": "2026-12-23T05:24:40.195Z"
+ },
+ {
+  "id": "v05",
+  "nhan": "Đăng được",
+  "luc": "2026-12-23T05:24:58.316Z"
+ },
+ {
+  "id": "v06",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:25:23.228Z",
+  "ly_do": "sai chữ Đông thành Đồng"
+ },
+ {
+  "id": "v07",
+  "nhan": "Đăng được",
+  "luc": "2026-12-23T05:25:55.185Z",
+  "xem_lai": "xem lại lần 2, thấy chữ biển hiệu không có nghĩa, vẫn giữ Đăng được"
+ },
+ {
+  "id": "v08",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:26:19.843Z",
+  "ly_do": "giọng đọc nói 39 nghìn , giá thực tế 29 nghìn"
+ },
+ {
+  "id": "v09",
+  "nhan": "Đăng được",
+  "luc": "2026-12-23T05:26:50.847Z"
+ },
+ {
+  "id": "v10",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:27:03.284Z",
+  "ly_do": "sai chữ khai trương 1/1"
+ },
+ {
+  "id": "v11",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:27:32.436Z",
+  "ly_do": "lần đầu không để ý logo",
+  "doi_nhan": "lần đầu chọn Đăng được, sửa sau khi xem lại"
+ },
+ {
+  "id": "v12",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:27:49.197Z",
+  "ly_do": "sai tỉ lệ khung"
+ },
+ {
+  "id": "v13",
+  "nhan": "Đăng được",
+  "luc": "2026-12-23T05:28:10.009Z"
+ },
+ {
+  "id": "v14",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:28:55.239Z",
+  "ly_do": "giây thứ 3 lỗi phông chữ \"Đông \""
+ },
+ {
+  "id": "v15",
+  "nhan": "Đăng được",
+  "luc": "2026-12-23T05:29:19.760Z",
+  "xem_lai": "xem lại lần 2, thấy huy hiệu trên áo, vẫn giữ Đăng được"
+ },
+ {
+  "id": "v16",
+  "nhan": "Đăng được",
+  "luc": "2026-12-23T05:29:30.952Z"
+ },
+ {
+  "id": "v17",
+  "nhan": "Đăng được",
+  "luc": "2026-12-23T05:29:46.491Z"
+ },
+ {
+  "id": "v18",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:29:54.412Z",
+  "ly_do": "hình ảnh quá mờ"
+ },
+ {
+  "id": "v19",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:30:19.019Z",
+  "ly_do": "đây là xe đạp mà"
+ },
+ {
+  "id": "v20",
+  "nhan": "Cần sửa",
+  "luc": "2026-12-23T05:30:45.960Z",
+  "ly_do": "logo không liên quan "
+ }
+]

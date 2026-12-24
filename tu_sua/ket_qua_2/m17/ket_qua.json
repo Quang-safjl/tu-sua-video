@@ -1,0 +1,209 @@
+{
+ "id": "m17",
+ "loai": "cài lỗi",
+ "loi": "sai tỉ lệ",
+ "brief": {
+  "brand": "Lớp Bóng Đá Sen Nhỏ",
+  "text": "Trẻ em đá bóng trên sân đất cạnh ruộng lúa.",
+  "required_texts": [
+   "Lớp Bóng Đá Sen Nhỏ",
+   "Khai giảng 10/1"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "bong",
+  "ti_le": "1:1",
+  "chu": [
+   "Lớp Bóng Đá Sen Nhỏ",
+   "Khai giảng 10/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "bong",
+    "ti_le": "1:1",
+    "chu": [
+     "Lớp Bóng Đá Sen Nhỏ",
+     "Khai giảng 10/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "2a2acf123fde",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "SPEC_RATIO",
+      "label": "Sai tỉ lệ khung hình",
+      "level": "must",
+      "second": null,
+      "detail": "Video 720×720, brief yêu cầu 9:16",
+      "confidence": "high",
+      "source": "code",
+      "component": "Tham số render",
+      "fix": "Xuất lại video với tỉ lệ 9:16 (ví dụ 1080×1920) bằng cách đặt lại kích thước khung hình trong phần mềm dựng, rồi cắt hoặc căn giữa nội dung sao cho cậu bé và quả bóng không bị mất."
+     },
+     {
+      "id": "L2",
+      "code": "OBJECT_POP",
+      "label": "Vật tự hiện, biến mất hoặc dính nhau",
+      "level": "should",
+      "second": 4.5,
+      "detail": "Con trâu xuất hiện đột ngột ở bên phải, sau cậu bé áo xanh, trong khi khung 4.0 chưa có.",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Ở khoảng 4.0–4.5 giây, thêm con trâu vào khung hình từ đầu hoặc bỏ hẳn đoạn xuất hiện đột ngột đó; nếu giữ con trâu, dùng hiệu ứng mờ dần để nó đi vào khung tự nhiên và không chồng lên cậu bé áo xanh."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 2.0,
+      "detail": "Trẻ em có mặt rõ ở cận cảnh, khuôn mặt nhìn thấy được. Không nhận dạng danh tính. Cần đảm bảo có quyền sử dụng hình ảnh trẻ em.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 52690,
+     "output_tokens": 6216,
+     "usd": 0.00838
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 659.8,
+     "tile_sharpness": 0.461
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -13.8,
+     "clipped_share": 0.00054,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "bong",
+    "ti_le": "9:16",
+    "chu": [
+     "Lớp Bóng Đá Sen Nhỏ",
+     "Khai giảng 10/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "6b1769540cdb",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "ARTIFACT",
+      "label": "Hình bị vỡ, nhoè",
+      "level": "should",
+      "second": 3.5,
+      "detail": "Chân và bàn chân của cậu bé đang sút bóng bị nhoè, hình dạng không rõ ràng.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Ở khoảng giây 3.5, thay hoặc cắt đoạn clip bị nhoè bằng cảnh quay rõ nét hơn của cậu bé đang sút bóng, hoặc giảm tốc độ và tăng độ sắc nét, đồng thời giữ chân và bàn chân trong khung hình ổn định."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.5,
+      "detail": "Có nhiều trẻ em nhìn rõ mặt và cơ thể đang chơi bóng. Không nhận diện danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "note",
+      "second": 2.0,
+      "detail": "Áo trắng của cậu bé có một huy hiệu nhỏ ở ngực, nét không rõ, chưa đủ để xác định là logo của bên khác.",
+      "action": "Dấu hiệu yếu nên không chặn, nhưng nên xem lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 83775,
+     "output_tokens": 6059,
+     "usd": 0.01141
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 320.3,
+     "tile_sharpness": 0.39
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -13.8,
+     "clipped_share": 0.00054,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Dựng lại đúng tỉ lệ khung"
+   ],
+   "sua_loi": [
+    "SPEC_RATIO"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01979
+}

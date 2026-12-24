@@ -1,0 +1,226 @@
+{
+ "id": "m15",
+ "loai": "Haiku viết",
+ "loi": "",
+ "brief": {
+  "brand": "Bún Chả Bà Ngoan",
+  "text": "Chợ đêm có quầy đồ ăn, đông người.",
+  "required_texts": [
+   "Bún Chả Bà Ngoan",
+   "Mở cửa từ 17 giờ"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "tin": "shop oi lam cho minh cai video dang tiktok nhe, quan bun cha ba ngoan o cho dem, mo cua tu 17 gio, nho ghi ten quan voi gio mo cua",
+ "project": {
+  "nen": "cho",
+  "ti_le": "9:16",
+  "chu": [
+   "Bún Chả Ba Ngoan",
+   "Chợ đêm, quầy đồ ăn",
+   "Mở cửa từ 17 giờ"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "cho",
+    "ti_le": "9:16",
+    "chu": [
+     "Bún Chả Ba Ngoan",
+     "Chợ đêm, quầy đồ ăn",
+     "Mở cửa từ 17 giờ"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "380c03de924b",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": 1.0,
+      "detail": "Đọc được “bún chả ba ngoan”, brief yêu cầu “Bún Chả Bà Ngoan”",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Sửa chữ trên màn hình thành \"Bún Chả Bà Ngoan\" đúng dấu, rồi kiểm tra lại toàn bộ tiêu đề, phụ đề và chữ chèn khác trong video."
+     },
+     {
+      "id": "L2",
+      "code": "AUDIO_CLIP",
+      "label": "Vỡ tiếng",
+      "level": "should",
+      "second": null,
+      "detail": "0.6% âm thanh chạm mức tối đa",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Giảm gain hoặc dùng limiter để đỉnh âm thanh xuống dưới mức tối đa, đặc biệt ở đoạn 0.6% đang chạm ngưỡng, rồi xuất lại và nghe kiểm tra."
+     },
+     {
+      "id": "L3",
+      "code": "BRAND_STYLE",
+      "label": "Lệch phong cách thương hiệu",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Video là cảnh chợ đêm mưa với đèn lồng đỏ, phù hợp với bối cảnh chợ đêm, nhưng không thấy logo hay nhận diện riêng của Bún Chả Bà Ngoan ngoài chữ trên màn hình; khó xác định lệch phong cách rõ ràng.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Playbook thương hiệu",
+      "fix": "Thêm logo hoặc yếu tố nhận diện riêng của Bún Chả Bà Ngoan (logo, màu, font) vào khung hình hoặc đoạn kết; nếu brief không yêu cầu thì xác nhận lại với khách hàng trước khi sửa."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 2.5,
+      "detail": "Có nhiều người đi bộ rõ mặt và dáng người trong chợ đêm, ví dụ người cầm ô đen và người mặc áo mưa xanh. Chỉ ghi nhận có người xuất hiện, không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 81906,
+     "output_tokens": 5753,
+     "usd": 0.01106
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 485.0,
+     "tile_sharpness": 0.338
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -9.7,
+     "clipped_share": 0.00557,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "cho",
+    "ti_le": "9:16",
+    "chu": [
+     "Bún Chả Bà Ngoan",
+     "Mở cửa từ 17 giờ"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "26cc3f68acc9",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_CLIP",
+      "label": "Vỡ tiếng",
+      "level": "should",
+      "second": null,
+      "detail": "0.6% âm thanh chạm mức tối đa",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Giảm mức âm lượng chung hoặc giới hạn đỉnh (limiter) để không đoạn nào chạm mức tối đa, đặc biệt ở các đoạn đông người và tiếng rao; sau đó xuất lại và kiểm tra lại đoạn đã chỉnh."
+     },
+     {
+      "id": "L2",
+      "code": "BRAND_STYLE",
+      "label": "Lệch phong cách thương hiệu",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Video cho thấy chợ đêm mưa, đèn lồng đỏ, không có yếu tố ẩm thực Việt rõ ràng ngoài quầy đồ ăn mờ; khó xác nhận đúng phong cách thương hiệu bún chả, nhưng không có dấu hiệu lệch rõ.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Playbook thương hiệu",
+      "fix": "Quay thêm cảnh cận quầy đồ ăn rõ nét, nhìn thấy món bún chả hoặc đồ ăn Việt cụ thể, và thêm logo hoặc màu sắc thương hiệu vào khung hình để video bám đúng phong cách thương hiệu."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 3.5,
+      "detail": "Người đàn ông áo mưa xanh dương nhìn rõ ở cận cảnh. Không xác định danh tính. Chỉ cần kiểm tra quyền sử dụng hình ảnh người thật nếu video gắn với tên, lời chứng thực hoặc mục đích quảng cáo.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 83809,
+     "output_tokens": 5920,
+     "usd": 0.01134
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 361.9,
+     "tile_sharpness": 0.326
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -9.7,
+     "clipped_share": 0.00557,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_DIACRITIC"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.02258
+}

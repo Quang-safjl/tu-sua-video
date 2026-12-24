@@ -1,0 +1,15 @@
+.env
+data/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Video nang, ban nhe da co trong docs/
+bo_thu/goc/
+bo_thu/video/
+tu_sua/giong/
+tu_sua/cham/
+tu_sua/ket_qua/
+tu_sua/ket_qua_2/**/*.mp4
+tu_sua/ket_qua_3/**/*.mp4

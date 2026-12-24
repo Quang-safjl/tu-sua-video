@@ -1,0 +1,138 @@
+{
+ "id": "m02",
+ "loai": "đúng sẵn",
+ "loi": "",
+ "brief": {
+  "brand": "Chợ Đêm Phố Cổ",
+  "text": "Chợ đêm lúc trời mưa, đèn lồng, quầy đồ ăn bốc khói, đông người.",
+  "required_texts": [
+   "Chợ Đêm Phố Cổ",
+   "Mở cửa từ 18 giờ"
+  ],
+  "voice_lines": [
+   "Chợ đêm phố cổ, mở cửa từ mười tám giờ."
+  ],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "cho",
+  "ti_le": "16:9",
+  "chu": [
+   "Chợ Đêm Phố Cổ",
+   "Mở cửa từ 18 giờ"
+  ],
+  "giong": "Chợ đêm phố cổ, mở cửa từ mười tám giờ.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Lớp chữ, khung và tiếng đã đúng brief, nghi bộ chấm báo nhầm"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "cho",
+    "ti_le": "16:9",
+    "chu": [
+     "Chợ Đêm Phố Cổ",
+     "Mở cửa từ 18 giờ"
+    ],
+    "giong": "Chợ đêm phố cổ, mở cửa từ mười tám giờ.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "a0332f2ed220",
+    "status": "HUMAN_REVIEW",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "VOICE_WRONG",
+      "label": "Lời đọc khác kịch bản",
+      "level": "must",
+      "second": 0.0,
+      "detail": "Có thể đọc sai số. Nghe được “trợ đến phố cổ mở cửa từ mười h”, kịch bản là “Chợ đêm phố cổ, mở cửa từ mười tám giờ.”",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Tạo giọng đọc",
+      "fix": "Thu lại phần lồng tiếng để đọc đúng kịch bản \"Chợ đêm phố cổ, mở cửa từ mười tám giờ\", hoặc ghi phụ đề khớp với kịch bản. Nếu dùng lại giọng cũ thì ghép đoạn đọc mới vào đúng vị trí."
+     },
+     {
+      "id": "L2",
+      "code": "TEXT_UNREADABLE",
+      "label": "Chữ khó đọc",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Dòng “Biển hiệu tiếng Trung (không đọc rõ)” khó đọc",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Bố cục",
+      "fix": "Quay lại cảnh biển hiệu tiếng Trung với góc máy gần hơn hoặc ánh sáng rõ hơn, hoặc thêm phụ đề ngắn nói nội dung biển hiệu. Nếu không cần thiết cho câu chuyện thì cắt bớt cảnh này."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 1.0,
+      "detail": "Có người đi bộ phía trước, khuôn mặt nhìn rõ ở khung này. Không xác định danh tính; chỉ ghi nhận có người xuất hiện, cần xin quyền sử dụng hình ảnh nếu họ không phải diễn viên hoặc nhân viên của bạn.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     },
+     {
+      "id": "R2",
+      "kind": "music",
+      "label": "Chưa tra được nhạc",
+      "status": "note",
+      "second": 0.0,
+      "detail": "câu trả lời không đúng khuôn",
+      "action": "Tự kiểm tra nguồn nhạc, hoặc chấm lại video.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 11,
+     "input_tokens": 91690,
+     "output_tokens": 9109,
+     "usd": 0.01372
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 465.5,
+     "tile_sharpness": 0.433
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -22.4,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "trợ đến phố cổ mở cửa từ 10h."
+     }
+    ]
+   }
+  }
+ ],
+ "usd": 0.01372
+}

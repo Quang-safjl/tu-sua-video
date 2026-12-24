@@ -1,0 +1,122 @@
+[
+ {
+  "id": "v01",
+  "mau": "thieu chu 2",
+  "nguon": "xe",
+  "loi_cai": "thieu ten quan"
+ },
+ {
+  "id": "v02",
+  "mau": "vo tieng",
+  "nguon": "xe",
+  "loi_cai": "tieng vo"
+ },
+ {
+  "id": "v03",
+  "mau": "thieu chu 1",
+  "nguon": "lop",
+  "loi_cai": "thieu cau thu hai"
+ },
+ {
+  "id": "v04",
+  "mau": "dung lop",
+  "nguon": "lop",
+  "loi_cai": "khong"
+ },
+ {
+  "id": "v05",
+  "mau": "goc meo",
+  "nguon": "meo",
+  "loi_cai": "goc"
+ },
+ {
+  "id": "v06",
+  "mau": "sai dau 1",
+  "nguon": "hat",
+  "loi_cai": "sai dau ten quan: Đồng"
+ },
+ {
+  "id": "v07",
+  "mau": "goc cho",
+  "nguon": "cho",
+  "loi_cai": "goc"
+ },
+ {
+  "id": "v08",
+  "mau": "sai gia",
+  "nguon": "cho",
+  "loi_cai": "giong doc 39 nghin, brief 29 nghin"
+ },
+ {
+  "id": "v09",
+  "mau": "dung hat",
+  "nguon": "hat",
+  "loi_cai": "khong"
+ },
+ {
+  "id": "v10",
+  "mau": "sai dau 2",
+  "nguon": "xe",
+  "loi_cai": "sai dau: trường"
+ },
+ {
+  "id": "v11",
+  "mau": "logo la 1",
+  "nguon": "hat",
+  "loi_cai": "logo hang khac tu bia: MOKA RIVER"
+ },
+ {
+  "id": "v12",
+  "mau": "sai ti le",
+  "nguon": "xe",
+  "loi_cai": "brief doc 9:16 nhung video ngang"
+ },
+ {
+  "id": "v13",
+  "mau": "goc hat",
+  "nguon": "hat",
+  "loi_cai": "goc"
+ },
+ {
+  "id": "v14",
+  "mau": "goc ca phe",
+  "nguon": "cpda",
+  "loi_cai": "goc"
+ },
+ {
+  "id": "v15",
+  "mau": "goc bong",
+  "nguon": "bong",
+  "loi_cai": "goc"
+ },
+ {
+  "id": "v16",
+  "mau": "goc lop",
+  "nguon": "lop",
+  "loi_cai": "goc"
+ },
+ {
+  "id": "v17",
+  "mau": "dung xe",
+  "nguon": "xe",
+  "loi_cai": "khong"
+ },
+ {
+  "id": "v18",
+  "mau": "mo",
+  "nguon": "lop",
+  "loi_cai": "hinh mo"
+ },
+ {
+  "id": "v19",
+  "mau": "goc xe",
+  "nguon": "xe",
+  "loi_cai": "goc"
+ },
+ {
+  "id": "v20",
+  "mau": "logo la 2",
+  "nguon": "xe",
+  "loi_cai": "logo hang khac tu bia: NAM PHONG"
+ }
+]

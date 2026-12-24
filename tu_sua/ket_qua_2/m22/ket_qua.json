@@ -1,0 +1,174 @@
+{
+ "id": "m22",
+ "loai": "cài lỗi",
+ "loi": "sai dấu",
+ "brief": {
+  "brand": "Xe Điện Sông Hồng",
+  "text": "Người đi xe điện màu xanh qua cầu lúc bình minh.",
+  "required_texts": [
+   "Xe Điện Sông Hồng",
+   "Lái thử miễn phí 5/1"
+  ],
+  "voice_lines": [],
+  "ratio": "9:16",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "xe",
+  "ti_le": "9:16",
+  "chu": [
+   "Xe Điện Sông Hổng",
+   "Lái thử miễn phí 5/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "xe",
+    "ti_le": "9:16",
+    "chu": [
+     "Xe Điện Sông Hổng",
+     "Lái thử miễn phí 5/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "051308ae3401",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": 0.5,
+      "detail": "Đọc được “xe điện sông hổng”, brief yêu cầu “Xe Điện Sông Hồng”",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Sửa dòng chữ trên màn hình thành \"Xe Điện Sông Hồng\", đúng dấu ở \"Điện\" và \"Hồng\" (chữ ồ), viết hoa chữ cái đầu mỗi từ như brief, rồi xem lại toàn bộ đoạn chữ để chắc không còn lỗi dấu nào khác."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 1.0,
+      "detail": "Có người thật xuất hiện rõ, khuôn mặt nhìn thấy được, lái xe đạp điện ở giây 0.0-3.5. Dấu hiệu cần kiểm tra là quyền sử dụng hình ảnh hoặc sự đồng ý của người này.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 50362,
+     "output_tokens": 4647,
+     "usd": 0.00736
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 371.3,
+     "tile_sharpness": 0.308
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.6,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "xe",
+    "ti_le": "9:16",
+    "chu": [
+     "Xe Điện Sông Hồng",
+     "Lái thử miễn phí 5/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "5298655e4262",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.0,
+      "detail": "Có người lái xe đạp điện nhìn rõ xuyên suốt video. Không xác định danh tính. Cần có giấy phép sử dụng hình ảnh nếu đây là người thật hoặc diễn viên.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 51820,
+     "output_tokens": 4610,
+     "usd": 0.00749
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 1280,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 371.5,
+     "tile_sharpness": 0.308
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.6,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_DIACRITIC"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01485
+}

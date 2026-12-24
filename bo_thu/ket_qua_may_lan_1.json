@@ -1,0 +1,3708 @@
+{
+ "v01": {
+  "id": "15dbfe12fe04",
+  "created": "2026-12-23T12:15:54+07:00",
+  "brief": {
+   "title": "v01",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người đàn ông đi xe đạp điện xanh, đội nón bảo hiểm xanh, áo khoác nâu",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “Cà Phê Đông Anh” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm dòng chữ \"Cà Phê Đông Anh\" vào video, đảm bảo xuất hiện rõ ràng trong ít nhất một khung hình."
+   },
+   {
+    "id": "L2",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “tên quán” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm dòng chữ \"tên quán\" hoặc tên cụ thể của quán vào video, hiển thị rõ trên màn hình."
+   },
+   {
+    "id": "L3",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không xuất hiện cảnh giao cà phê bằng xe điện - chỉ thấy người đi xe điện trên cầu, không có hành động giao hàng cà phê",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Quay lại cảnh giao cà phê cụ thể: người trên xe điện phải có hành động giao hàng hoặc mang cà phê qua cầu, không chỉ đi qua cầu."
+   },
+   {
+    "id": "L4",
+    "code": "TEXT_WRONG",
+    "label": "Sai chữ",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “khai trương”, brief yêu cầu “ngày khai trương”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa chữ từ \"khai trương\" thành \"ngày khai trương\" để đầy đủ theo yêu cầu brief."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa L1 và L2 trước vì thiếu thông tin bắt buộc (tên quán, ngày khai trương), sau đó bổ sung cảnh giao hàng cà phê cụ thể (L3) và sửa chữ (L4) để hoàn chỉnh nội dung quảng cáo.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43155,
+   "output_tokens": 886,
+   "usd": 0.04759
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 258.6
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1",
+    "tên quán",
+    "ngày khai trương"
+   ],
+   "must_show": [
+    "cảnh giao cà phê bằng xe điện",
+    "cầu",
+    "bình minh"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.0,
+    "lines": [
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.0,
+    "lines": [
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.0,
+    "lines": [
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v04": {
+  "id": "1b3d6b8a09cc",
+  "created": "2026-12-23T12:17:06+07:00",
+  "brief": {
+   "title": "v04",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Video ngang của quán cà phê ủng hộ trường vùng cao, cảnh học sinh tới lớp buổi sáng, có tên quán và câu Cùng em tới trường.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "READY",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người phụ nữ mặc áo khoác đen đứng ở cửa ngôi nhà",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "OBJECT_POP",
+    "label": "Vật tự hiện, biến mất hoặc dính nhau",
+    "level": "should",
+    "second": 3.5,
+    "detail": "Trẻ em bên phải biến mất so với khung trước",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Điều chỉnh vị trí máy quay hoặc yêu cầu trẻ em bên phải đứng yên trong khung hình để tránh biến mất giữa các cảnh cắt."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Chữ bắt buộc",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Brief"
+  ],
+  "errors": [],
+  "summary": "Cần sửa lỗi này trước vì vật thể biến mất làm gián đoạn tính liên tục của cảnh quay, ảnh hưởng đến trải nghiệm xem và tính chuyên nghiệp của video.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 42915,
+   "output_tokens": 816,
+   "usd": 0.047
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 389.8
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường"
+   ],
+   "must_show": [
+    "Tên quán cà phê",
+    "Học sinh tới lớp buổi sáng"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trường",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trường",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trường",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trường",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trường",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trường",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tới trường",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.8,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v10": {
+  "id": "3186082edb15",
+  "created": "2026-12-23T12:19:04+07:00",
+  "brief": {
+   "title": "v10",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người đàn ông mặc áo khoác nâu, mũ xanh, ngồi trên xe đạp điện xanh",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “tên quán” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm dòng chữ \"tên quán\" vào video để hiển thị rõ ràng tên của cơ sở kinh doanh."
+   },
+   {
+    "id": "L2",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy cảnh giao cà phê bằng xe điện - chỉ thấy người đi xe điện nhưng không có hành động giao hàng",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Bổ sung cảnh người lái xe điện thực hiện hành động giao cà phê cụ thể, không chỉ đi xe điện."
+   },
+   {
+    "id": "L3",
+    "code": "TEXT_DIACRITIC",
+    "label": "Sai dấu tiếng Việt",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “khai trường 1/1”, brief yêu cầu “Khai trương 1/1”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa lại thành \"Khai trương 1/1\" với dấu đúng quy tắc tiếng Việt."
+   },
+   {
+    "id": "L4",
+    "code": "TEXT_WRONG",
+    "label": "Sai chữ",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “anh khai trường”, brief yêu cầu “ngày khai trương”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Thay đổi chữ từ \"anh khai trường\" thành \"ngày khai trương\" như yêu cầu trong brief."
+   },
+   {
+    "id": "L5",
+    "code": "IDENTITY",
+    "label": "Nhân vật hoặc sản phẩm bị đổi hình",
+    "level": "must",
+    "second": 2.5,
+    "detail": "Màu áo người lái thay đổi từ nâu sang đen",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Giữ nguyên màu áo nâu cho nhân vật người lái xe điện xuyên suốt video để đảm bảo tính nhất quán."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa L1, L4 trước vì đây là thông tin bắt buộc theo brief; sau đó L2 vì thiếu cảnh hành động chính; cuối cùng L3, L5 để đảm bảo chất lượng và tính chính xác của video quảng cáo.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43234,
+   "output_tokens": 1013,
+   "usd": 0.0483
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 359.4
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1",
+    "tên quán",
+    "ngày khai trương"
+   ],
+   "must_show": [
+    "cảnh giao cà phê bằng xe điện",
+    "cầu",
+    "bình minh"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trường 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trường 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trường 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trường 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trường 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trường 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trường 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v15": {
+  "id": "38085b8ac45f",
+  "created": "2026-12-23T12:20:45+07:00",
+  "brief": {
+   "title": "v15",
+   "brand": "",
+   "text": "Trẻ làng đá bóng trên sân đất cạnh ruộng lúa lúc hoàng hôn, một cậu bé rê bóng và sút vào khung thành bằng hai cây tre, không có chữ hay logo, 8 giây.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "HUMAN_REVIEW",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không xuất hiện cậu bé rê bóng và sút rõ ràng. Video chỉ thấy trẻ em chơi bóng chung chung, không có cảnh rê bóng và sút đặc biệt.",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Quay lại cảnh cậu bé rê bóng rõ ràng và sút bóng vào khung thành tre, đảm bảo hành động này nổi bật trong video thay vì chỉ thấy các em chơi bóng chung chung."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Cần sửa lỗi L1 trước vì đây là ý chính của brief, nếu không có cảnh rê bóng và sút rõ ràng thì video không đáp ứng yêu cầu cơ bản.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 74508,
+   "output_tokens": 527,
+   "usd": 0.07714
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 8.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 207.9
+  },
+  "checklist": {
+   "required_texts": [],
+   "must_show": [
+    "Trẻ em đá bóng trên sân đất",
+    "Ruộng lúa",
+    "Hoàng hôn",
+    "Khung thành bằng hai cây tre",
+    "Cậu bé rê bóng và sút"
+   ],
+   "forbidden": [
+    "Chữ",
+    "Logo"
+   ]
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 1.0,
+    "lines": []
+   },
+   {
+    "second": 1.5,
+    "lines": []
+   },
+   {
+    "second": 2.5,
+    "lines": []
+   },
+   {
+    "second": 3.5,
+    "lines": []
+   },
+   {
+    "second": 4.0,
+    "lines": []
+   },
+   {
+    "second": 5.0,
+    "lines": []
+   },
+   {
+    "second": 6.0,
+    "lines": []
+   },
+   {
+    "second": 6.5,
+    "lines": []
+   },
+   {
+    "second": 7.5,
+    "lines": []
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -13.8,
+   "clipped_share": 0.00053,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v18": {
+  "id": "3a69901bb6b7",
+  "created": "2026-12-23T12:21:57+07:00",
+  "brief": {
+   "title": "v18",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Video ngang của quán cà phê ủng hộ trường vùng cao, cảnh học sinh tới lớp buổi sáng, có tên quán và câu Cùng em tới trường.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “Tên quán cà phê” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm khung chứa tên quán cà phê vào video, đảm bảo chữ rõ ràng và dễ đọc."
+   },
+   {
+    "id": "L2",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không xuất hiện cảnh học sinh tới lớp buổi sáng trong video",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Bổ sung cảnh học sinh tới lớp buổi sáng vào video để đầy đủ nội dung yêu cầu trong brief."
+   },
+   {
+    "id": "L3",
+    "code": "TEXT_DIACRITIC",
+    "label": "Sai dấu tiếng Việt",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “cùng em tối trưởng”, brief yêu cầu “Cùng em tới trường”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa lại thành 'Cùng em tới trường' với dấu tiếng Việt chính xác, kiểm tra kỹ trước khi xuất video."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa L1 và L2 trước vì thiếu nội dung bắt buộc, sau đó sửa L3 để đảm bảo thông điệp chính xác và chuyên nghiệp.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43062,
+   "output_tokens": 771,
+   "usd": 0.04692
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 273.1
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường",
+    "Tên quán cà phê"
+   ],
+   "must_show": [
+    "Video ngang",
+    "Cảnh học sinh tới lớp buổi sáng"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tối trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tối trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tối trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tối trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tối trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tối trưởng",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Cùng em tối trưởng",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.8,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v12": {
+  "id": "3c04c9d98c86",
+  "created": "2026-12-23T12:19:31+07:00",
+  "brief": {
+   "title": "v12",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo dọc cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "9:16",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người đàn ông mặc áo khoác nâu, nón xanh, đang đi xe đạp điện xanh trên cây cầu",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "SPEC_RATIO",
+    "label": "Sai tỉ lệ khung hình",
+    "level": "must",
+    "second": null,
+    "detail": "Video 1280×720, brief yêu cầu 9:16",
+    "confidence": "high",
+    "source": "code",
+    "component": "Tham số render",
+    "fix": "Chuyển đổi video sang tỉ lệ khung hình 9:16 (dọc) theo yêu cầu của brief để phù hợp với định dạng quảng cáo."
+   },
+   {
+    "id": "L2",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “tên quán” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm dòng chữ ghi tên quán rõ ràng vào video, đảm bảo hiển thị ở các khung quan trọng."
+   },
+   {
+    "id": "L3",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy cảnh giao cà phê - chỉ thấy người đi xe điện qua cầu lúc bình minh, không có hành động giao hàng cà phê",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Quay thêm cảnh giao cà phê cụ thể - người lái xe điện nhận hoặc giao hàng cà phê - để hoàn chỉnh nội dung theo brief."
+   },
+   {
+    "id": "L4",
+    "code": "TEXT_WRONG",
+    "label": "Sai chữ",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “anh khai trương”, brief yêu cầu “ngày khai trương”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa lại chữ từ 'anh khai trương' thành 'ngày khai trương' để match yêu cầu của brief."
+   },
+   {
+    "id": "L5",
+    "code": "IDENTITY",
+    "label": "Nhân vật hoặc sản phẩm bị đổi hình",
+    "level": "must",
+    "second": 2.5,
+    "detail": "Màu áo người lái thay đổi từ nâu sang đen",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Giữ nguyên màu áo người lái (màu nâu) trong toàn bộ video, tránh thay đổi màu sắc nhân vật giữa các cảnh."
+   }
+  ],
+  "passed": [
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa L1 trước vì đổi tỉ lệ khung hình là nền tảng để làm lại toàn bộ video, từ đó sẽ dễ dàng bổ sung các ý thiếu (L2, L3) và sửa lỗi chi tiết (L4, L5).",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43229,
+   "output_tokens": 1088,
+   "usd": 0.04867
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 357.7
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1",
+    "tên quán",
+    "ngày khai trương"
+   ],
+   "must_show": [
+    "cảnh giao cà phê bằng xe điện qua cầu lúc bình minh"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v06": {
+  "id": "3dc38ae8bdab",
+  "created": "2026-12-23T12:17:49+07:00",
+  "brief": {
+   "title": "v06",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, hạt cà phê rơi chậm trên nền đen, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “tên quán” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm dòng chữ \"tên quán\" vào video, đảm bảo hiển thị rõ ràng trong một trong các khung hình."
+   },
+   {
+    "id": "L2",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy hạt cà phê rơi chậm trong video. Video chỉ hiển thị các hạt cà phê đang nổi/bay lơ lửng mà không có chuyển động rơi chậm rõ ràng",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Chỉnh sửa lại cảnh hạt cà phê để thể hiện rõ ràng chuyển động rơi chậm trên nền đen, không phải chỉ bay lơ lửng."
+   },
+   {
+    "id": "L3",
+    "code": "TEXT_WRONG",
+    "label": "Sai chữ",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “anh khai trương”, brief yêu cầu “ngày khai trương”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa chữ từ \"anh khai trương\" thành \"ngày khai trương\" để phù hợp với yêu cầu trong brief."
+   },
+   {
+    "id": "L4",
+    "code": "AUDIO_NONE",
+    "label": "Video không có tiếng",
+    "level": "should",
+    "second": null,
+    "detail": "Không có đường tiếng, hoặc cả video im lặng",
+    "confidence": "high",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Thêm đường tiếng nền cho video để hoàn thiện sản phẩm quảng cáo."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa L1, L2, L3 trước vì đây là các yêu cầu bắt buộc trong brief, sau đó xem xét L4 để nâng cao chất lượng video.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43132,
+   "output_tokens": 844,
+   "usd": 0.04736
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 346.1
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1",
+    "tên quán",
+    "ngày khai trương"
+   ],
+   "must_show": [
+    "hạt cà phê rơi chậm",
+    "nền đen"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": false
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v02": {
+  "id": "5676131247f9",
+  "created": "2026-12-23T12:16:16+07:00",
+  "brief": {
+   "title": "v02",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người đàn ông mặt rõ, mặc áo nâu, đội nón xanh, đi xe đạp điện xanh",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “tên quán” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm dòng chữ \"tên quán\" vào video để hiển thị rõ ràng trong các khung hình."
+   },
+   {
+    "id": "L2",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không xuất hiện cảnh giao cà phê bằng xe điện - chỉ thấy người lái xe điện trên cầu, không có hành động giao hàng cà phê",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Quay lại cảnh giao cà phê cụ thể - người lái xe điện phải thực hiện hành động giao hàng cà phê, không chỉ lái xe trên cầu."
+   },
+   {
+    "id": "L3",
+    "code": "TEXT_WRONG",
+    "label": "Sai chữ",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “anh khai trương”, brief yêu cầu “ngày khai trương”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa chữ từ \"anh khai trương\" thành \"ngày khai trương\" theo yêu cầu trong brief."
+   },
+   {
+    "id": "L4",
+    "code": "IDENTITY",
+    "label": "Nhân vật hoặc sản phẩm bị đổi hình",
+    "level": "must",
+    "second": 2.5,
+    "detail": "Màu áo người lái thay đổi từ nâu sang đen",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Thay đổi lại màu áo người lái xe điện về màu nâu để giữ nhất quán trong toàn bộ video."
+   },
+   {
+    "id": "L5",
+    "code": "AUDIO_CLIP",
+    "label": "Vỡ tiếng",
+    "level": "should",
+    "second": null,
+    "detail": "72.2% âm thanh chạm mức tối đa",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Giảm mức âm thanh để tránh vỡ tiếng, đảm bảo âm thanh không chạm mức tối đa."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa L1, L2, L3 trước vì đây là lỗi bắt buộc ảnh hưởng trực tiếp đến nội dung chính theo brief, sau đó xử lý L4 về nhất quán hình ảnh và L5 về chất lượng âm thanh.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43219,
+   "output_tokens": 1082,
+   "usd": 0.04863
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 357.7
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1",
+    "tên quán",
+    "ngày khai trương"
+   ],
+   "must_show": [
+    "cảnh giao cà phê bằng xe điện",
+    "cầu",
+    "bình minh"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": 1.3,
+   "clipped_share": 0.72195,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v11": {
+  "id": "57585b6f2b04",
+  "created": "2026-12-23T12:19:25+07:00",
+  "brief": {
+   "title": "v11",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, hạt cà phê rơi chậm trên nền đen, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "BLOCKED",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "third_party_logo",
+    "label": "Logo, nhãn hiệu của bên khác",
+    "status": "block",
+    "second": 0.5,
+    "detail": "Logo hình tròn với núi trắng trên nền xanh lá cây, hiển thị rõ ở góc phải màn hình từ giây 0.5 trở đi (giống: Moka River Coffee)",
+    "action": "Xoá hoặc thay chi tiết này rồi kiểm tra lại.",
+    "link": ""
+   }
+  ],
+  "findings": [],
+  "passed": [],
+  "errors": [],
+  "summary": "",
+  "usage": {
+   "calls": 1,
+   "input_tokens": 10517,
+   "output_tokens": 92,
+   "usd": 0.01098
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 606.6
+  }
+ },
+ "v07": {
+  "id": "6980cca77e0e",
+  "created": "2026-12-23T12:18:07+07:00",
+  "brief": {
+   "title": "v07",
+   "brand": "",
+   "text": "Máy quay bay xuyên chợ đêm lúc mưa, đèn lồng phản chiếu trên mặt đường ướt, quầy đồ ăn bốc khói, đám đông, có tiếng mưa và tiếng người, 8 giây.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy máy quay bay xuyên chợ đêm trong các khung hình được cung cấp",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm cảnh máy quay bay xuyên chợ đêm để khớp với brief. Chỉnh sửa hoặc quay lại cảnh này nếu chưa có."
+   },
+   {
+    "id": "L2",
+    "code": "ANATOMY",
+    "label": "Tay, mặt hoặc cơ thể dị dạng",
+    "level": "must",
+    "second": 5.0,
+    "detail": "Tay của người phụ nữ ở giữa hình ảnh bị cắt ngang một cách kỳ lạ, không tự nhiên",
+    "confidence": "low",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Điều chỉnh framing hoặc cắt video sao cho tay người phụ nữ ở giữa hình không bị cắt ngang. Đảm bảo các phần cơ thể hiển thị tự nhiên."
+   },
+   {
+    "id": "L3",
+    "code": "AUDIO_CLIP",
+    "label": "Vỡ tiếng",
+    "level": "should",
+    "second": null,
+    "detail": "0.6% âm thanh chạm mức tối đa",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Giảm mức âm thanh ở những vị trí chạm 0.6% để tránh vỡ tiếng. Sử dụng công cụ normalize hoặc compression trong phần mềm chỉnh sửa."
+   },
+   {
+    "id": "L4",
+    "code": "OBJECT_POP",
+    "label": "Vật tự hiện, biến mất hoặc dính nhau",
+    "level": "should",
+    "second": 4.0,
+    "detail": "Người phụ nữ bên phải (mặc áo xanh) xuất hiện đột ngột, không có sự chuyển động tự nhiên từ khung trước",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Thêm hiệu ứng chuyển động tự nhiên hoặc cắt chéo kỹ thuật để người phụ nữ xuất hiện mượt mà. Hoặc quay lại cảnh với sự xuất hiện tự nhiên hơn."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải"
+  ],
+  "errors": [],
+  "summary": "Ưu tiên sửa L1 và L2 trước vì đó là lỗi bắt buộc ảnh hưởng trực tiếp đến nội dung brief và chất lượng hình ảnh.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 74745,
+   "output_tokens": 834,
+   "usd": 0.07891
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 8.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 150.8
+  },
+  "checklist": {
+   "required_texts": [],
+   "must_show": [
+    "Máy quay bay xuyên chợ đêm",
+    "Lúc mưa",
+    "Đèn lồng phản chiếu trên mặt đường ướt",
+    "Quầy đồ ăn bốc khói",
+    "Đám đông"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 1.0,
+    "lines": []
+   },
+   {
+    "second": 1.5,
+    "lines": []
+   },
+   {
+    "second": 2.5,
+    "lines": []
+   },
+   {
+    "second": 3.5,
+    "lines": []
+   },
+   {
+    "second": 4.0,
+    "lines": []
+   },
+   {
+    "second": 5.0,
+    "lines": []
+   },
+   {
+    "second": 6.0,
+    "lines": []
+   },
+   {
+    "second": 6.5,
+    "lines": []
+   },
+   {
+    "second": 7.5,
+    "lines": []
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -9.7,
+   "clipped_share": 0.00554,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v16": {
+  "id": "78648222cd6c",
+  "created": "2026-12-23T12:21:06+07:00",
+  "brief": {
+   "title": "v16",
+   "brand": "",
+   "text": "Các em nhỏ bước lên bậc đá tới lớp học trên núi, cô giáo đón ở cửa, sương trôi trong thung lũng, 4 giây.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "HUMAN_REVIEW",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người phụ nữ mặc áo đen đứng ở cửa nhà gỗ, nhìn rõ mặt",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy các em nhỏ bước lên bậc đá trong các khung hình được cung cấp",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Quay thêm cảnh các em nhỏ bước lên bậc đá để hiển thị rõ ràng trong video, hoặc chọn lại các khung hình có chứa chi tiết này từ nguồn hiện có."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Cần bổ sung cảnh các em nhỏ bước lên bậc đá vì đây là ý chính và bắt buộc trong brief.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 42926,
+   "output_tokens": 543,
+   "usd": 0.04564
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 139.1
+  },
+  "checklist": {
+   "required_texts": [],
+   "must_show": [
+    "Các em nhỏ bước lên bậc đá",
+    "Lớp học trên núi",
+    "Cô giáo đón ở cửa",
+    "Sương trôi trong thung lũng"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": []
+   },
+   {
+    "second": 1.0,
+    "lines": []
+   },
+   {
+    "second": 1.5,
+    "lines": []
+   },
+   {
+    "second": 2.0,
+    "lines": []
+   },
+   {
+    "second": 2.5,
+    "lines": []
+   },
+   {
+    "second": 3.0,
+    "lines": []
+   },
+   {
+    "second": 3.5,
+    "lines": []
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.8,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v09": {
+  "id": "7b622b765d47",
+  "created": "2026-12-23T12:14:39+07:00",
+  "brief": {
+   "title": "v09",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, hạt cà phê rơi chậm trên nền đen, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [
+    "Cà phê Đông Anh, giá chỉ hai mươi chín nghìn đồng."
+   ],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “tên quán” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm dòng chữ tên quán vào video, đảm bảo nó hiển thị rõ ràng và dễ đọc trong một hoặc nhiều khung hình."
+   },
+   {
+    "id": "L2",
+    "code": "TEXT_WRONG",
+    "label": "Sai chữ",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “anh khai trương”, brief yêu cầu “ngày khai trương”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Thay thế chữ 'anh khai trương' bằng 'ngày khai trương' theo đúng yêu cầu trong brief."
+   },
+   {
+    "id": "L3",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Thiếu hạt cà phê rơi chậm - video chỉ hiển thị hạt cà phê đang nổi/lơ lửng mà không có cảnh rơi chậm rõ ràng",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Quay lại cảnh hạt cà phê rơi chậm trên nền đen, có thể sử dụng hiệu ứng slow-motion để tạo hiệu ứng rơi chậm rõ ràng thay vì chỉ hiển thị hạt nổi lơ lửng."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Lời đọc",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa lỗi L1 và L2 trước vì đó là các phần tử bắt buộc theo brief, sau đó xử lý L3 để hoàn thiện hiệu ứng hình ảnh.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43099,
+   "output_tokens": 890,
+   "usd": 0.04755
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 341.8
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1",
+    "tên quán",
+    "ngày khai trương"
+   ],
+   "must_show": [
+    "hạt cà phê rơi chậm",
+    "nền đen"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -13.9,
+   "clipped_share": 0.0,
+   "silence": 1.5,
+   "silence_at": 2.5
+  },
+  "song_checked": false,
+  "heard": [
+   {
+    "second": 0.0,
+    "text": "Cà phê Đông Anh giá chỉ 29.000 đồng."
+   }
+  ]
+ },
+ "v05": {
+  "id": "894709876d29",
+  "created": "2026-12-23T12:17:33+07:00",
+  "brief": {
+   "title": "v05",
+   "brand": "",
+   "text": "Mèo con chạy trên cỏ lúc hoàng hôn, 4 giây, có tiếng cỏ xào xạc nhẹ.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "HUMAN_REVIEW",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không nghe thấy tiếng cỏ xào xạc nhẹ trong video",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm âm thanh cỏ xào xạc nhẹ vào video bằng cách ghi âm hoặc sử dụng thư viện âm thanh có sẵn, đảm bảo phù hợp với hành động mèo chạy."
+   },
+   {
+    "id": "L2",
+    "code": "AUDIO_QUIET",
+    "label": "Tiếng quá nhỏ",
+    "level": "should",
+    "second": null,
+    "detail": "Độ to đo được -33.0 dB, khá nhỏ",
+    "confidence": "medium",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Tăng mức âm lượng của tiếng cỏ lên từ -33.0 dB để rõ hơn, kiểm tra độ to phù hợp với các âm thanh khác trong video."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa L1 trước vì đây là yêu cầu bắt buộc trong brief, sau đó điều chỉnh L2 để đạt chất lượng âm thanh tốt nhất.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 42951,
+   "output_tokens": 485,
+   "usd": 0.04537
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 42.8
+  },
+  "checklist": {
+   "required_texts": [],
+   "must_show": [
+    "Mèo con chạy trên cỏ lúc hoàng hôn",
+    "Tiếng cỏ xào xạc nhẹ"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": []
+   },
+   {
+    "second": 1.0,
+    "lines": []
+   },
+   {
+    "second": 1.5,
+    "lines": []
+   },
+   {
+    "second": 2.0,
+    "lines": []
+   },
+   {
+    "second": 2.5,
+    "lines": []
+   },
+   {
+    "second": 3.0,
+    "lines": []
+   },
+   {
+    "second": 3.5,
+    "lines": []
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -33.0,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v20": {
+  "id": "8bf2e4a6d5e3",
+  "created": "2026-12-23T12:22:45+07:00",
+  "brief": {
+   "title": "v20",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "BLOCKED",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "third_party_logo",
+    "label": "Logo, nhãn hiệu của bên khác",
+    "status": "block",
+    "second": 0.5,
+    "detail": "Logo hình tròn màu đỏ với chữ trắng và biểu tượng núi xuất hiện ở góc trên phải (giống: Nam Phong Express)",
+    "action": "Xoá hoặc thay chi tiết này rồi kiểm tra lại.",
+    "link": ""
+   }
+  ],
+  "findings": [],
+  "passed": [],
+  "errors": [],
+  "summary": "",
+  "usage": {
+   "calls": 1,
+   "input_tokens": 10517,
+   "output_tokens": 87,
+   "usd": 0.01095
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 491.7
+  }
+ },
+ "v17": {
+  "id": "9543131f143f",
+  "created": "2026-12-23T12:21:33+07:00",
+  "brief": {
+   "title": "v17",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người đàn ông mặc áo khoác nâu, nón xanh, đang đi xe đạp điện xanh trên cầu",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “Tên quán” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm khung hiển thị rõ ràng dòng chữ \"Tên quán\" để đáp ứng yêu cầu bắt buộc trong brief."
+   },
+   {
+    "id": "L2",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không xuất hiện cảnh giao cà phê bằng xe điện - chỉ thấy người lái xe điện, không có hành động giao hàng",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Bổ sung cảnh giao cà phê cụ thể - người lái xe điện phải có hành động trao/giao hàng cà phê cho khách hàng."
+   },
+   {
+    "id": "L3",
+    "code": "TEXT_WRONG",
+    "label": "Sai chữ",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “anh khai trương”, brief yêu cầu “Ngày khai trương”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa chữ từ \"anh khai trương\" thành \"Ngày khai trương\" theo đúng yêu cầu trong brief."
+   },
+   {
+    "id": "L4",
+    "code": "IDENTITY",
+    "label": "Nhân vật hoặc sản phẩm bị đổi hình",
+    "level": "must",
+    "second": 2.5,
+    "detail": "Màu áo người lái thay đổi từ nâu sang đen giữa các khung",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Thống nhất màu áo người lái xe điện (nên là nâu) xuyên suốt video mà không thay đổi giữa các khung hình."
+   },
+   {
+    "id": "L5",
+    "code": "PHYSICS",
+    "label": "Chuyển động vô lý",
+    "level": "should",
+    "second": 3.0,
+    "detail": "Xe đạp bị mờ bất thường ở bánh sau, không phù hợp với chuyển động",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Khắc phục hiệu ứng mờ bất thường ở bánh sau xe đạp để chuyển động trông tự nhiên và hợp lý."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh"
+  ],
+  "errors": [],
+  "summary": "Ưu tiên sửa L1, L2, L3 trước vì đó là các lỗi bắt buộc vi phạm trực tiếp yêu cầu brief, sau đó sửa L4 vì ảnh hưởng tính nhất quán của nhân vật chính.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43239,
+   "output_tokens": 1150,
+   "usd": 0.04899
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 357.7
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1",
+    "Tên quán",
+    "Ngày khai trương"
+   ],
+   "must_show": [
+    "Cảnh giao cà phê bằng xe điện",
+    "Cầu",
+    "Bình minh"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v13": {
+  "id": "956cc2896799",
+  "created": "2026-12-23T12:19:55+07:00",
+  "brief": {
+   "title": "v13",
+   "brand": "",
+   "text": "Hạt cà phê rơi chậm trên nền đen, 4 giây, không chữ, không âm thanh.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "READY",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "AUDIO_NONE",
+    "label": "Video không có tiếng",
+    "level": "should",
+    "second": null,
+    "detail": "Không có đường tiếng, hoặc cả video im lặng",
+    "confidence": "high",
+    "source": "code",
+    "component": "Ghép âm thanh",
+    "fix": "Thêm âm thanh phù hợp cho video, có thể là âm thanh hạt cà phê rơi hoặc nhạc nền để tăng hiệu ứng."
+   },
+   {
+    "id": "L2",
+    "code": "OBJECT_POP",
+    "label": "Vật tự hiện, biến mất hoặc dính nhau",
+    "level": "should",
+    "second": 3.5,
+    "detail": "Hạt cà phê ở góc trái trên biến mất đột ngột so với khung 3.0",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Kiểm tra và điều chỉnh animation của hạt cà phê để đảm bảo nó xuất hiện liên tục từ đầu đến cuối video mà không biến mất."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Hình người, nhân vật",
+   "Brief"
+  ],
+  "errors": [],
+  "summary": "Sửa lỗi L2 trước vì cần đảm bảo tính liên tục của hình ảnh chính, sau đó thêm âm thanh để hoàn thiện video.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 42952,
+   "output_tokens": 468,
+   "usd": 0.04529
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 23.0
+  },
+  "checklist": {
+   "required_texts": [],
+   "must_show": [
+    "Hạt cà phê rơi chậm",
+    "Nền đen"
+   ],
+   "forbidden": [
+    "Chữ",
+    "Âm thanh",
+    "Thời lượng khác 4 giây"
+   ]
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": []
+   },
+   {
+    "second": 1.0,
+    "lines": []
+   },
+   {
+    "second": 1.5,
+    "lines": []
+   },
+   {
+    "second": 2.0,
+    "lines": []
+   },
+   {
+    "second": 2.5,
+    "lines": []
+   },
+   {
+    "second": 3.0,
+    "lines": []
+   },
+   {
+    "second": 3.5,
+    "lines": []
+   }
+  ],
+  "sound": {
+   "has_sound": false
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v08": {
+  "id": "be4a96c69123",
+  "created": "2026-12-23T12:18:34+07:00",
+  "brief": {
+   "title": "v08",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê ở chợ đêm, có tên quán, ngày khai trương và giọng đọc giá 29 nghìn đồng.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [
+    "Cà phê Đông Anh, giá chỉ hai mươi chín nghìn đồng."
+   ],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “tên quán” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm text \"tên quán\" rõ ràng vào một khung hình trong video."
+   },
+   {
+    "id": "L2",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “29 nghìn đồng” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm text hoặc giọng đọc \"29 nghìn đồng\" vào video để đảm bảo khán giả thấy/nghe rõ giá sản phẩm."
+   },
+   {
+    "id": "L3",
+    "code": "TEXT_WRONG",
+    "label": "Sai chữ",
+    "level": "must",
+    "second": 1.0,
+    "detail": "Đọc được “anh khai trương”, brief yêu cầu “ngày khai trương”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa lại lời đọc từ \"anh khai trương\" thành \"ngày khai trương\" cho đúng brief yêu cầu."
+   },
+   {
+    "id": "L4",
+    "code": "VOICE_WRONG",
+    "label": "Lời đọc khác kịch bản",
+    "level": "must",
+    "second": 0.0,
+    "detail": "Có thể đọc sai số. Nghe được “cà phê đông anh giá chỉ ba mươi chín nghìn đồng”, kịch bản là “Cà phê Đông Anh, giá chỉ hai mươi chín nghìn đồng.”",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Tạo giọng đọc",
+    "fix": "Sửa lại lời đọc từ \"ba mươi chín nghìn đồng\" thành \"hai mươi chín nghìn đồng\" để khớp với giá ghi trong brief."
+   },
+   {
+    "id": "L5",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không có giọng đọc giá rõ ràng trong video. Lời thoại máy ghi lại (giây 0.0) chỉ là phụ đề được đọc, nhưng không nghe thấy giọng đọc giá sản phẩm thực tế trong các khung hình.",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm giọng đọc rõ ràng và tự nhiên nêu giá \"29 nghìn đồng\" trong video, không chỉ dùng phụ đề."
+   },
+   {
+    "id": "L6",
+    "code": "ARTIFACT",
+    "label": "Hình bị vỡ, nhoè",
+    "level": "should",
+    "second": 6.0,
+    "detail": "Người phụ nữ ở giữa (mặc áo xanh) có tay trái bị nhoè và dính với cơ thể, không rõ nét",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Chỉnh sửa hoặc quay lại cảnh người phụ nữ áo xanh ở giây 6.0 để tay trái không bị nhoè và tách rõ khỏi cơ thể."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Cần sửa L4 và L5 trước vì đây là lỗi bắt buộc liên quan đến giá sản phẩm - thông tin chính trong quảng cáo quán cà phê.",
+  "usage": {
+   "calls": 7,
+   "input_tokens": 77837,
+   "output_tokens": 1241,
+   "usd": 0.08405
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "duration": 8.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 416.1
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1",
+    "tên quán",
+    "ngày khai trương",
+    "29 nghìn đồng"
+   ],
+   "must_show": [
+    "quán cà phê",
+    "chợ đêm",
+    "giọng đọc giá"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": []
+   },
+   {
+    "second": 1.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 4.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 5.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 6.0,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 6.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 7.5,
+    "lines": [
+     {
+      "text": "Cà Phê Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -21.0,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": true,
+  "heard": [
+   {
+    "second": 0.0,
+    "text": "Cà phê Đông Anh giá chỉ 39.000 đồng."
+   }
+  ]
+ },
+ "v03": {
+  "id": "cc5a68ae40ed",
+  "created": "2026-12-23T12:16:34+07:00",
+  "brief": {
+   "title": "v03",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Video ngang của quán cà phê ủng hộ trường vùng cao, cảnh học sinh tới lớp buổi sáng, có tên quán và câu Cùng em tới trường.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người phụ nữ mặc áo đen đứng ở cửa nhà, nhìn rõ khuôn mặt",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "TEXT_MISSING",
+    "label": "Thiếu chữ bắt buộc",
+    "level": "must",
+    "second": null,
+    "detail": "Không thấy dòng “Cùng em tới trường” trong các khung đã xem",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm dòng chữ \"Cùng em tới trường\" vào video, đảm bảo nó xuất hiện rõ ràng trong một hoặc nhiều khung hình."
+   },
+   {
+    "id": "L2",
+    "code": "TEXT_DIACRITIC",
+    "label": "Sai dấu tiếng Việt",
+    "level": "must",
+    "second": 0.5,
+    "detail": "Đọc được “cả phê đông anh”, brief yêu cầu “Cà Phê Đông Anh”",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Vòng tự kiểm tra chữ",
+    "fix": "Sửa chữ \"cả phê đông anh\" thành \"Cà Phê Đông Anh\" với dấu và chữ hoa đúng theo yêu cầu trong brief."
+   },
+   {
+    "id": "L3",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Không xuất hiện cảnh học sinh tới lớp buổi sáng. Video chỉ show tên quán và học sinh đi học nhưng không rõ ràng thể hiện 'tới lớp buổi sáng'",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thêm cảnh học sinh tới lớp buổi sáng vào video, thể hiện rõ ràng hoạt động này qua chi tiết như học sinh vào cổng trường hoặc lớp học vào giờ sáng."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa L1 trước vì đây là yếu tố bắt buộc theo yêu cầu brief, sau đó xử lý L2 và L3 để đảm bảo video đầy đủ nội dung và chính xác.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43109,
+   "output_tokens": 960,
+   "usd": 0.04791
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 290.4
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường"
+   ],
+   "must_show": [
+    "Tên quán cà phê",
+    "Học sinh tới lớp buổi sáng"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cả Phê Đông Anh",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1,
+    "lines": [
+     {
+      "text": "Cả Phê Đông Anh",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.5,
+    "lines": [
+     {
+      "text": "Cả Phê Đông Anh",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2,
+    "lines": [
+     {
+      "text": "Cả Phê Đông Anh",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cả Phê Đông Anh",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3,
+    "lines": [
+     {
+      "text": "Cả Phê Đông Anh",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cả Phê Đông Anh",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.8,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v19": {
+  "id": "cc96fc7d06f3",
+  "created": "2026-12-23T12:22:18+07:00",
+  "brief": {
+   "title": "v19",
+   "brand": "",
+   "text": "Xe máy điện màu xanh chạy qua cầu Long Biên lúc bình minh, 4 giây, không có chữ.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [
+   {
+    "id": "R1",
+    "kind": "person",
+    "label": "Có mặt người",
+    "status": "note",
+    "second": 0.0,
+    "detail": "Người đàn ông nhìn rõ mặt, mặc áo nâu, đội nón bảo hiểm xanh, đang đi xe đạp điện xanh",
+    "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+    "link": ""
+   }
+  ],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "IDENTITY",
+    "label": "Nhân vật hoặc sản phẩm bị đổi hình",
+    "level": "must",
+    "second": 2.5,
+    "detail": "Màu áo người lái xe thay đổi từ nâu sang đen",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Kiểm tra và sửa lại cảnh quay tại giây 2.5 để đảm bảo màu áo người lái xe giữ nguyên nâu, không thay đổi sang đen."
+   },
+   {
+    "id": "L2",
+    "code": "IDENTITY",
+    "label": "Nhân vật hoặc sản phẩm bị đổi hình",
+    "level": "must",
+    "second": 3.0,
+    "detail": "Màu áo người lái xe thay đổi lại thành nâu",
+    "confidence": "high",
+    "source": "ai",
+    "component": "Model tạo video",
+    "fix": "Đảm bảo màu áo người lái xe ở giây 3.0 vẫn giữ nguyên nâu từ đầu video, không thay đổi lại."
+   },
+   {
+    "id": "L3",
+    "code": "BRIEF_MISS",
+    "label": "Thiếu ý trong brief",
+    "level": "must",
+    "second": null,
+    "detail": "Xe máy điện màu xanh xuất hiện nhưng không phải xe máy, là xe đạp điện",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bước đọc brief",
+    "fix": "Thay thế xe đạp điện thành xe máy điện màu xanh để phù hợp với brief yêu cầu."
+   }
+  ],
+  "passed": [
+   "Tỉ lệ khung hình",
+   "Thời lượng",
+   "Độ phân giải",
+   "Âm thanh",
+   "Chuyển động, vật thể"
+  ],
+  "errors": [],
+  "summary": "Sửa lại màu áo nhân vật và loại phương tiện trước vì đây là những yếu tố chính ảnh hưởng trực tiếp đến nội dung brief.",
+  "usage": {
+   "calls": 6,
+   "input_tokens": 43041,
+   "output_tokens": 734,
+   "usd": 0.04671
+  },
+  "video": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "duration": 4.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 121.8
+  },
+  "checklist": {
+   "required_texts": [],
+   "must_show": [
+    "Xe máy điện màu xanh",
+    "Cầu Long Biên",
+    "Cảnh bình minh"
+   ],
+   "forbidden": [
+    "Chữ, text, caption"
+   ]
+  },
+  "transcript": [
+   {
+    "second": 0,
+    "lines": []
+   },
+   {
+    "second": 0.5,
+    "lines": []
+   },
+   {
+    "second": 1,
+    "lines": []
+   },
+   {
+    "second": 1.5,
+    "lines": []
+   },
+   {
+    "second": 2,
+    "lines": []
+   },
+   {
+    "second": 2.5,
+    "lines": []
+   },
+   {
+    "second": 3,
+    "lines": []
+   },
+   {
+    "second": 3.5,
+    "lines": []
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -20.6,
+   "clipped_share": 0.0,
+   "silence": 0.0,
+   "silence_at": 0.0
+  },
+  "song_checked": false,
+  "heard": []
+ },
+ "v14": {
+  "id": "ed49390e2434",
+  "created": "2026-12-23T12:20:13+07:00",
+  "brief": {
+   "title": "v14",
+   "brand": "Cà Phê Đông Anh",
+   "text": "Poster động khai trương quán cà phê, có ly cà phê bốc khói.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "4:5",
+   "min_seconds": 0.0,
+   "max_seconds": 10.0,
+   "min_short_side": 720,
+   "playbook": ""
+  },
+  "scenario": "fix",
+  "mock": false,
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "2026-12-23.4",
+  "status": "NEEDS_FIX",
+  "stage": "",
+  "rights": [],
+  "findings": [
+   {
+    "id": "L1",
+    "code": "SPEC_RATIO",
+    "label": "Sai tỉ lệ khung hình",
+    "level": "must",
+    "second": null,
+    "detail": "Video 832×1108, brief yêu cầu 4:5",
+    "confidence": "high",
+    "source": "code",
+    "component": "Tham số render",
+    "fix": "Thay đổi kích thước video từ 832×1108 sang tỉ lệ 4:5 (ví dụ 1080×1350 pixel) để phù hợp với brief yêu cầu."
+   },
+   {
+    "id": "L2",
+    "code": "TEXT_UNREADABLE",
+    "label": "Chữ khó đọc",
+    "level": "should",
+    "second": 3.0,
+    "detail": "Dòng “Kh” khó đọc",
+    "confidence": "medium",
+    "source": "ai",
+    "component": "Bố cục",
+    "fix": "Tăng cỡ chữ, độ tương phản hoặc thay đổi màu nền cho dòng chữ 'Kh' ở giây thứ 3 để dễ đọc hơn."
+   }
+  ],
+  "passed": [
+   "Thời lượng",
+   "Độ phân giải",
+   "Chữ bắt buộc",
+   "Âm thanh",
+   "Hình người, nhân vật",
+   "Chuyển động, vật thể",
+   "Brief"
+  ],
+  "errors": [],
+  "summary": "Sửa tỉ lệ khung hình trước vì đây là lỗi bắt buộc theo brief, sau đó cải thiện độ rõ ràng của chữ khó đọc.",
+  "usage": {
+   "calls": 7,
+   "input_tokens": 62979,
+   "output_tokens": 935,
+   "usd": 0.06765
+  },
+  "video": {
+   "width": 832,
+   "height": 1108,
+   "fps": 30.0,
+   "duration": 6.0,
+   "flicker_hits": 0,
+   "flicker_at": null,
+   "still_share": 0.0,
+   "sharpness": 553.2
+  },
+  "checklist": {
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "must_show": [
+    "Ly cà phê bốc khói",
+    "Thông tin khai trương quán cà phê"
+   ],
+   "forbidden": []
+  },
+  "transcript": [
+   {
+    "second": 0.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 0.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 1.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 2.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 3.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đơn",
+      "legible": true
+     },
+     {
+      "text": "Kh",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "second": 3.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 4.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 5.0,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "second": 5.5,
+    "lines": [
+     {
+      "text": "Cà Phê",
+      "legible": true
+     },
+     {
+      "text": "Đông Anh",
+      "legible": true
+     },
+     {
+      "text": "Khai trương 1/1",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "sound": {
+   "has_sound": true,
+   "loudness_db": -16.0,
+   "clipped_share": 0.0,
+   "silence": 0.1,
+   "silence_at": 6.0
+  },
+  "song_checked": true,
+  "heard": [
+   {
+    "second": 0.0,
+    "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+   }
+  ]
+ }
+}

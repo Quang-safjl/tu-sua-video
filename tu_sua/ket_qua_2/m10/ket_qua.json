@@ -1,0 +1,103 @@
+{
+ "id": "m10",
+ "loai": "đúng sẵn",
+ "loi": "",
+ "brief": {
+  "brand": "Rang Mộc Số 7",
+  "text": "Hạt cà phê trên nền đen.",
+  "required_texts": [
+   "Rang Mộc Số 7",
+   "Mua 1 tặng 1 sáng thứ Hai"
+  ],
+  "voice_lines": [
+   "Mua một tặng một, chỉ sáng thứ hai."
+  ],
+  "ratio": "4:5",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "hat",
+  "ti_le": "4:5",
+  "chu": [
+   "Rang Mộc Số 7",
+   "Mua 1 tặng 1 sáng thứ Hai"
+  ],
+  "giong": "Mua một tặng một, chỉ sáng thứ hai.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "hat",
+    "ti_le": "4:5",
+    "chu": [
+     "Rang Mộc Số 7",
+     "Mua 1 tặng 1 sáng thứ Hai"
+    ],
+    "giong": "Mua một tặng một, chỉ sáng thứ hai.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "6ab69ae63808",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_GAP",
+      "label": "Im lặng dài",
+      "level": "should",
+      "second": 1.8,
+      "detail": "Im lặng liền 2.2 giây",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Cắt bớt đoạn im lặng khoảng 2,2 giây xuống còn khoảng 0,5 giây, hoặc lấp bằng lời thuyết minh hay nhạc nền nhẹ để video không bị khựng."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 41241,
+     "output_tokens": 4137,
+     "usd": 0.00619
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 519.9,
+     "tile_sharpness": 0.297
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -14.2,
+     "clipped_share": 0.0,
+     "silence": 2.2,
+     "silence_at": 1.8
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "mua một tặng một trì sáng thứ 2."
+     }
+    ]
+   }
+  }
+ ],
+ "usd": 0.00619
+}

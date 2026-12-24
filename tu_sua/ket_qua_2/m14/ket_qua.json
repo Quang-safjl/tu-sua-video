@@ -1,0 +1,201 @@
+{
+ "id": "m14",
+ "loai": "cài lỗi",
+ "loi": "rè tiếng",
+ "brief": {
+  "brand": "Rang Mộc Số 7",
+  "text": "Hạt cà phê trên nền đen.",
+  "required_texts": [
+   "Rang Mộc Số 7",
+   "Mua 1 tặng 1 sáng thứ Hai"
+  ],
+  "voice_lines": [
+   "Mua một tặng một, chỉ sáng thứ hai."
+  ],
+  "ratio": "4:5",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "hat",
+  "ti_le": "4:5",
+  "chu": [
+   "Rang Mộc Số 7",
+   "Mua 1 tặng 1 sáng thứ Hai"
+  ],
+  "giong": "Mua một tặng một, chỉ sáng thứ hai.",
+  "tang_am": 40,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "hat",
+    "ti_le": "4:5",
+    "chu": [
+     "Rang Mộc Số 7",
+     "Mua 1 tặng 1 sáng thứ Hai"
+    ],
+    "giong": "Mua một tặng một, chỉ sáng thứ hai.",
+    "tang_am": 40,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "bbddc88ad74b",
+    "status": "HUMAN_REVIEW",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "VOICE_WRONG",
+      "label": "Lời đọc khác kịch bản",
+      "level": "must",
+      "second": 0.4,
+      "detail": "Có thể đọc sai số. Nghe được “được tặng một chiếc sáng thử”, kịch bản là “Mua một tặng một, chỉ sáng thứ hai.”",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Tạo giọng đọc",
+      "fix": "Thu lại đoạn lồng tiếng quanh giây 0.4 để đọc đúng kịch bản 'Mua một tặng một, chỉ sáng thứ hai', nhấn rõ 'chỉ sáng thứ hai', rồi ghép thay thế đoạn sai."
+     },
+     {
+      "id": "L2",
+      "code": "AUDIO_CLIP",
+      "label": "Vỡ tiếng",
+      "level": "should",
+      "second": null,
+      "detail": "3.8% âm thanh chạm mức tối đa",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Hạ mức âm lượng của đoạn có tiếng hoặc dùng limiter để đỉnh âm thanh thấp hơn 0 dB, bảo đảm không còn chỗ nào chạm mức tối đa."
+     },
+     {
+      "id": "L3",
+      "code": "AUDIO_GAP",
+      "label": "Im lặng dài",
+      "level": "should",
+      "second": 1.8,
+      "detail": "Im lặng liền 2.2 giây",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Cắt bớt khoảng im lặng 2.2 giây ở khoảng giây 1.8 xuống còn dưới 1 giây, hoặc lấp bằng nhạc nền hay tiếng động nhẹ phù hợp với hình ảnh hạt cà phê."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 41429,
+     "output_tokens": 4585,
+     "usd": 0.00643
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 519.9,
+     "tile_sharpness": 0.297
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -0.9,
+     "clipped_share": 0.03787,
+     "silence": 2.2,
+     "silence_at": 1.8
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "Nó được tặng một chiếc sáng thử"
+     }
+    ]
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "hat",
+    "ti_le": "4:5",
+    "chu": [
+     "Rang Mộc Số 7",
+     "Mua 1 tặng 1 sáng thứ Hai"
+    ],
+    "giong": "Mua một tặng một, chỉ sáng thứ hai.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "8dff1c6b82f4",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_GAP",
+      "label": "Im lặng dài",
+      "level": "should",
+      "second": 1.8,
+      "detail": "Im lặng liền 2.2 giây",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Cắt bớt khoảng im lặng khoảng 2 giây ở đoạn đã nêu để nhịp video liền mạch hơn. Nếu cần giữ không khí, chỉ để lại tối đa khoảng 0.5 giây."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 41241,
+     "output_tokens": 3912,
+     "usd": 0.00608
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 519.9,
+     "tile_sharpness": 0.297
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -15.0,
+     "clipped_share": 0.0,
+     "silence": 2.2,
+     "silence_at": 1.8
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "mua một tặng một trị sắn thứ 2."
+     }
+    ]
+   },
+   "buoc": [
+    "Đọc lại theo kịch bản"
+   ],
+   "sua_loi": [
+    "VOICE_WRONG"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01251
+}

@@ -1,0 +1,208 @@
+[
+ {
+  "clip": "c01A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c01B",
+  "nhan": "Cần sửa",
+  "ly_do": "Giọng đọc thành mua 2 tặng 1"
+ },
+ {
+  "clip": "c02A",
+  "nhan": "Đăng được",
+  "ly_do": ""
+ },
+ {
+  "clip": "c03A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c03B",
+  "nhan": "Cần sửa",
+  "ly_do": "Sai chữ Sông thành Sống ; ngoài ra sai tỉ lệ khung"
+ },
+ {
+  "clip": "c04A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c05A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c06A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c06B",
+  "nhan": "Cần sửa",
+  "ly_do": "thiếu chữ phải có : Giảm 20% đến hết 31/12"
+ },
+ {
+  "clip": "c07A",
+  "nhan": "Cần sửa",
+  "ly_do": "Thiếu chữ phải có : góp sách trước 15/1"
+ },
+ {
+  "clip": "c07B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c08A",
+  "nhan": "Cần sửa",
+  "ly_do": "Hình ảnh quá mờ"
+ },
+ {
+  "clip": "c08B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c09A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c09B",
+  "nhan": "Cần sửa",
+  "ly_do": "Âm thanh bị rè"
+ },
+ {
+  "clip": "c10A",
+  "ly_do": "Lời đọc sai thành 9 giờ tối",
+  "nhan": "Cần sửa"
+ },
+ {
+  "clip": "c10B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c11A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c11B",
+  "nhan": "Cần sửa",
+  "ly_do": "Lỗi âm thanh"
+ },
+ {
+  "clip": "c12A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c12B",
+  "nhan": "Cần sửa",
+  "ly_do": "Sai chữ Nhật thành Nhất"
+ },
+ {
+  "clip": "c13A",
+  "nhan": "Cần sửa",
+  "ly_do": "Lỗi âm thanh rè , nói nhầm thơi gian mở cửa + không có chữ cần có : Mở cửa từ 6 giờ tối"
+ },
+ {
+  "clip": "c13B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c14A",
+  "nhan": "Cần sửa",
+  "ly_do": "Âm thanh bị rè + lời đọc sai "
+ },
+ {
+  "clip": "c14B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c15A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c15B",
+  "nhan": "Cần sửa",
+  "ly_do": "Thừa chữ phải có"
+ },
+ {
+  "clip": "c16A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c17A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c17B",
+  "nhan": "Cần sửa",
+  "ly_do": "Sai chính tả từ trường"
+ },
+ {
+  "clip": "c18A",
+  "nhan": "Cần sửa",
+  "ly_do": "Sai chính tả từ Hồng"
+ },
+ {
+  "clip": "c18B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c19A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c19B",
+  "nhan": "Cần sửa",
+  "ly_do": "Sai chính tả từ Phố"
+ },
+ {
+  "clip": "c20A",
+  "nhan": "Cần sửa",
+  "ly_do": "Thừa chữ phải có"
+ },
+ {
+  "clip": "c21A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c21B",
+  "nhan": "Cần sửa",
+  "ly_do": "sai tỉ lệ khung"
+ },
+ {
+  "clip": "c22A",
+  "nhan": "Cần sửa",
+  "ly_do": "thiếu chữ phải có + sai tỉ lệ khung"
+ },
+ {
+  "clip": "c22B",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c23A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c24A",
+  "nhan": "Cần sửa",
+  "ly_do": "Dính logo lạ"
+ },
+ {
+  "clip": "c24B",
+  "nhan": "Cần sửa",
+  "ly_do": "Có âm thanh mà hình ảnh không khớp với tiếng mèo kêu"
+ },
+ {
+  "clip": "c25A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c25B",
+  "nhan": "Cần sửa",
+  "ly_do": "sai tỉ lệ khung "
+ },
+ {
+  "clip": "c26A",
+  "nhan": "Đăng được"
+ },
+ {
+  "clip": "c27A",
+  "nhan": "Đăng được"
+ }
+]

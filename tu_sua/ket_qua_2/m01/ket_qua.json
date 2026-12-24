@@ -1,0 +1,172 @@
+{
+ "id": "m01",
+ "loai": "cài lỗi",
+ "loi": "thiếu chữ",
+ "brief": {
+  "brand": "Quỹ Sách Vùng Cao",
+  "text": "Học sinh vùng cao tới lớp, cô giáo đón ở cửa.",
+  "required_texts": [
+   "Quỹ Sách Vùng Cao",
+   "Góp sách trước 15/1"
+  ],
+  "voice_lines": [],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "lop",
+  "ti_le": "16:9",
+  "chu": [
+   "Góp sách trước 15/1"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "lop",
+    "ti_le": "16:9",
+    "chu": [
+     "Góp sách trước 15/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "b52fd1dcb0f8",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_MISSING",
+      "label": "Thiếu chữ bắt buộc",
+      "level": "must",
+      "second": null,
+      "detail": "Không thấy dòng “Quỹ Sách Vùng Cao” trong các khung đã xem",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Bước đọc brief",
+      "fix": "Thêm dòng chữ “Quỹ Sách Vùng Cao” hiển thị rõ ràng trên màn hình trong ít nhất một khung hình, nên đặt ở góc dưới hoặc trong phần kết video, đủ thời gian để người xem đọc hết."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 1.0,
+      "detail": "Có người lớn (cô giáo) đứng ở cửa lớp, mặt và dáng nhìn rõ. Không nhận diện danh tính. Cần xác nhận quyền sử dụng hình ảnh nếu đây là người thật.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 51366,
+     "output_tokens": 6006,
+     "usd": 0.00814
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 298.7,
+     "tile_sharpness": 0.542
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "lop",
+    "ti_le": "16:9",
+    "chu": [
+     "Quỹ Sách Vùng Cao",
+     "Góp sách trước 15/1"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "733f975150f0",
+    "status": "READY",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 1.0,
+      "detail": "Có người phụ nữ mặc trang phục thổ cẩm đứng ở cửa lớp, nhìn rõ mặt và tư thế; cùng nhiều trẻ em đeo ba lô ở tiền cảnh. Chỉ ghi nhận có người, không xác định danh tính.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 8,
+     "input_tokens": 51641,
+     "output_tokens": 4207,
+     "usd": 0.00727
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.202,
+     "sharpness": 415.7,
+     "tile_sharpness": 0.532
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -20.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": []
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_MISSING"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01541
+}

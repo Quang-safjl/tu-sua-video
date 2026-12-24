@@ -1,0 +1,189 @@
+{
+ "id": "m06",
+ "loai": "cài lỗi",
+ "loi": "sai giọng đọc",
+ "brief": {
+  "brand": "Rang Mộc Số 7",
+  "text": "Hạt cà phê trên nền đen.",
+  "required_texts": [
+   "Rang Mộc Số 7",
+   "Mua 1 tặng 1 sáng thứ Hai"
+  ],
+  "voice_lines": [
+   "Mua một tặng một, chỉ sáng thứ hai."
+  ],
+  "ratio": "4:5",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "hat",
+  "ti_le": "4:5",
+  "chu": [
+   "Rang Mộc Số 7",
+   "Mua 1 tặng 1 sáng thứ Hai"
+  ],
+  "giong": "Mua hai tặng một, chỉ sáng thứ hai.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "hat",
+    "ti_le": "4:5",
+    "chu": [
+     "Rang Mộc Số 7",
+     "Mua 1 tặng 1 sáng thứ Hai"
+    ],
+    "giong": "Mua hai tặng một, chỉ sáng thứ hai.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "fc912ab00b0e",
+    "status": "HUMAN_REVIEW",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "VOICE_WRONG",
+      "label": "Lời đọc khác kịch bản",
+      "level": "must",
+      "second": 0.0,
+      "detail": "Có thể đọc sai số. Nghe được “mua hai tặng một chỉ sáng thứ hai”, kịch bản là “Mua một tặng một, chỉ sáng thứ hai.”",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Tạo giọng đọc",
+      "fix": "Thu lại đoạn lời đọc ở giây 0.0 và đọc đúng kịch bản: \"Mua một tặng một, chỉ sáng thứ hai.\" Sau đó ghép lại đoạn thu mới vào timeline và nghe lại để chắc không còn đọc thành \"mua hai tặng một\"."
+     },
+     {
+      "id": "L2",
+      "code": "AUDIO_GAP",
+      "label": "Im lặng dài",
+      "level": "should",
+      "second": 1.9,
+      "detail": "Im lặng liền 2.1 giây",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Cắt bớt khoảng lặng 2.1 giây quanh mốc 1.9 giây xuống còn khoảng 0.5 giây, hoặc lấp khoảng trống bằng hình ảnh hạt cà phê hay nhạc nền để video không bị đứng hình."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 41374,
+     "output_tokens": 4176,
+     "usd": 0.00622
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 519.9,
+     "tile_sharpness": 0.297
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -16.3,
+     "clipped_share": 0.0,
+     "silence": 2.1,
+     "silence_at": 1.9
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "Mua 2 tặng 1 chỉ sáng thứ 2"
+     }
+    ]
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "hat",
+    "ti_le": "4:5",
+    "chu": [
+     "Rang Mộc Số 7",
+     "Mua 1 tặng 1 sáng thứ Hai"
+    ],
+    "giong": "Mua một tặng một, chỉ sáng thứ hai.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "eb45d598ee63",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_GAP",
+      "label": "Im lặng dài",
+      "level": "should",
+      "second": 1.7,
+      "detail": "Im lặng liền 2.3 giây",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Cắt bớt khoảng im lặng kéo dài 2,3 giây (khoảng 1,7 giây) xuống còn dưới 1 giây, hoặc lấp khoảng trống bằng nhạc nền nhẹ hay lời thuyết minh nếu cần giữ nhịp."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 41243,
+     "output_tokens": 4176,
+     "usd": 0.00621
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 519.9,
+     "tile_sharpness": 0.297
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -14.6,
+     "clipped_share": 0.0,
+     "silence": 2.3,
+     "silence_at": 1.7
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "mua một tặng một chỉ sáng thứ 2."
+     }
+    ]
+   },
+   "buoc": [
+    "Đọc lại theo kịch bản"
+   ],
+   "sua_loi": [
+    "VOICE_WRONG"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01243
+}

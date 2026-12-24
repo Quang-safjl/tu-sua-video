@@ -1,0 +1,90 @@
+{
+ "id": "m20",
+ "loai": "cài lỗi",
+ "loi": "logo hãng khác",
+ "brief": {
+  "brand": "Hạt Mèo Nắng",
+  "text": "Mèo con trên bãi cỏ lúc hoàng hôn.",
+  "required_texts": [
+   "Hạt Mèo Nắng",
+   "Giảm 20% đến hết 31/12"
+  ],
+  "voice_lines": [],
+  "ratio": "1:1",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "meo",
+  "ti_le": "1:1",
+  "chu": [
+   "Hạt Mèo Nắng",
+   "Giảm 20% đến hết 31/12"
+  ],
+  "giong": "",
+  "tang_am": 0,
+  "logo": "NAM PHONG",
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 0,
+ "vi_sao": [
+  "Dính bản quyền, máy không tự gỡ"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "meo",
+    "ti_le": "1:1",
+    "chu": [
+     "Hạt Mèo Nắng",
+     "Giảm 20% đến hết 31/12"
+    ],
+    "giong": "",
+    "tang_am": 0,
+    "logo": "NAM PHONG",
+    "mo": 0
+   },
+   "cham": {
+    "id": "9c300161c0bd",
+    "status": "BLOCKED",
+    "errors": [],
+    "findings": [],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "third_party_logo",
+      "label": "Logo, nhãn hiệu của bên khác",
+      "status": "block",
+      "second": 0.5,
+      "detail": "Logo tròn nền đỏ, hình núi trắng và chữ NAM PHONG ở góc trên phải, xuất hiện từ giây 0.5 đến 3.5. Logo này không có trong ảnh gốc của thương hiệu Hạt Mèo Nắng nên cần xác nhận quyền sử dụng. (giống: Logo NAM PHONG)",
+      "action": "Xoá hoặc thay chi tiết này rồi kiểm tra lại.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 1,
+     "input_tokens": 6472,
+     "output_tokens": 780,
+     "usd": 0.00104
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 720.2,
+     "tile_sharpness": 0.367
+    },
+    "sound": null,
+    "heard": null
+   }
+  }
+ ],
+ "usd": 0.00104
+}

@@ -1,0 +1,104 @@
+{
+ "id": "m05",
+ "loai": "Haiku viết",
+ "loi": "",
+ "brief": {
+  "brand": "Cà Phê Gác Xép",
+  "text": "Hạt cà phê.",
+  "required_texts": [
+   "Cà Phê Gác Xép",
+   "Mở lại ngày 6/1"
+  ],
+  "voice_lines": [
+   "Cà phê Gác Xép mở lại ngày sáu tháng một."
+  ],
+  "ratio": "4:5",
+  "min_short_side": 720
+ },
+ "tin": "Cà phê Gác Xép, khổ 4:5 đăng Facebook. Chữ trên video: Cà Phê Gác Xép, và Mở lại ngày 6/1. Có giọng đọc đúng câu này: Cà phê Gác Xép mở lại ngày sáu tháng một.",
+ "project": {
+  "nen": "hat",
+  "ti_le": "4:5",
+  "chu": [
+   "Cà Phê Gác Xép",
+   "Mở lại ngày 6/1"
+  ],
+  "giong": "Cà phê Gác Xép mở lại ngày sáu tháng một.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 0,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "hat",
+    "ti_le": "4:5",
+    "chu": [
+     "Cà Phê Gác Xép",
+     "Mở lại ngày 6/1"
+    ],
+    "giong": "Cà phê Gác Xép mở lại ngày sáu tháng một.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "97aefbded76a",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "VOICE_TONE",
+      "label": "Có thể đọc sai dấu",
+      "level": "should",
+      "second": 0.0,
+      "detail": "“xếp” thay vì “xép”. Nghe được “cà phê gác xếp mở lại ngày sáu tháng một”, kịch bản là “Cà phê Gác Xép mở lại ngày sáu tháng một.”",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Tạo giọng đọc",
+      "fix": "Sửa chữ hiển thị trên màn hình và phụ đề thành đúng tên quán \"Gác Xép\" (có dấu sắc ở chữ \"Xép\" như kịch bản), đồng thời kiểm tra lại lời thoại để người đọc phát âm rõ \"Gác Xép\" thay vì \"gác xếp\"."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 41662,
+     "output_tokens": 4113,
+     "usd": 0.00623
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 476.5,
+     "tile_sharpness": 0.304
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -15.2,
+     "clipped_share": 0.0,
+     "silence": 1.6,
+     "silence_at": 2.4
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "Cà phê gác xếp mở lại ngày 6 tháng 1."
+     }
+    ]
+   }
+  }
+ ],
+ "usd": 0.0064
+}

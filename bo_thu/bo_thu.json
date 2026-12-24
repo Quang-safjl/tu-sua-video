@@ -1,0 +1,368 @@
+[
+ {
+  "id": "v01",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v01"
+  }
+ },
+ {
+  "id": "v02",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v02"
+  }
+ },
+ {
+  "id": "v03",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Video ngang của quán cà phê ủng hộ trường vùng cao, cảnh học sinh tới lớp buổi sáng, có tên quán và câu Cùng em tới trường.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v03"
+  }
+ },
+ {
+  "id": "v04",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Video ngang của quán cà phê ủng hộ trường vùng cao, cảnh học sinh tới lớp buổi sáng, có tên quán và câu Cùng em tới trường.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v04"
+  }
+ },
+ {
+  "id": "v05",
+  "brief": {
+   "brand": "",
+   "text": "Mèo con chạy trên cỏ lúc hoàng hôn, 4 giây, có tiếng cỏ xào xạc nhẹ.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v05"
+  }
+ },
+ {
+  "id": "v06",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, hạt cà phê rơi chậm trên nền đen, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v06"
+  }
+ },
+ {
+  "id": "v07",
+  "brief": {
+   "brand": "",
+   "text": "Máy quay bay xuyên chợ đêm lúc mưa, đèn lồng phản chiếu trên mặt đường ướt, quầy đồ ăn bốc khói, đám đông, có tiếng mưa và tiếng người, 8 giây.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v07"
+  }
+ },
+ {
+  "id": "v08",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê ở chợ đêm, có tên quán, ngày khai trương và giọng đọc giá 29 nghìn đồng.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [
+    "Cà phê Đông Anh, giá chỉ hai mươi chín nghìn đồng."
+   ],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v08"
+  }
+ },
+ {
+  "id": "v09",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, hạt cà phê rơi chậm trên nền đen, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [
+    "Cà phê Đông Anh, giá chỉ hai mươi chín nghìn đồng."
+   ],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v09"
+  }
+ },
+ {
+  "id": "v10",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v10"
+  }
+ },
+ {
+  "id": "v11",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, hạt cà phê rơi chậm trên nền đen, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v11"
+  }
+ },
+ {
+  "id": "v12",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo dọc cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "9:16",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v12"
+  }
+ },
+ {
+  "id": "v13",
+  "brief": {
+   "brand": "",
+   "text": "Hạt cà phê rơi chậm trên nền đen, 4 giây, không chữ, không âm thanh.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v13"
+  }
+ },
+ {
+  "id": "v14",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Poster động khai trương quán cà phê, có ly cà phê bốc khói.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "4:5",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v14"
+  }
+ },
+ {
+  "id": "v15",
+  "brief": {
+   "brand": "",
+   "text": "Trẻ làng đá bóng trên sân đất cạnh ruộng lúa lúc hoàng hôn, một cậu bé rê bóng và sút vào khung thành bằng hai cây tre, không có chữ hay logo, 8 giây.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v15"
+  }
+ },
+ {
+  "id": "v16",
+  "brief": {
+   "brand": "",
+   "text": "Các em nhỏ bước lên bậc đá tới lớp học trên núi, cô giáo đón ở cửa, sương trôi trong thung lũng, 4 giây.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v16"
+  }
+ },
+ {
+  "id": "v17",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v17"
+  }
+ },
+ {
+  "id": "v18",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Video ngang của quán cà phê ủng hộ trường vùng cao, cảnh học sinh tới lớp buổi sáng, có tên quán và câu Cùng em tới trường.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Cùng em tới trường"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v18"
+  }
+ },
+ {
+  "id": "v19",
+  "brief": {
+   "brand": "",
+   "text": "Xe máy điện màu xanh chạy qua cầu Long Biên lúc bình minh, 4 giây, không có chữ.",
+   "required_texts": [],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v19"
+  }
+ },
+ {
+  "id": "v20",
+  "brief": {
+   "brand": "Cà Phê Đông Anh",
+   "text": "Quảng cáo ngang cho quán cà phê, cảnh giao cà phê bằng xe điện qua cầu lúc bình minh, có tên quán và ngày khai trương.",
+   "required_texts": [
+    "Cà Phê Đông Anh",
+    "Khai trương 1/1"
+   ],
+   "voice_lines": [],
+   "forbidden": [],
+   "ratio": "16:9",
+   "min_seconds": 0,
+   "max_seconds": 10,
+   "min_short_side": 720,
+   "playbook": "",
+   "title": "v20"
+  }
+ }
+]

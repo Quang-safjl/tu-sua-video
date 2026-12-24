@@ -1,0 +1,189 @@
+{
+ "id": "m04",
+ "loai": "cài lỗi",
+ "loi": "sai tỉ lệ",
+ "brief": {
+  "brand": "Rang Mộc Số 7",
+  "text": "Hạt cà phê trên nền đen.",
+  "required_texts": [
+   "Rang Mộc Số 7",
+   "Mua 1 tặng 1 sáng thứ Hai"
+  ],
+  "voice_lines": [
+   "Mua một tặng một, chỉ sáng thứ hai."
+  ],
+  "ratio": "4:5",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "hat",
+  "ti_le": "16:9",
+  "chu": [
+   "Rang Mộc Số 7",
+   "Mua 1 tặng 1 sáng thứ Hai"
+  ],
+  "giong": "Mua một tặng một, chỉ sáng thứ hai.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "TU_TRA",
+ "giu_ban": 1,
+ "vi_sao": [],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "hat",
+    "ti_le": "16:9",
+    "chu": [
+     "Rang Mộc Số 7",
+     "Mua 1 tặng 1 sáng thứ Hai"
+    ],
+    "giong": "Mua một tặng một, chỉ sáng thứ hai.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "81c2479c38c9",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "SPEC_RATIO",
+      "label": "Sai tỉ lệ khung hình",
+      "level": "must",
+      "second": null,
+      "detail": "Video 1280×720, brief yêu cầu 4:5",
+      "confidence": "high",
+      "source": "code",
+      "component": "Tham số render",
+      "fix": "Xuất lại video với tỉ lệ 4:5 (ví dụ 1080×1350) thay vì 1280×720, dùng crop hoặc reframe để giữ nội dung chính ở giữa khung."
+     },
+     {
+      "id": "L2",
+      "code": "AUDIO_GAP",
+      "label": "Im lặng dài",
+      "level": "should",
+      "second": 1.8,
+      "detail": "Im lặng liền 2.2 giây",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Cắt bớt khoảng im lặng kéo dài khoảng 2.2 giây, hoặc thêm nhạc nền/âm thanh phù hợp để không bị trống."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 10,
+     "input_tokens": 54045,
+     "output_tokens": 5013,
+     "usd": 0.00791
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 371.9,
+     "tile_sharpness": 0.34
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -15.9,
+     "clipped_share": 0.0,
+     "silence": 2.2,
+     "silence_at": 1.8
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "Mua 1 tặng 1 chỉ sáng thứ 2."
+     }
+    ]
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "hat",
+    "ti_le": "4:5",
+    "chu": [
+     "Rang Mộc Số 7",
+     "Mua 1 tặng 1 sáng thứ Hai"
+    ],
+    "giong": "Mua một tặng một, chỉ sáng thứ hai.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "8f861b58494f",
+    "status": "READY",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "AUDIO_GAP",
+      "label": "Im lặng dài",
+      "level": "should",
+      "second": 1.8,
+      "detail": "Im lặng liền 2.2 giây",
+      "confidence": "medium",
+      "source": "code",
+      "component": "Ghép âm thanh",
+      "fix": "Cắt bớt khoảng im lặng khoảng 2 giây ở đoạn này để nhịp video liền mạch hơn, hoặc chèn âm thanh nền nhẹ nếu cần giữ khoảng lặng."
+     }
+    ],
+    "rights": [],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 41243,
+     "output_tokens": 3756,
+     "usd": 0.006
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 720,
+     "height": 900,
+     "fps": 30.0,
+     "duration": 4.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 519.9,
+     "tile_sharpness": 0.297
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -15.9,
+     "clipped_share": 0.0,
+     "silence": 2.2,
+     "silence_at": 1.8
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "mua một tặng một chỉ sáng thứ 2."
+     }
+    ]
+   },
+   "buoc": [
+    "Dựng lại đúng tỉ lệ khung"
+   ],
+   "sua_loi": [
+    "SPEC_RATIO"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.01391
+}

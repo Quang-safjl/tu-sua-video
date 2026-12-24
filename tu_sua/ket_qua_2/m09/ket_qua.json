@@ -1,0 +1,237 @@
+{
+ "id": "m09",
+ "loai": "cài lỗi",
+ "loi": "sai dấu",
+ "brief": {
+  "brand": "Chợ Đêm Phố Cổ",
+  "text": "Chợ đêm lúc trời mưa, đèn lồng, quầy đồ ăn bốc khói, đông người.",
+  "required_texts": [
+   "Chợ Đêm Phố Cổ",
+   "Mở cửa từ 6 giờ tối"
+  ],
+  "voice_lines": [
+   "Chợ đêm phố cổ, mở cửa từ sáu giờ tối."
+  ],
+  "ratio": "16:9",
+  "min_short_side": 720
+ },
+ "project": {
+  "nen": "cho",
+  "ti_le": "16:9",
+  "chu": [
+   "Chợ Đêm Phổ Cổ",
+   "Mở cửa từ 6 giờ tối"
+  ],
+  "giong": "Chợ đêm phố cổ, mở cửa từ sáu giờ tối.",
+  "tang_am": 0,
+  "logo": null,
+  "mo": 0
+ },
+ "ket": "CHUYEN_NGUOI",
+ "giu_ban": 1,
+ "vi_sao": [
+  "Bộ chấm chưa chắc"
+ ],
+ "qua_trinh": [
+  {
+   "ban": 0,
+   "project": {
+    "nen": "cho",
+    "ti_le": "16:9",
+    "chu": [
+     "Chợ Đêm Phổ Cổ",
+     "Mở cửa từ 6 giờ tối"
+    ],
+    "giong": "Chợ đêm phố cổ, mở cửa từ sáu giờ tối.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "8e34fbca0433",
+    "status": "NEEDS_FIX",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "TEXT_DIACRITIC",
+      "label": "Sai dấu tiếng Việt",
+      "level": "must",
+      "second": 1.0,
+      "detail": "Đọc được “chợ đêm phổ cổ”, brief yêu cầu “Chợ Đêm Phố Cổ”",
+      "confidence": "high",
+      "source": "ai",
+      "component": "Vòng tự kiểm tra chữ",
+      "fix": "Sửa lại chữ trên màn hình thành đúng \"Chợ Đêm Phố Cổ\" theo brief, rồi kiểm tra từng dấu tiếng Việt trước khi xuất video."
+     },
+     {
+      "id": "L2",
+      "code": "TEXT_UNREADABLE",
+      "label": "Chữ khó đọc",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Dòng “Biển hiệu tiếng Trung, không đọc rõ” khó đọc",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Bố cục",
+      "fix": "Phóng to biển hiệu tiếng Trung, tăng độ tương phản hoặc để lâu hơn trên màn hình, hoặc thêm phụ đề tiếng Việt ngắn ngay bên dưới để người xem hiểu."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 0.5,
+      "detail": "Có nhiều người rõ mặt trong khung, gồm người đi bộ và người nấu ăn ở quầy. Không có dấu hiệu nhận dạng cụ thể, chỉ ghi nhận có người xuất hiện; cần quyền sử dụng hình ảnh nếu họ là người thật.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 82355,
+     "output_tokens": 6557,
+     "usd": 0.01152
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 475.0,
+     "tile_sharpness": 0.432
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -21.8,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "trợ đến phố cổ mở cửa từ 6 giờ tối."
+     }
+    ]
+   }
+  },
+  {
+   "ban": 1,
+   "project": {
+    "nen": "cho",
+    "ti_le": "16:9",
+    "chu": [
+     "Chợ Đêm Phố Cổ",
+     "Mở cửa từ 6 giờ tối"
+    ],
+    "giong": "Chợ đêm phố cổ, mở cửa từ sáu giờ tối.",
+    "tang_am": 0,
+    "logo": null,
+    "mo": 0
+   },
+   "cham": {
+    "id": "aa80bdb22845",
+    "status": "HUMAN_REVIEW",
+    "errors": [],
+    "findings": [
+     {
+      "id": "L1",
+      "code": "ANATOMY",
+      "label": "Tay, mặt hoặc cơ thể dị dạng",
+      "level": "must",
+      "second": 5.0,
+      "detail": "Người đứng sát khung hình bên trái có tư thế và tay bị biến dạng, khó nhận ra hình dáng cơ thể tự nhiên.",
+      "confidence": "low",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Ở giây 5.0, cắt bớt, làm mờ hoặc che phần người đứng sát khung bên trái, hoặc thay bằng cảnh khác có tay và tư thế tự nhiên. Nếu dùng AI tạo hình, tạo lại đoạn đó cho đến khi bàn tay và cơ thể đúng giải phẫu."
+     },
+     {
+      "id": "L2",
+      "code": "TEXT_UNREADABLE",
+      "label": "Chữ khó đọc",
+      "level": "should",
+      "second": 0.0,
+      "detail": "Dòng “大福犬 (biển hiệu tiếng Trung, không đọc chắc)” khó đọc",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Bố cục",
+      "fix": "Xóa biển hiệu tiếng Trung “大福犬” hoặc thay bằng biển có chữ rõ ràng, lớn và đúng chính tả. Nếu không cần chữ, bỏ hẳn biển đó khỏi khung hình."
+     },
+     {
+      "id": "L3",
+      "code": "ARTIFACT",
+      "label": "Hình bị vỡ, nhoè",
+      "level": "should",
+      "second": 3.5,
+      "detail": "Khuôn mặt người đàn ông bên trái bị nhoè, mờ như bị kéo giãn, không rõ nét.",
+      "confidence": "medium",
+      "source": "ai",
+      "component": "Model tạo video",
+      "fix": "Thay cảnh có khuôn mặt người đàn ông bên trái bị nhoè, hoặc cắt khung để không lộ rõ mặt. Nếu tạo bằng AI, render lại đoạn này để khuôn mặt sắc nét, không bị kéo giãn."
+     }
+    ],
+    "rights": [
+     {
+      "id": "R1",
+      "kind": "person",
+      "label": "Có mặt người",
+      "status": "note",
+      "second": 1.0,
+      "detail": "Có người đứng gần, nhìn rõ ở phía phải khung (áo mưa xanh) và nhiều người khác đi lại, nấu ăn. Chỉ ghi nhận có người xuất hiện, không xác định danh tính; cần xin quyền sử dụng hình ảnh người thật nếu cần.",
+      "action": "Nếu là người thật thì cần họ đồng ý, và có thể phải gắn nhãn nội dung AI.",
+      "link": ""
+     }
+    ],
+    "usage": {
+     "calls": 9,
+     "input_tokens": 84719,
+     "output_tokens": 8208,
+     "usd": 0.01257
+    },
+    "model": "claude-haiku-5-5",
+    "prompt_version": "2026-12-24.1",
+    "video": {
+     "width": 1280,
+     "height": 720,
+     "fps": 30.0,
+     "duration": 8.0,
+     "flicker_hits": 0,
+     "flicker_at": null,
+     "still_share": 0.0,
+     "sharpness": 477.2,
+     "tile_sharpness": 0.432
+    },
+    "sound": {
+     "has_sound": true,
+     "loudness_db": -23.3,
+     "clipped_share": 0.0,
+     "silence": 0.0,
+     "silence_at": 0.0
+    },
+    "heard": [
+     {
+      "second": 0.0,
+      "text": "trợ đêm phố cổ mở cửa từ 6 giờ tối."
+     }
+    ]
+   },
+   "buoc": [
+    "Vẽ lại lớp chữ theo brief"
+   ],
+   "sua_loi": [
+    "TEXT_DIACRITIC"
+   ],
+   "nhan": true
+  }
+ ],
+ "usd": 0.02409
+}
